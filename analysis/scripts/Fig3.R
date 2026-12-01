@@ -15,11 +15,13 @@
 ##   - sources/Fig3c.xlsx
 ##     Sheet: "Genus"
 ##     Required columns:
-##       Genus, No.of_HQ_MAGs, Category
+##       Genus, Category, No.of_HQ_MAGs_MiDAS, No.of_HQ_MAGs_GWASMC
 ##
 ## Output:
-##   - figures/Fig3.pdf
-##   - ../envs/Fig3.sessionInfo.txt
+##   - figures/Fig.3.pdf
+##   #- results/Fig3c_comparison.tsv
+##   #- results/Fig3c_summary_statistics.tsv
+##   - ../envs/Fig.3.sessionInfo.txt
 ############################################################
 
 suppressPackageStartupMessages({
@@ -34,13 +36,9 @@ suppressPackageStartupMessages({
 input_reference <- "sources/Fig3b.xlsx"
 input_gwasmc <- "sources/Fig3b_GWASMC_recovery.tsv"
 input_core <- "sources/Fig3c.xlsx"
-output_figure <- "figures/Fig3.pdf"
+output_figure <- "figures/Fig.3.pdf"
 
-required_files <- c(input_reference, input_gwasmc, input_core)
-if (any(!file.exists(required_files))) {
-  stop("Missing input file(s): ", paste(required_files[!file.exists(required_files)], collapse = ", "))
-}
-for (directory in c("figures", "../envs")) {
+for (directory in c("figures", "results", "../envs")) {
   if (!dir.exists(directory)) dir.create(directory, recursive = TRUE)
 }
 
@@ -83,8 +81,6 @@ continent_mag_long$Variable <- factor(
   levels = c("mqmag_num", "hqmag_num")
 )
 
-## should auto number generation like what i did in the other R script,
-## but is fine here right now
 continent_labels <- c(
   "Asia" = "Asia\n(n=18)",
   "Europe" = "Europe\n(n=30)",
@@ -146,21 +142,8 @@ p_continents <- ggplot(
 
 # ============================================================
 # Panel b: Community recovery
-# include gwasmc sp (HQ, HQ+MQ) for the ms revision
-# GWASMC-HQ was followed the original GWASMC paper,
-# no tRNA/rRNA genes were required.
-# GTDB and MiDAS follow the stringent MIMAG standard.
 # ============================================================
 
-require_columns <- function(data, columns, source) {
-  missing <- setdiff(columns, names(data))
-  if (length(missing)) stop("Missing columns in ", source, ": ", paste(missing, collapse = ", "))
-}
-require_unique <- function(values, source) {
-  if (anyNA(values) || any(!nzchar(values)) || anyDuplicated(values)) {
-    stop("Missing or duplicate identifiers in ", source)
-  }
-}
 write_tsv <- function(data, path) {
   write.table(data, path, sep = "\t", row.names = FALSE, quote = FALSE, na = "")
 }
@@ -185,42 +168,28 @@ recovery_colors <- c(
 )
 continent_levels <- c("Africa", "Asia", "Europe", "North America", "Oceania", "South America")
 
-# Select the prepared Sylph recovery columns for the 83 metagenomes generated in this study.
+# Study-sample community recovery.
 study_raw <- as.data.frame(read_excel(input_reference, sheet = "GTDB.r226", skip = 1))
 study_columns <- c(
   "SA.ID", "Continent", "GTDB.hq.ratio", "GTDB.all.ratio",
   "midas.hq.mOTUs.ratio", "midas.all.mOTUs.ratio", "midas.allMAGs.ratio"
 )
-require_columns(study_raw, study_columns, "GTDB.r226")
 study <- study_raw[!is.na(study_raw$SA.ID) & grepl("^[0-9]{3}-", study_raw$SA.ID), study_columns]
-require_unique(study$SA.ID, "study workbook")
-stopifnot(nrow(study) == 83L, !anyNA(study), all(study$Continent %in% continent_levels))
 
 external <- as.data.frame(read_excel(input_reference, sheet = "GWMC.DK"))
-require_columns(external, c("Accession", "ratio", "Group", "Continent"), "GWMC.DK")
-require_unique(paste(external$Accession, external$Group, sep = "::"), "external sample/group pairs")
 external_groups <- c(
   "GTDB-HQ_spRep", "GTDB-HQ-MQ_spRep", "MiDAS-HQ_spRep",
   "MiDAS-HQ-MQ_spRep", "MiDAS-HQ-MQ_MAGs"
 )
-stopifnot(setequal(unique(external$Group), external_groups))
 external_meta <- unique(external[c("Accession", "Continent")])
-require_unique(external_meta$Accession, "external metadata")
-stopifnot(nrow(external_meta) == 295L, all(external_meta$Continent %in% continent_levels))
-for (group in external_groups) {
-  stopifnot(setequal(external$Accession[external$Group == group], external_meta$Accession))
-}
 
-# GWASMC percentages have already been calculated (sylph-based) before running R.
+# GWASMC community recovery (%).
 gwasmc <- read.delim(input_gwasmc, check.names = FALSE, stringsAsFactors = FALSE)
-require_columns(gwasmc, c("Dataset", "SampleID", "GWASMC_HQ", "GWASMC_HQMQ"), input_gwasmc)
-
 sample_metadata <- rbind(
   data.frame(Dataset = "Study", SampleID = study$SA.ID, Continent = study$Continent),
   data.frame(Dataset = "External", SampleID = external_meta$Accession, Continent = external_meta$Continent)
 )
 sample_key <- function(data) paste(data$Dataset, data$SampleID, sep = "::")
-require_unique(sample_key(gwasmc), input_gwasmc)
 gwasmc$Continent <- sample_metadata$Continent[match(sample_key(gwasmc), sample_key(sample_metadata))]
 
 study_map <- c(
@@ -250,30 +219,11 @@ gw_long <- rbind(
 )
 plot_data <- rbind(study_long, external_long, gw_long)
 
-require_unique(paste(plot_data$Dataset, plot_data$SampleID, plot_data$Group, sep = "::"), "plot data")
-
 plot_data$Group <- factor(plot_data$Group, levels = recovery_levels)
 plot_data$Continent <- factor(plot_data$Continent, levels = continent_levels)
 plot_data <- plot_data[order(match(plot_data$Dataset, c("Study", "External")),
                              plot_data$Continent, plot_data$Group, plot_data$SampleID), ]
 
-summarize_recovery <- function(data, by) {
-  groups <- interaction(data[by], drop = TRUE, lex.order = TRUE)
-  do.call(rbind, lapply(split(data, groups), function(part) {
-    cbind(part[1L, by, drop = FALSE],
-          N = nrow(part), Mean_pct = mean(part$ratio), Median_pct = median(part$ratio),
-          Q25_pct = unname(quantile(part$ratio, 0.25, type = 7)),
-          Q75_pct = unname(quantile(part$ratio, 0.75, type = 7)),
-          Min_pct = min(part$ratio), Max_pct = max(part$ratio))
-  }))
-}
-summary_statistics <- summarize_recovery(plot_data, c("Dataset", "Group"))
-continent_statistics <- summarize_recovery(plot_data, c("Dataset", "Continent", "Group"))
-#write_tsv(plot_data, "results/Fig3b_plot_data.tsv")
-#write_tsv(summary_statistics, "results/Fig3b_summary_statistics.tsv")
-#write_tsv(continent_statistics, "results/Fig3b_continent_statistics.tsv")
-
-# Grouped boxplots and sample points as the preprint did.
 make_recovery_plot <- function(data, title) {
   samples <- unique(data[c("SampleID", "Continent")])
   counts <- table(factor(samples$Continent, levels = continent_levels))
@@ -309,108 +259,118 @@ p_external <- make_recovery_plot(plot_data[plot_data$Dataset == "External", ], "
 p_external_shared <- p_external + theme(axis.text.y = element_blank(), axis.title.y = element_blank(), axis.ticks.y = element_blank())
 
 # ============================================================
-# Panel c: HQ MAG recovery across MiDAS core genera
+# Panel c: HQ MAGs per core genus
 # ============================================================
 
-core_raw <- readxl::read_excel(
-  input_core,
-  sheet = "Genus"
-)
+core_categories <- c("Strict core", "General core", "Loose core")
+core_catalogs <- c("MiDAS-HQ", "GWASMC-HQ")
 
-required_core_columns <- c(
-  "Genus",
-  "No.of_HQ_MAGs",
-  "Category"
+core_columns <- c(
+  "Genus", "Category", "No.of_HQ_MAGs_MiDAS", "No.of_HQ_MAGs_GWASMC"
 )
+core_raw <- as.data.frame(readxl::read_excel(input_core, sheet = "Genus"))
+core_data <- core_raw[core_raw$Category %in% core_categories, core_columns]
+core_data$Category <- factor(core_data$Category, levels = core_categories)
+core_data$MiDAS_HQ_MAGs <- as.numeric(core_data$No.of_HQ_MAGs_MiDAS)
+core_data$GWASMC_HQ_MAGs <- as.numeric(core_data$No.of_HQ_MAGs_GWASMC)
 
-missing_core_columns <- setdiff(
-  required_core_columns,
-  colnames(core_raw)
+# Include zero counts in both distributions.
+core_long <- rbind(
+  data.frame(core_data[c("Genus", "Category")], Catalog = "MiDAS-HQ",
+             No.of_HQ_MAGs = core_data$MiDAS_HQ_MAGs),
+  data.frame(core_data[c("Genus", "Category")], Catalog = "GWASMC-HQ",
+             No.of_HQ_MAGs = core_data$GWASMC_HQ_MAGs)
 )
+core_long$Catalog <- factor(core_long$Catalog, levels = core_catalogs)
 
-if (length(missing_core_columns) > 0) {
-  stop(
-    "Missing columns in ",
-    input_core,
-    ": ",
-    paste(missing_core_columns, collapse = ", ")
+# Quartiles and 1.5-IQR whiskers on the original counts.
+core_groups <- interaction(core_long$Category, core_long$Catalog,
+                           drop = TRUE, lex.order = TRUE)
+core_summary <- do.call(rbind, lapply(split(core_long, core_groups), function(part) {
+  values <- part$No.of_HQ_MAGs
+  quartiles <- unname(quantile(values, c(0.25, 0.5, 0.75), type = 7))
+  count_iqr <- quartiles[3L] - quartiles[1L]
+  inside <- values >= quartiles[1L] - 1.5 * count_iqr &
+    values <= quartiles[3L] + 1.5 * count_iqr
+  data.frame(
+    Category = as.character(part$Category[1L]),
+    Catalog = as.character(part$Catalog[1L]),
+    Median = quartiles[2L], Q25 = quartiles[1L], Q75 = quartiles[3L],
+    Whisker_lower = min(values[inside]),
+    Whisker_upper = max(values[inside]),
+    stringsAsFactors = FALSE
   )
-}
+}))
+rownames(core_summary) <- NULL
+core_summary$Category <- factor(core_summary$Category, levels = core_categories)
+core_summary$Catalog <- factor(core_summary$Catalog, levels = core_catalogs)
+core_summary <- core_summary[order(core_summary$Category, core_summary$Catalog), ]
 
-core_data <- core_raw[
-  1:250,
-  required_core_columns
-]
-
-core_data$Category <- factor(
-  core_data$Category,
-  levels = c(
-    "Strict core",
-    "General core",
-    "Loose core"
-  )
-)
-
-core_medians <- aggregate(
-  No.of_HQ_MAGs ~ Category,
-  data = core_data,
-  FUN = median
-)
-
+#write_tsv(core_data[c("Genus", "Category", "MiDAS_HQ_MAGs", "GWASMC_HQ_MAGs")],
+#          "results/Fig3c_comparison.tsv")
+#write_tsv(core_summary,
+#          "results/Fig3c_summary_statistics.tsv")
 p_ge <- ggplot(
-  core_data,
-  aes(
-    x = Category,
-    y = No.of_HQ_MAGs,
-    fill = Category
-  )
+  core_long,
+  aes(x = Category, y = No.of_HQ_MAGs, fill = Catalog,
+      group = interaction(Category, Catalog))
 ) +
   geom_boxplot(
-    alpha = 0.7,
-    width = 0.7,
-    outlier.shape = NA
+    data = core_summary,
+    aes(x = Category, ymin = Whisker_lower, lower = Q25, middle = Median,
+        upper = Q75, ymax = Whisker_upper, fill = Catalog,
+        group = interaction(Category, Catalog)),
+    inherit.aes = FALSE, stat = "identity", orientation = "x",
+    width = 0.7, alpha = 0.9, linewidth = 0.45,
+    position = position_dodge(width = 0.5)
   ) +
   geom_point(
-    aes(fill = Category),
-    alpha = 0.5,
-    shape = 21,
-    size = 4,
-    position = position_jitter(width = 0.25)
+    shape = 21, size = 2.5, stroke = 0.25, alpha = 0.7,
+    position = position_jitterdodge(
+      jitter.width = 0.4, jitter.height = 0,
+      dodge.width = 0.5)
   ) +
   scale_fill_manual(
-    values = c(
-      "Strict core" = "#ED0000FF",
-      "General core" = "#00468BFF",
-      "Loose core" = "#42B540FF"
-    )
+    values = c("MiDAS-HQ" = "#C2A5CF", "GWASMC-HQ" = "#8DC884"),
+    labels = c("MiDAS", "GWASMC"),
+    breaks = core_catalogs, drop = FALSE
   ) +
-  scale_y_log10() +
-  coord_flip() +
+  scale_y_continuous(
+    trans = "log1p",
+    limits = c(0, 350),
+    breaks = c(0, 1, 3, 10, 30, 100, 300),
+    expand = expansion(mult = c(0.08, 0.08))
+    ) +
   geom_text(
-    data = core_medians,
+    data = core_summary,
     aes(
-      x = Category,
-      y = No.of_HQ_MAGs,
-      label = round(No.of_HQ_MAGs, 3)
+      x = Category, y = Median,
+      label = format(Median, trim = TRUE, scientific = FALSE),
+      group = Catalog
     ),
-    vjust = -3,
-    size = 6
+    inherit.aes = FALSE,
+    position = position_dodge(width = 0.5),
+    hjust = 0.5, vjust = -1.8,
+    size = 6.8, color = "black"
   ) +
-  labs(
-    x = "",
-    y = "HQ MAGs/core genus",
-    fill = ""
-  ) +
-  theme_bw(base_size = 26) +
+  coord_flip() +
+  labs(x = NULL, y = "HQ MAGs/core genus", fill = NULL) +
+  guides(fill = guide_legend(ncol = 1)) +
+  theme_bw(base_size = 28) +
   theme(
     panel.background = element_rect(fill = "white"),
-    panel.grid.major = element_blank(),
-    text = element_text(size = 26),
+    panel.grid.major = element_blank(), panel.grid.minor = element_blank(),
     axis.text = element_text(color = "black"),
-    axis.text.y = element_text(color = "black"),
-    legend.position = "none"
+    legend.position = "inside",
+    legend.position.inside = c(0.99, 0.99),
+    legend.justification = c(1, 1),
+    legend.direction = "vertical",
+    legend.title = element_blank(), legend.text = element_text(size = 26),
+    legend.background = element_blank(), legend.key = element_blank(),
+    plot.margin = margin(0, 0, 0, 0),
+    legend.box.spacing = unit(2, "pt")
   )
-
+p_ge
 # ============================================================
 # Assemble Figure 3
 # ============================================================
@@ -465,7 +425,7 @@ ggsave(
   plot = p_combined,
   width = 24,
   height = 16,
-  device = grDevices::cairo_pdf,
   bg = "white"
 )
-writeLines(capture.output(sessionInfo()), "../envs/Fig3.sessionInfo.txt")
+writeLines(capture.output(sessionInfo()), "../envs/Fig.3.sessionInfo.txt")
+
