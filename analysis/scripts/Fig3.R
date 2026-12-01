@@ -18,7 +18,7 @@
 ##       Genus, Category, No.of_HQ_MAGs_MiDAS, No.of_HQ_MAGs_GWASMC
 ##
 ## Output:
-##   - figures/Fig.3.pdf
+##   - figures/Fig3.pdf
 ##   #- results/Fig3c_comparison.tsv
 ##   #- results/Fig3c_summary_statistics.tsv
 ##   - ../envs/Fig.3.sessionInfo.txt
