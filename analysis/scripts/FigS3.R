@@ -1,153 +1,203 @@
 ############################################################
-## Fig S3 — Species improvement across bacterial lineages
+## Figure S3: rRNA recovery within shared species
 ##
 ## Input:
-##   - sources/FigS3.txt (tab-delimited; header required)
+##   - sources/FigS3_rRNA.tsv
 ##     Required columns:
-##       Bacteria, Known_in_MiDAS, Num_of_first_HQ_rep,
-##       impr_20per, impr_50per, impr_100per
+##       Cohort, Catalog, Feature, Positive, Total, Percentage, Length_rule
+##       length creteria, same with Fig1d
 ##
 ## Output:
 ##   - figures/FigS3.pdf
-##
-## Notes:
-##   - the dataset was extracted from Supplementary files
+##   - ../envs/FigS3.sessionInfo.txt
 ############################################################
 
 suppressPackageStartupMessages({
   library(ggplot2)
   library(dplyr)
-  library(tidyr)
-  library(scales)
-  library(ggsci)
-  library(ggpubr)
+  library(patchwork)
+  library(grid)
 })
 
-if (!dir.exists("figures")) dir.create("figures", recursive = TRUE)
+# ----------------------------- #
+# settings
+# ----------------------------- #
 
-df <- read.table("sources/FigS3.txt", header = TRUE, sep = "\t", stringsAsFactors = FALSE)
+group_colors <- c("MiDAS-HQ" = "#ed665dFF", "GWASMC" = "#59a14f")
+group_levels <- c("GWASMC", "MiDAS-HQ")
+base_text_size <- 9
+value_text_size <- 2.7
 
-required_cols <- c(
-  "Bacteria", "Known_in_MiDAS", "Num_of_first_HQ_rep",
-  "impr_20per", "impr_50per", "impr_100per"
-)
-missing_cols <- setdiff(required_cols, colnames(df))
-if (length(missing_cols) > 0) {
-  stop("Missing required columns in sources/FigS3.txt: ", paste(missing_cols, collapse = ", "))
+dir.create("figures", showWarnings = FALSE, recursive = TRUE)
+dir.create("../envs", showWarnings = FALSE, recursive = TRUE)
+
+theme_base <- function(show_y_text = TRUE) {
+  theme_classic(base_size = base_text_size, base_family = "sans") +
+    theme(
+      legend.position = "none",
+      panel.background = element_rect(fill = "white", colour = NA),
+      plot.background = element_rect(fill = "white", colour = NA),
+      panel.grid = element_blank(),
+      axis.line.x = element_line(linewidth = 0.4, colour = "black"),
+      axis.line.y = element_blank(),
+      axis.ticks.x = element_line(linewidth = 0.4, colour = "black"),
+      axis.ticks.y = element_blank(),
+      axis.ticks.length = unit(0.12, "cm"),
+      axis.text = element_text(colour = "black"),
+      axis.text.y = if (show_y_text) element_text(colour = "black") else element_blank(),
+      axis.title.y = element_blank(),
+      axis.title.x = element_text(margin = margin(t = 6)),
+      plot.title = element_text(hjust = 0.5, size = 10, margin = margin(b = 6)),
+      plot.subtitle = element_blank(),
+      plot.margin = margin(6, 9, 5, 5),
+      plot.tag = element_text(size = 11, face = "plain"),
+      plot.tag.position = "topleft"
+    )
 }
 
-# ordering
-bacteria_levels <- rev(unique(df$Bacteria))
+figure_width <- 8.6
+figure_height <- 3.8
 
 # ----------------------------- #
-# Panel a: improvement proportions (faceted stacked bars)
+# Load prepared figure inputs
 # ----------------------------- #
-df_long <- df %>%
-  pivot_longer(
-    cols = starts_with("impr_"),
-    names_to = "improvement",
-    values_to = "count"
-  ) %>%
-  mutate(
-    improved  = count / Known_in_MiDAS,
-    remaining = 1 - improved
-  ) %>%
-  pivot_longer(
-    cols = c(improved, remaining),
-    names_to = "type",
-    values_to = "value"
-  ) %>%
-  mutate(
-    # For the "remaining" part, show the remaining count (Known_in_MiDAS - improved_count)
-    count = ifelse(type == "remaining", Known_in_MiDAS - count, count),
-    improvement = factor(
-      improvement,
-      levels = c("impr_20per", "impr_50per", "impr_100per"),
-      labels = c("20%", "50%", "100%")
-    ),
-    type = factor(type, levels = c("remaining", "improved")),
-    Bacteria = factor(Bacteria, levels = bacteria_levels)
-  )
 
-plot1 <- ggplot(df_long, aes(x = value, y = Bacteria, fill = type)) +
-  geom_bar(stat = "identity") +
-  geom_text(
-    aes(label = ifelse(value > 0.01, scales::comma(count), "")),
-    position = position_stack(vjust = 0.5),
-    size = 8,
-    color = "black"
-  ) +
-  facet_wrap(~ improvement, nrow = 1, scales = "free_x") +
-  scale_x_continuous(
-    name = "Proportion",
-    labels = scales::label_number(accuracy = 0.1)
-  ) +
-  scale_y_discrete(name = NULL) +
-  scale_fill_npg(
-    name = "",
-    labels = c("Unimproved lineages", "Lineages with improved species diversity")
-  ) +
-  theme_bw() +
-  theme(
-    legend.position = "top",
-    axis.text.x = element_text(hjust = 0.5, color = "black"),
-    axis.text.y = element_text(hjust = 0.5, color = "black"),
-    text = element_text(size = 28)
-  )
+data <- read.delim("sources/FigS3_rRNA.tsv", stringsAsFactors = FALSE)
 
-# ----------------------------- #
-# Panel b: First HQ representatives (log10 x-axis)
-# ----------------------------- #
-plot2 <- ggplot(df, aes(x = Num_of_first_HQ_rep, y = Bacteria)) +
-  geom_bar(stat = "identity", fill = "#f4b3ad") +
-  geom_text(
-    aes(label = scales::comma(Num_of_first_HQ_rep)),
-    hjust = 1.5,
-    size = 8,
-    color = "black"
-  ) +
-  scale_x_continuous(
-    name = "First HQ representatives",
-    trans = "log10"
-  ) +
-  scale_y_discrete(name = NULL, limits = bacteria_levels) +
-  theme_bw() +
-  theme(
-    axis.text.y = element_blank(),
-    axis.title.y = element_blank(),
-    axis.ticks.y = element_blank(),
-    axis.text.x = element_text(hjust = 0.5, color = "black"),
-    text = element_text(size = 28)
-  ) +
-  labs(title = "")
+cohort_sizes <- c(HQ_shared = 2289L, HQ_quality = 738L)
+features <- c("5S rRNA", "16S rRNA", "23S rRNA", "Intact operon")
+expected_columns <- c("Cohort", "Catalog", "Feature", "Positive", "Total", "Percentage", "Length_rule")
 
-# ----------------------------- #
-# Combine and export
-# ----------------------------- #
-blank_space <- ggplot() + theme_void()
 
-right_col <- ggpubr::ggarrange(
-  blank_space,
-  plot2,
-  ncol = 1,
-  heights = c(0.2, 2.0),
-  labels = c("", "b"),
-  font.label = list(size = 24, face = "bold")
+data <- data %>% mutate(
+  Catalog = factor(Catalog, levels = group_levels),
+  # Show the extra digit when a non-universal result would otherwise read 100.0%.
+  Label = ifelse(Positive < Total & round(Percentage, 1) == 100,
+                 sprintf("%.2f%%", Percentage), sprintf("%.1f%%", Percentage)),
+  Label_x = ifelse(Percentage >= 85, Percentage - 2, Percentage + 2),
+  Label_hjust = ifelse(Percentage >= 85, 1, 0)
 )
 
-p_combined <- ggpubr::ggarrange(
-  plot1,
-  right_col,
-  ncol = 2,
-  widths = c(6, 2),
-  labels = c("a"),
-  label.x = 0.01,
-  label.y = 0.9,
-  font.label = list(size = 24, color = "black")
-)
+# ----------------------------- #
+# Panels a-d: all matched pairs
+# ----------------------------- #
 
-p_combined
+# Panel a: 5S rRNA
+data_a <- data %>% filter(Cohort == "HQ_shared", Feature == "5S rRNA")
+p_a <- ggplot(data_a, aes(x = Percentage, y = Catalog, fill = Catalog)) +
+  geom_col(width = 0.55, orientation = "y") +
+  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
+    size = value_text_size, colour = "black") +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
+    expand = expansion(mult = 0), name = "MAGs (%)") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
+  labs(title = "5S rRNA") +
+  theme_base(show_y_text = TRUE)
 
-ggsave(p_combined, filename = "figures/FigS3.pdf", width = 18, height = 9)
+# Panel b: 16S rRNA
+data_b <- data %>% filter(Cohort == "HQ_shared", Feature == "16S rRNA")
+p_b <- ggplot(data_b, aes(x = Percentage, y = Catalog, fill = Catalog)) +
+  geom_col(width = 0.55, orientation = "y") +
+  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
+    size = value_text_size, colour = "black") +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
+    expand = expansion(mult = 0), name = "MAGs (%)") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
+  labs(title = "16S rRNA") +
+  theme_base(show_y_text = FALSE)
 
+# Panel c: 23S rRNA
+data_c <- data %>% filter(Cohort == "HQ_shared", Feature == "23S rRNA")
+p_c <- ggplot(data_c, aes(x = Percentage, y = Catalog, fill = Catalog)) +
+  geom_col(width = 0.55, orientation = "y") +
+  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
+    size = value_text_size, colour = "black") +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
+    expand = expansion(mult = 0), name = "MAGs (%)") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
+  labs(title = "23S rRNA") +
+  theme_base(show_y_text = FALSE)
+
+# Panel d: Intact operon
+data_d <- data %>% filter(Cohort == "HQ_shared", Feature == "Intact operon")
+p_d <- ggplot(data_d, aes(x = Percentage, y = Catalog, fill = Catalog)) +
+  geom_col(width = 0.55, orientation = "y") +
+  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
+    size = value_text_size, colour = "black") +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
+    expand = expansion(mult = 0), name = "MAGs (%)") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
+  labs(title = "Intact rRNA operon") +
+  theme_base(show_y_text = FALSE)
+
+# ----------------------------- #
+# Panels e-h: quality-comparable pairs
+# ----------------------------- #
+
+# Panel e: 5S rRNA
+data_e <- data %>% filter(Cohort == "HQ_quality", Feature == "5S rRNA")
+p_e <- ggplot(data_e, aes(x = Percentage, y = Catalog, fill = Catalog)) +
+  geom_col(width = 0.55, orientation = "y") +
+  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
+    size = value_text_size, colour = "black") +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
+    expand = expansion(mult = 0), name = "MAGs (%)") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
+  labs(title = "5S rRNA") +
+  theme_base(show_y_text = TRUE)
+
+# Panel f: 16S rRNA
+data_f <- data %>% filter(Cohort == "HQ_quality", Feature == "16S rRNA")
+p_f <- ggplot(data_f, aes(x = Percentage, y = Catalog, fill = Catalog)) +
+  geom_col(width = 0.55, orientation = "y") +
+  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
+    size = value_text_size, colour = "black") +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
+    expand = expansion(mult = 0), name = "MAGs (%)") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
+  labs(title = "16S rRNA") +
+  theme_base(show_y_text = FALSE)
+
+# Panel g: 23S rRNA
+data_g <- data %>% filter(Cohort == "HQ_quality", Feature == "23S rRNA")
+p_g <- ggplot(data_g, aes(x = Percentage, y = Catalog, fill = Catalog)) +
+  geom_col(width = 0.55, orientation = "y") +
+  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
+    size = value_text_size, colour = "black") +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
+    expand = expansion(mult = 0), name = "MAGs (%)") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
+  labs(title = "23S rRNA") +
+  theme_base(show_y_text = FALSE)
+
+# Panel h: Intact operon
+data_h <- data %>% filter(Cohort == "HQ_quality", Feature == "Intact operon")
+p_h <- ggplot(data_h, aes(x = Percentage, y = Catalog, fill = Catalog)) +
+  geom_col(width = 0.55, orientation = "y") +
+  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
+    size = value_text_size, colour = "black") +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
+    expand = expansion(mult = 0), name = "MAGs (%)") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
+  labs(title = "Intact rRNA operon") +
+  theme_base(show_y_text = FALSE)
+
+p_combined <- ((p_a | p_b | p_c | p_d) / (p_e | p_f | p_g | p_h)) +
+  plot_annotation(tag_levels = "a")
+
+# ----------------------------- #
+# Assemble and export
+# ----------------------------- #
+
+ggsave("figures/FigS3.pdf", p_combined, device = cairo_pdf,
+  width = figure_width, height = figure_height, units = "in", bg = "white")
+if (interactive()) print(p_combined)
 writeLines(capture.output(sessionInfo()), "../envs/FigS3.sessionInfo.txt")

@@ -1,178 +1,144 @@
 ############################################################
-## Figure S16: BGC recovery within shared species
+## Fig S16 — Top 10 phyla by recovered MAGs (top) and spReps (bottom, mirrored)
 ##
-## Inputs:
-##   - sources/FigS16_BGC.tsv
-##   - sources/FigS16_summary.tsv
+## Input:
+##   - sources/FigS16.tsv (tab-delimited; header required)
+##     Expected columns:
+##       phylum, NumberofMAGs, NumberofspRep
 ##
-## Outputs:
+## Output:
 ##   - figures/FigS16.pdf
-##   #- figures/FigS16.png (600 dpi)
-##   - ../envs/FigS16.sessionInfo.txt
+##
+## Notes:
+##   - the dataset was extracted from Supplementary files
 ############################################################
 
 suppressPackageStartupMessages({
   library(ggplot2)
+  library(ggsci)
+  library(scales)
   library(dplyr)
   library(patchwork)
-  library(grid)
 })
 
+if (!dir.exists("figures")) dir.create("figures", recursive = TRUE)
+
 # ----------------------------- #
-# settings
+# 1) Read input file
 # ----------------------------- #
+data_raw <- read.table(
+  "sources/FigS16.tsv",
+  header = TRUE, sep = "\t",
+  stringsAsFactors = FALSE,
+  check.names = FALSE
+)
 
-group_colors <- c("MiDAS-HQ" = "#ed665dFF", "GWASMC" = "#59a14f")
-group_levels <- c("GWASMC", "MiDAS-HQ")
-base_text_size <- 9
-value_text_size <- 2.7
-median_y_offset <- 0.50
-point_size <- 0.35
-point_alpha <- 0.17
-#png_dpi <- 600
-
-dir.create("figures", showWarnings = FALSE, recursive = TRUE)
-dir.create("../envs", showWarnings = FALSE, recursive = TRUE)
-
-theme_base <- function(show_y_text = TRUE) {
-  theme_classic(base_size = base_text_size, base_family = "sans") +
-    theme(
-      legend.position = "none",
-      panel.background = element_rect(fill = "white", colour = NA),
-      plot.background = element_rect(fill = "white", colour = NA),
-      panel.grid = element_blank(),
-      axis.line.x = element_line(linewidth = 0.4, colour = "black"),
-      axis.line.y = element_blank(),
-      axis.ticks.x = element_line(linewidth = 0.4, colour = "black"),
-      axis.ticks.y = element_blank(),
-      axis.ticks.length = unit(0.12, "cm"),
-      axis.text = element_text(colour = "black"),
-      axis.text.y = if (show_y_text) element_text(colour = "black") else element_blank(),
-      axis.title.y = element_blank(),
-      axis.title.x = element_text(margin = margin(t = 6)),
-      plot.title = element_blank(),
-      plot.subtitle = element_blank(),
-      plot.margin = margin(6, 9, 5, 5),
-      plot.tag = element_text(size = 11, face = "plain"),
-      plot.tag.position = "topleft"
-    )
+required_cols <- c("phylum", "NumberofMAGs", "NumberofspRep")
+missing_cols <- setdiff(required_cols, colnames(data_raw))
+if (length(missing_cols) > 0) {
+  stop("Missing required columns in sources/FigS16.tsv: ", paste(missing_cols, collapse = ", "))
 }
 
-figure_width <- 8.6
-figure_height <- 3.8
+# ----------------------------- #
+# 2) Clean and standardize columns
+# ----------------------------- #
+data_clean <- data_raw %>%
+  rename(
+    phylum_raw = phylum,
+    Genome_number = NumberofMAGs,
+    species_number = NumberofspRep
+  ) %>%
+  mutate(
+    Phylum = sub("^p__", "", phylum_raw),
+    Phylum = trimws(Phylum)
+  )
 
 # ----------------------------- #
-# Load prepared figure inputs
+# 3) Select top 10 by recovered MAGs
 # ----------------------------- #
+top10 <- data_clean %>%
+  arrange(desc(Genome_number)) %>%
+  slice(1:10)
 
-data <- read.delim("sources/FigS16_BGC.tsv", stringsAsFactors = FALSE)
-summary <- read.delim("sources/FigS16_summary.tsv", stringsAsFactors = FALSE)
+# Keep x-order identical to the selected table order
+phylum_levels <- top10$Phylum
+top10 <- top10 %>%
+  mutate(Phylum = factor(Phylum, levels = phylum_levels))
 
-data$Catalog <- factor(data$Catalog, levels = group_levels)
-summary$Catalog <- factor(summary$Catalog, levels = group_levels)
-data_all <- data %>% filter(Cohort == "HQ_shared")
-data_quality <- data %>% filter(Cohort == "HQ_quality")
-lengths_all <- data_all %>% filter(Length_eligible == 1)
-lengths_quality <- data_quality %>% filter(Length_eligible == 1)
-summary_all <- summary %>% filter(Cohort == "HQ_shared")
-summary_quality <- summary %>% filter(Cohort == "HQ_quality")
-
-
-# ----------------------------- #
-# Panels a-b: all matched pairs
-# ----------------------------- #
-
-# Panel a
-p_a <- ggplot(data_all, aes(x = Complete_regions, y = Catalog, fill = Catalog)) +
-  geom_violin(orientation = "y", scale = "width", trim = TRUE,
-    width = 0.62, linewidth = 0.25, colour = "black", alpha = 0.88) +
-  geom_point(position = position_jitter(width = 0, height = 0.055, seed = 20261113),
-    colour = "black", size = point_size, alpha = point_alpha) +
-  geom_boxplot(orientation = "y", width = 0.16, outlier.shape = NA,
-    fill = "white", linewidth = 0.3) +
-  geom_text(data = summary_all %>% filter(Metric == "Complete_regions"),
-    aes(x = Median, y = Catalog, label = format(round(Median), trim = TRUE, scientific = FALSE)),
-    inherit.aes = FALSE, nudge_y = median_y_offset, size = value_text_size) +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.82), name = NULL) +
-  scale_x_continuous(breaks = c(0, 10, 20, 30, 40),
-    expand = expansion(mult = c(0.02, 0.06))) +
-  coord_cartesian(xlim = c(-0.8, 41), clip = "off") +
-  labs(x = "Complete predicted BGC regions per MAG") +
-  theme_base(show_y_text = TRUE)
-
-# Panel b
-p_b <- ggplot(lengths_all, aes(x = Median_region_length_kb, y = Catalog, fill = Catalog)) +
-  geom_violin(orientation = "y", scale = "width", trim = TRUE,
-    width = 0.62, linewidth = 0.25, colour = "black", alpha = 0.88) +
-  geom_point(position = position_jitter(width = 0, height = 0.055, seed = 20261113),
-    colour = "black", size = point_size, alpha = point_alpha) +
-  geom_boxplot(orientation = "y", width = 0.16, outlier.shape = NA,
-    fill = "white", linewidth = 0.3) +
-  geom_text(data = summary_all %>% filter(Metric == "Median_region_length_kb"),
-    aes(x = Median, y = Catalog, label = sprintf("%.2f", Median)),
-    inherit.aes = FALSE, nudge_y = median_y_offset, size = value_text_size) +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.82), name = NULL) +
-  scale_x_continuous(breaks = c(0, 20, 40, 60, 80),
-    expand = expansion(mult = c(0.02, 0.06))) +
-  coord_cartesian(xlim = c(0, 82), clip = "off") +
-  labs(x = "Median region length per MAG (kbp)") +
-  theme_base(show_y_text = FALSE)
+# Dynamic y-limits
+ymax_genome <- ceiling(max(top10$Genome_number, na.rm = TRUE) * 1.05)
+ymax_species <- ceiling(max(top10$species_number, na.rm = TRUE) * 1.25)
 
 # ----------------------------- #
-# Panels c-d: quality-comparable pairs
+# 4) Top panel: number of MAGs
 # ----------------------------- #
-
-# Panel c
-p_c <- ggplot(data_quality, aes(x = Complete_regions, y = Catalog, fill = Catalog)) +
-  geom_violin(orientation = "y", scale = "width", trim = TRUE,
-    width = 0.62, linewidth = 0.25, colour = "black", alpha = 0.88) +
-  geom_point(position = position_jitter(width = 0, height = 0.055, seed = 20261113),
-    colour = "black", size = point_size, alpha = point_alpha) +
-  geom_boxplot(orientation = "y", width = 0.16, outlier.shape = NA,
-    fill = "white", linewidth = 0.3) +
-  geom_text(data = summary_quality %>% filter(Metric == "Complete_regions"),
-    aes(x = Median, y = Catalog, label = format(round(Median), trim = TRUE, scientific = FALSE)),
-    inherit.aes = FALSE, nudge_y = median_y_offset, size = value_text_size) +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.82), name = NULL) +
-  scale_x_continuous(breaks = c(0, 10, 20, 30, 40),
-    expand = expansion(mult = c(0.02, 0.06))) +
-  coord_cartesian(xlim = c(-0.8, 41), clip = "off") +
-  labs(x = "Complete predicted BGC regions per MAG") +
-  theme_base(show_y_text = TRUE)
-
-# Panel d
-p_d <- ggplot(lengths_quality, aes(x = Median_region_length_kb, y = Catalog, fill = Catalog)) +
-  geom_violin(orientation = "y", scale = "width", trim = TRUE,
-    width = 0.62, linewidth = 0.25, colour = "black", alpha = 0.88) +
-  geom_point(position = position_jitter(width = 0, height = 0.055, seed = 20261113),
-    colour = "black", size = point_size, alpha = point_alpha) +
-  geom_boxplot(orientation = "y", width = 0.16, outlier.shape = NA,
-    fill = "white", linewidth = 0.3) +
-  geom_text(data = summary_quality %>% filter(Metric == "Median_region_length_kb"),
-    aes(x = Median, y = Catalog, label = sprintf("%.2f", Median)),
-    inherit.aes = FALSE, nudge_y = median_y_offset, size = value_text_size) +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.82), name = NULL) +
-  scale_x_continuous(breaks = c(0, 20, 40, 60, 80),
-    expand = expansion(mult = c(0.02, 0.06))) +
-  coord_cartesian(xlim = c(0, 82), clip = "off") +
-  labs(x = "Median region length per MAG (kbp)") +
-  theme_base(show_y_text = FALSE)
-
-p_combined <- ((p_a | p_b) / (p_c | p_d)) +
-  plot_annotation(tag_levels = "a")
+p_phylum.genome <- ggplot(top10, aes(x = Phylum, y = Genome_number, fill = Phylum)) +
+  geom_col() +
+  geom_text(
+    aes(label = scales::comma(Genome_number)),
+    vjust = -0.5,
+    color = "black",
+    size = 6
+  ) +
+  scale_fill_aaas() +
+  coord_cartesian(ylim = c(0, ymax_genome)) +
+  scale_y_continuous(labels = scales::comma) +
+  labs(x = "", y = "Number of MAGs", title = "") +
+  theme_bw() +
+  theme(
+    axis.text.x = element_text(angle = 90, hjust = 1),
+    panel.background = element_rect(fill = "white"),
+    panel.grid.major = element_blank(),
+    text = element_text(size = 22),
+    axis.text = element_text(color = "black"),
+    legend.position = "none"
+  )
 
 # ----------------------------- #
-# Assemble and export
+# 5) Bottom panel: number of species (mirrored)
 # ----------------------------- #
+top10 <- top10 %>%
+  mutate(species_number_neg = -species_number)
 
-ggsave("figures/FigS16.pdf", p_combined, device = cairo_pdf,
-  width = figure_width, height = figure_height, units = "in", bg = "white")
-#ggsave("figures/FigS16.png", p_combined,
-#  width = figure_width, height = figure_height, units = "in",
-#  dpi = png_dpi, type = "cairo", bg = "white")
-if (interactive()) print(p_combined)
+p_phylum.species <- ggplot(top10, aes(x = Phylum, y = species_number_neg, fill = Phylum)) +
+  geom_col() +
+  geom_text(
+    aes(label = scales::comma(species_number)),
+    vjust = 1.5,
+    color = "black",
+    size = 6
+  ) +
+  scale_fill_aaas() +
+  coord_cartesian(ylim = c(-ymax_species, 0)) +
+  scale_y_continuous(labels = function(x) scales::comma(abs(x))) +
+  labs(x = "Phylum", y = "Number of species") +
+  theme_bw() +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    panel.background = element_rect(fill = "white"),
+    panel.grid.major = element_blank(),
+    text = element_text(size = 22),
+    axis.text = element_text(color = "black"),
+    legend.position = "none"
+  )
+
+# Hide x-axis elements on the bottom panel
+p_phylum.species <- p_phylum.species +
+  theme(
+    axis.title.x = element_blank(),
+    axis.text.x = element_blank(),
+    axis.ticks.x = element_blank()
+  )
+
+# ----------------------------- #
+# 6) Combine and export
+# ----------------------------- #
+p_combined <- p_phylum.genome / p_phylum.species +
+  plot_layout(ncol = 1, heights = c(2, 1))
+
+print(p_combined)
+
+ggsave("figures/FigS16.pdf", p_combined, width = 14, height = 10)
+
+
 writeLines(capture.output(sessionInfo()), "../envs/FigS16.sessionInfo.txt")

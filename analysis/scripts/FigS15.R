@@ -1,203 +1,504 @@
 ############################################################
-## Figure S15: rRNA recovery within shared species
+## Figure S15 — WWTP-level distribution of nitrite oxidizers
 ##
-## Input:
-##   - sources/FigS15_rRNA.tsv
-##     Required columns:
-##       Cohort, Catalog, Feature, Positive, Total, Percentage, Length_rule
-##       length creteria, same with Fig1d
+## Description:
+##   This script generates a discrete heatmap showing the
+##   relative abundance of seven target nitrite-oxidizing
+##   genera across individual wastewater treatment plants.
+##
+##   Relative abundance is summed at the genus level within
+##   each WWTP. Missing genus–WWTP combinations are assigned
+##   a relative abundance of zero.
+##
+## Inputs:
+##   - sources/Fig5b1.tsv
+##       Species-level abundance table containing:
+##       gtdb.r226, abundance, and Sample
+##
+##   - sources/Fig5b2.tsv
+##       Tab-delimited WWTP metadata without a header:
+##       key, continent, country, and city
 ##
 ## Output:
 ##   - figures/FigS15.pdf
-##   - ../envs/FigS15.sessionInfo.txt
+##
+## Notes:
+##   - Relative abundance values are assumed to be expressed
+##     as percentages (e.g. 2.3 represents 2.3%).
+##   - WWTPs are ordered by continent, country, and sample key.
+##   - Genera are ordered by their mean relative abundance
+##     across the 73 WWTPs shown.
 ############################################################
 
 suppressPackageStartupMessages({
-  library(ggplot2)
   library(dplyr)
-  library(patchwork)
-  library(grid)
+  library(tidyr)
+  library(stringr)
+  library(ggplot2)
+  library(ggtext)
 })
 
 # ----------------------------- #
-# settings
+# Input and output paths
 # ----------------------------- #
 
-group_colors <- c("MiDAS-HQ" = "#ed665dFF", "GWASMC" = "#59a14f")
-group_levels <- c("GWASMC", "MiDAS-HQ")
-base_text_size <- 9
-value_text_size <- 2.7
+abundance_file <- "sources/Fig5b1.tsv"
+metadata_file  <- "sources/Fig5b2.tsv"
+output_file    <- "figures/FigS15.pdf"
 
-dir.create("figures", showWarnings = FALSE, recursive = TRUE)
-dir.create("../envs", showWarnings = FALSE, recursive = TRUE)
-
-theme_base <- function(show_y_text = TRUE) {
-  theme_classic(base_size = base_text_size, base_family = "sans") +
-    theme(
-      legend.position = "none",
-      panel.background = element_rect(fill = "white", colour = NA),
-      plot.background = element_rect(fill = "white", colour = NA),
-      panel.grid = element_blank(),
-      axis.line.x = element_line(linewidth = 0.4, colour = "black"),
-      axis.line.y = element_blank(),
-      axis.ticks.x = element_line(linewidth = 0.4, colour = "black"),
-      axis.ticks.y = element_blank(),
-      axis.ticks.length = unit(0.12, "cm"),
-      axis.text = element_text(colour = "black"),
-      axis.text.y = if (show_y_text) element_text(colour = "black") else element_blank(),
-      axis.title.y = element_blank(),
-      axis.title.x = element_text(margin = margin(t = 6)),
-      plot.title = element_text(hjust = 0.5, size = 10, margin = margin(b = 6)),
-      plot.subtitle = element_blank(),
-      plot.margin = margin(6, 9, 5, 5),
-      plot.tag = element_text(size = 11, face = "plain"),
-      plot.tag.position = "topleft"
-    )
+if (!dir.exists("figures")) {
+  dir.create("figures", recursive = TRUE)
 }
 
-figure_width <- 8.6
-figure_height <- 3.8
+required_files <- c(
+  abundance_file,
+  metadata_file
+)
+
+missing_files <- required_files[!file.exists(required_files)]
+
+if (length(missing_files) > 0) {
+  stop(
+    "Missing input file(s): ",
+    paste(missing_files, collapse = ", ")
+  )
+}
 
 # ----------------------------- #
-# Load prepared figure inputs
+# Target genera
 # ----------------------------- #
 
-data <- read.delim("sources/FigS15_rRNA.tsv", stringsAsFactors = FALSE)
-
-cohort_sizes <- c(HQ_shared = 2289L, HQ_quality = 738L)
-features <- c("5S rRNA", "16S rRNA", "23S rRNA", "Intact operon")
-expected_columns <- c("Cohort", "Catalog", "Feature", "Positive", "Total", "Percentage", "Length_rule")
-
-
-data <- data %>% mutate(
-  Catalog = factor(Catalog, levels = group_levels),
-  # Show the extra digit when a non-universal result would otherwise read 100.0%.
-  Label = ifelse(Positive < Total & round(Percentage, 1) == 100,
-                 sprintf("%.2f%%", Percentage), sprintf("%.1f%%", Percentage)),
-  Label_x = ifelse(Percentage >= 85, Percentage - 2, Percentage + 2),
-  Label_hjust = ifelse(Percentage >= 85, 1, 0)
+target_genera <- c(
+  "g__BQWY01",
+  "g__JAHBWI01",
+  "g__Nitrospira_A",
+  "g__Nitrospira_D",
+  "g__Nitrospira_G",
+  "g__Nitrospira_C",
+  "g__Nitrotoga"
 )
 
 # ----------------------------- #
-# Panels a-d: all matched pairs
+# Read and validate abundance data
 # ----------------------------- #
 
-# Panel a: 5S rRNA
-data_a <- data %>% filter(Cohort == "HQ_shared", Feature == "5S rRNA")
-p_a <- ggplot(data_a, aes(x = Percentage, y = Catalog, fill = Catalog)) +
-  geom_col(width = 0.55, orientation = "y") +
-  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
-    size = value_text_size, colour = "black") +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
-    expand = expansion(mult = 0), name = "MAGs (%)") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
-  labs(title = "5S rRNA") +
-  theme_base(show_y_text = TRUE)
+abundance_data <- read.table(
+  abundance_file,
+  header = TRUE,
+  sep = "\t",
+  stringsAsFactors = FALSE,
+  check.names = FALSE
+)
 
-# Panel b: 16S rRNA
-data_b <- data %>% filter(Cohort == "HQ_shared", Feature == "16S rRNA")
-p_b <- ggplot(data_b, aes(x = Percentage, y = Catalog, fill = Catalog)) +
-  geom_col(width = 0.55, orientation = "y") +
-  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
-    size = value_text_size, colour = "black") +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
-    expand = expansion(mult = 0), name = "MAGs (%)") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
-  labs(title = "16S rRNA") +
-  theme_base(show_y_text = FALSE)
+required_abundance_columns <- c(
+  "gtdb.r226",
+  "abundance",
+  "Sample"
+)
 
-# Panel c: 23S rRNA
-data_c <- data %>% filter(Cohort == "HQ_shared", Feature == "23S rRNA")
-p_c <- ggplot(data_c, aes(x = Percentage, y = Catalog, fill = Catalog)) +
-  geom_col(width = 0.55, orientation = "y") +
-  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
-    size = value_text_size, colour = "black") +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
-    expand = expansion(mult = 0), name = "MAGs (%)") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
-  labs(title = "23S rRNA") +
-  theme_base(show_y_text = FALSE)
+missing_abundance_columns <- setdiff(
+  required_abundance_columns,
+  colnames(abundance_data)
+)
 
-# Panel d: Intact operon
-data_d <- data %>% filter(Cohort == "HQ_shared", Feature == "Intact operon")
-p_d <- ggplot(data_d, aes(x = Percentage, y = Catalog, fill = Catalog)) +
-  geom_col(width = 0.55, orientation = "y") +
-  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
-    size = value_text_size, colour = "black") +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
-    expand = expansion(mult = 0), name = "MAGs (%)") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
-  labs(title = "Intact rRNA operon") +
-  theme_base(show_y_text = FALSE)
+if (length(missing_abundance_columns) > 0) {
+  stop(
+    "Missing required columns in ",
+    abundance_file,
+    ": ",
+    paste(missing_abundance_columns, collapse = ", ")
+  )
+}
 
-# ----------------------------- #
-# Panels e-h: quality-comparable pairs
-# ----------------------------- #
+abundance_data <- abundance_data %>%
+  mutate(
+    Sample = trimws(Sample),
+    gtdb.r226 = trimws(gtdb.r226),
+    abundance = as.numeric(abundance),
+    
+    # Extract genus-level GTDB taxonomy while retaining
+    # suffixes such as Nitrospira_A, Nitrospira_D, and
+    # Nitrospira_G.
+    genus = stringr::str_extract(
+      gtdb.r226,
+      "g__[^;\\s]+"
+    ),
+    genus = trimws(genus)
+  )
 
-# Panel e: 5S rRNA
-data_e <- data %>% filter(Cohort == "HQ_quality", Feature == "5S rRNA")
-p_e <- ggplot(data_e, aes(x = Percentage, y = Catalog, fill = Catalog)) +
-  geom_col(width = 0.55, orientation = "y") +
-  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
-    size = value_text_size, colour = "black") +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
-    expand = expansion(mult = 0), name = "MAGs (%)") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
-  labs(title = "5S rRNA") +
-  theme_base(show_y_text = TRUE)
-
-# Panel f: 16S rRNA
-data_f <- data %>% filter(Cohort == "HQ_quality", Feature == "16S rRNA")
-p_f <- ggplot(data_f, aes(x = Percentage, y = Catalog, fill = Catalog)) +
-  geom_col(width = 0.55, orientation = "y") +
-  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
-    size = value_text_size, colour = "black") +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
-    expand = expansion(mult = 0), name = "MAGs (%)") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
-  labs(title = "16S rRNA") +
-  theme_base(show_y_text = FALSE)
-
-# Panel g: 23S rRNA
-data_g <- data %>% filter(Cohort == "HQ_quality", Feature == "23S rRNA")
-p_g <- ggplot(data_g, aes(x = Percentage, y = Catalog, fill = Catalog)) +
-  geom_col(width = 0.55, orientation = "y") +
-  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
-    size = value_text_size, colour = "black") +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
-    expand = expansion(mult = 0), name = "MAGs (%)") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
-  labs(title = "23S rRNA") +
-  theme_base(show_y_text = FALSE)
-
-# Panel h: Intact operon
-data_h <- data %>% filter(Cohort == "HQ_quality", Feature == "Intact operon")
-p_h <- ggplot(data_h, aes(x = Percentage, y = Catalog, fill = Catalog)) +
-  geom_col(width = 0.55, orientation = "y") +
-  geom_text(aes(x = Label_x, label = Label, hjust = Label_hjust),
-    size = value_text_size, colour = "black") +
-  scale_fill_manual(values = group_colors, guide = "none") +
-  scale_x_continuous(limits = c(0, 112), breaks = c(0, 50, 100),
-    expand = expansion(mult = 0), name = "MAGs (%)") +
-  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.65), name = NULL) +
-  labs(title = "Intact rRNA operon") +
-  theme_base(show_y_text = FALSE)
-
-p_combined <- ((p_a | p_b | p_c | p_d) / (p_e | p_f | p_g | p_h)) +
-  plot_annotation(tag_levels = "a")
+if (anyNA(abundance_data$abundance)) {
+  warning(
+    "Some abundance values could not be converted to numeric ",
+    "and will be treated as missing values."
+  )
+}
 
 # ----------------------------- #
-# Assemble and export
+# Read and validate WWTP metadata
 # ----------------------------- #
 
-ggsave("figures/FigS15.pdf", p_combined, device = cairo_pdf,
-  width = figure_width, height = figure_height, units = "in", bg = "white")
-if (interactive()) print(p_combined)
-writeLines(capture.output(sessionInfo()), "../envs/FigS15.sessionInfo.txt")
+geo_metadata <- read.table(
+  metadata_file,
+  header = FALSE,
+  sep = "\t",
+  stringsAsFactors = FALSE,
+  quote = "",
+  comment.char = ""
+)
+
+if (ncol(geo_metadata) != 4) {
+  stop(
+    metadata_file,
+    "must contain exactly four columns: ",
+    "key, continent, country, and city."
+  )
+}
+
+colnames(geo_metadata) <- c(
+  "key",
+  "continent",
+  "country",
+  "city"
+)
+
+geo_metadata <- geo_metadata %>%
+  mutate(
+    across(everything(), trimws)
+  )
+
+# ----------------------------- #
+# Construct metadata for all WWTPs
+# ----------------------------- #
+
+# The WWTP list comes from the abundance table,
+# which only contains the 73 WWTPs with at least one target genus detected.
+
+wwtp_metadata <- abundance_data %>%
+  distinct(WWTP = Sample) %>%
+  mutate(
+    # Convert identifiers such as 076-IN-18 to IN-18.
+    key = sub("^[0-9]+-", "", WWTP),
+    key = trimws(key)
+  ) %>%
+  left_join(
+    geo_metadata,
+    by = "key"
+  ) %>%
+  mutate(
+    continent = ifelse(
+      is.na(continent) | continent == "",
+      "Unknown",
+      continent
+    ),
+    country = ifelse(
+      is.na(country) | country == "",
+      "Unknown",
+      country
+    )
+  ) %>%
+  distinct(
+    WWTP,
+    key,
+    continent,
+    country,
+    city
+  )
+
+unmatched_wwtps <- wwtp_metadata %>%
+  filter(
+    continent == "Unknown" |
+      country == "Unknown"
+  ) %>%
+  pull(WWTP)
+
+if (length(unmatched_wwtps) > 0) {
+  warning(
+    "Geographic metadata could not be resolved for: ",
+    paste(unmatched_wwtps, collapse = ", ")
+  )
+}
+
+# ----------------------------- #
+# Sum relative abundance by genus and WWTP
+# ----------------------------- #
+
+genus_sum <- abundance_data %>%
+  filter(
+    !is.na(genus),
+    genus != "",
+    genus %in% target_genera
+  ) %>%
+  group_by(
+    genus,
+    WWTP = Sample
+  ) %>%
+  summarise(
+    RA = sum(abundance, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+# ----------------------------- #
+# Define WWTP order
+# ----------------------------- #
+
+continent_levels <- c(
+  "Asia",
+  "Europe",
+  "North America",
+  "South America",
+  "Oceania",
+  "Africa",
+  "Unknown"
+)
+
+wwtp_metadata <- wwtp_metadata %>%
+  mutate(
+    continent = factor(
+      continent,
+      levels = continent_levels
+    )
+  ) %>%
+  arrange(
+    continent,
+    country,
+    key
+  )
+
+wwtp_order <- wwtp_metadata$WWTP
+
+wwtp_metadata <- wwtp_metadata %>%
+  mutate(
+    WWTP = factor(
+      WWTP,
+      levels = wwtp_order
+    )
+  )
+
+# ----------------------------- #
+# Complete the genus × WWTP grid
+# ----------------------------- #
+
+# Every target genus is represented for every WWTP. Missing
+# combinations are assigned a relative abundance of zero.
+plot_data <- tidyr::expand_grid(
+  genus = target_genera,
+  WWTP = wwtp_order
+) %>%
+  left_join(
+    genus_sum,
+    by = c(
+      "genus",
+      "WWTP"
+    )
+  ) %>%
+  left_join(
+    wwtp_metadata %>%
+      mutate(WWTP = as.character(WWTP)),
+    by = "WWTP"
+  ) %>%
+  mutate(
+    RA = replace_na(RA, 0),
+    WWTP = factor(
+      WWTP,
+      levels = wwtp_order
+    )
+  )
+
+# ----------------------------- #
+# Order genera by mean abundance
+# ----------------------------- #
+
+genus_order <- plot_data %>%
+  group_by(genus) %>%
+  summarise(
+    mean_RA = mean(RA, na.rm = TRUE),
+    .groups = "drop"
+  ) %>%
+  arrange(desc(mean_RA)) %>%
+  pull(genus)
+
+# Reverse the factor levels so that the most abundant genus
+# appears at the top of the heatmap.
+plot_data <- plot_data %>%
+  mutate(
+    genus = factor(
+      genus,
+      levels = rev(genus_order)
+    )
+  )
+
+# ----------------------------- #
+# Define abundance bins and labels
+# ----------------------------- #
+
+plot_data <- plot_data %>%
+  mutate(
+    RA_bin = case_when(
+      RA > 1    ~ ">1%",
+      RA > 0.1  ~ "0.1%-1%",
+      RA > 0.01 ~ "0.01%-0.1%",
+      RA > 0    ~ "<0.01%",
+      TRUE      ~ NA_character_
+    ),
+    RA_bin = factor(
+      RA_bin,
+      levels = c(
+        ">1%",
+        "0.1%-1%",
+        "0.01%-0.1%",
+        "<0.01%"
+      )
+    ),
+    RA_label = case_when(
+      RA == 0 ~ "",
+      TRUE ~ sprintf(
+        "%.1f",
+        round(RA, 1)
+      )
+    )
+  )
+
+# ----------------------------- #
+# Fill colors
+# ----------------------------- #
+
+fill_values <- c(
+  ">1%"        = "#d7301f",
+  "0.1%-1%"    = "#fc8d59",
+  "0.01%-0.1%" = "#fdd49e",
+  "<0.01%"     = "#fef0d9"
+)
+
+# ----------------------------- #
+# Construct continent-based axis-label colors
+# ----------------------------- #
+
+# Assign alternating red and black colors to consecutive
+# continent blocks.
+continent_color_table <- wwtp_metadata %>%
+  arrange(
+    continent,
+    country,
+    key
+  ) %>%
+  distinct(continent) %>%
+  mutate(
+    label_color = rep(
+      c("#b2182b", "black"),
+      length.out = n()
+    )
+  )
+
+wwtp_label_data <- wwtp_metadata %>%
+  left_join(
+    continent_color_table,
+    by = "continent"
+  ) %>%
+  arrange(WWTP)
+
+wwtp_color_vector <- wwtp_label_data$label_color
+names(wwtp_color_vector) <- as.character(
+  wwtp_label_data$WWTP
+)
+
+axis_label_colors <- wwtp_color_vector[wwtp_order]
+axis_label_colors[is.na(axis_label_colors)] <- "black"
+
+# Use HTML labels so that each WWTP label can be colored
+# independently and rendered consistently by ggtext.
+wwtp_axis_labels <- setNames(
+  paste0(
+    "<span style='color:",
+    axis_label_colors,
+    ";'>",
+    wwtp_order,
+    "</span>"
+  ),
+  wwtp_order
+)
+
+# ----------------------------- #
+# Generate Figure S15
+# ----------------------------- #
+
+p_FigS15 <- ggplot(
+  plot_data,
+  aes(
+    x = WWTP,
+    y = genus
+  )
+) +
+  geom_tile(
+    aes(fill = RA_bin),
+    color = "white",
+    linewidth = 0.2
+  ) +
+  geom_text(
+    aes(label = RA_label),
+    size = 2
+  ) +
+  scale_fill_manual(
+    values = fill_values,
+    name = "Relative abundance",
+    drop = FALSE,
+    na.translate = FALSE,
+    na.value = "white"
+  ) +
+  scale_x_discrete(
+    labels = wwtp_axis_labels,
+    drop = FALSE
+  ) +
+  scale_y_discrete(
+    labels = function(x) {
+      sub("^g__", "", x)
+    },
+    drop = FALSE
+  ) +
+  theme_bw() +
+  theme(
+    panel.grid = element_blank(),
+    axis.title = element_blank(),
+    axis.text.y = element_text(
+      size = 9,
+      color = "black"
+    ),
+    axis.text.x = ggtext::element_markdown(
+      angle = 90,
+      hjust = 1,
+      vjust = 0.5,
+      size = 7
+    ),
+    legend.position = "bottom",
+    legend.title = element_text(size = 11),
+    legend.text = element_text(size = 10)
+  )
+
+p_FigS15
+
+# ----------------------------- #
+# Export
+# ----------------------------- #
+
+ggsave(
+  filename = output_file,
+  plot = p_FigS15,
+  width = 16,
+  height = 2.9,
+  useDingbats = FALSE
+)
+
+# ----------------------------- #
+# Record the R environment
+# ----------------------------- #
+
+if (!dir.exists("../envs")) {
+  dir.create(
+    "../envs",
+    recursive = TRUE
+  )
+}
+
+writeLines(
+  capture.output(sessionInfo()),
+  "../envs/FigS15.sessionInfo.txt"
+)

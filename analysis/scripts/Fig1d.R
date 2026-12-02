@@ -6,6 +6,8 @@
 ##   - sources/Fig1d_rRNA_whole_catalog.tsv
 ##     Required columns:
 ##       Domain_subset, Group, Feature, Positive, Total, Percentage, Length_rule
+##       length filtration: 80 bp for 5S, 1,200 bp for bacterial 16S, 
+##       900 bp for archaeal 16S and 1,900 bp for 23S (see below)
 ##   - sources/Fig1d_BGC_whole_catalog_genomes.tsv
 ##     Required columns:
 ##       genome, Catalog, Quality, Domain, region_count,

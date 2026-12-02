@@ -1,164 +1,178 @@
 ############################################################
-## Fig S4 — Bacteria PD/PG summary (three aligned bar panels)
+## Figure S4: BGC recovery within shared species
 ##
-## Input:
-##   - sources/FigS4.txt (tab-delimited; header required)
-##     Required columns:
-##       Clade, Percent_PD, gtdb_PD, midas_PD, midas_PG
+## Inputs:
+##   - sources/FigS4_BGC.tsv
+##   - sources/FigS4_summary.tsv
 ##
-## Output:
-##   - figures/FigS4.pre.pdf
-##
+## Outputs:
+##   - figures/FigS4.pdf
+##   #- figures/FigS4.png (600 dpi)
+##   - ../envs/FigS4.sessionInfo.txt
 ############################################################
 
 suppressPackageStartupMessages({
   library(ggplot2)
-  library(tidyr)
   library(dplyr)
-  library(ggpubr)
+  library(patchwork)
+  library(grid)
 })
 
-if (!dir.exists("figures")) dir.create("figures", recursive = TRUE)
+# ----------------------------- #
+# settings
+# ----------------------------- #
 
-data <- read.table("sources/FigS4.txt", header = TRUE, sep = "\t", stringsAsFactors = FALSE)
+group_colors <- c("MiDAS-HQ" = "#ed665dFF", "GWASMC" = "#59a14f")
+group_levels <- c("GWASMC", "MiDAS-HQ")
+base_text_size <- 9
+value_text_size <- 2.7
+median_y_offset <- 0.50
+point_size <- 0.35
+point_alpha <- 0.17
+#png_dpi <- 600
 
-required_cols <- c("Clade", "Percent_PD", "gtdb_PD", "midas_PD", "midas_PG")
-missing_cols <- setdiff(required_cols, colnames(data))
-if (length(missing_cols) > 0) {
-  stop("Missing required columns in sources/FigS4.txt: ", paste(missing_cols, collapse = ", "))
+dir.create("figures", showWarnings = FALSE, recursive = TRUE)
+dir.create("../envs", showWarnings = FALSE, recursive = TRUE)
+
+theme_base <- function(show_y_text = TRUE) {
+  theme_classic(base_size = base_text_size, base_family = "sans") +
+    theme(
+      legend.position = "none",
+      panel.background = element_rect(fill = "white", colour = NA),
+      plot.background = element_rect(fill = "white", colour = NA),
+      panel.grid = element_blank(),
+      axis.line.x = element_line(linewidth = 0.4, colour = "black"),
+      axis.line.y = element_blank(),
+      axis.ticks.x = element_line(linewidth = 0.4, colour = "black"),
+      axis.ticks.y = element_blank(),
+      axis.ticks.length = unit(0.12, "cm"),
+      axis.text = element_text(colour = "black"),
+      axis.text.y = if (show_y_text) element_text(colour = "black") else element_blank(),
+      axis.title.y = element_blank(),
+      axis.title.x = element_text(margin = margin(t = 6)),
+      plot.title = element_blank(),
+      plot.subtitle = element_blank(),
+      plot.margin = margin(6, 9, 5, 5),
+      plot.tag = element_text(size = 11, face = "plain"),
+      plot.tag.position = "topleft"
+    )
 }
 
-clade_levels <- rev(unique(data$Clade))
+figure_width <- 8.6
+figure_height <- 3.8
 
 # ----------------------------- #
-# Panel 1: Total PD (Percent_PD)
+# Load prepared figure inputs
 # ----------------------------- #
-data_selected_TPD <- data[, c("Clade", "Percent_PD")]
-data_selected_TPD$Clade <- factor(data_selected_TPD$Clade, levels = clade_levels)
 
-data_long1 <- tidyr::pivot_longer(
-  data_selected_TPD,
-  cols = "Percent_PD",
-  names_to = "variable",
-  values_to = "value"
-)
+data <- read.delim("sources/FigS4_BGC.tsv", stringsAsFactors = FALSE)
+summary <- read.delim("sources/FigS4_summary.tsv", stringsAsFactors = FALSE)
 
-p1 <- ggplot(data_long1, aes(x = value, y = Clade)) +
-  geom_bar(
-    aes(y = Clade, x = 100, fill = variable),
-    stat = "identity",
-    position = position_dodge2(width = 1, preserve = "single"),
-    color = "#595959",
-    fill = "white",
-    alpha = 1
-  ) +
-  geom_bar(
-    stat = "identity",
-    position = "identity",
-    color = "#595959",
-    fill = "#A6A6A6",
-    alpha = 1
-  ) +
-  geom_text(
-    aes(x = 20, label = sprintf("%.1f%%", value)),
-    position = position_dodge2(width = 1, preserve = "single"),
-    hjust = 0.2,
-    vjust = 0.5,
-    color = "black"
-  ) +
-  labs(x = "", y = "") +
-  theme(
-    axis.title.x = element_blank(),
-    axis.text.x = element_blank()
-  )
+data$Catalog <- factor(data$Catalog, levels = group_levels)
+summary$Catalog <- factor(summary$Catalog, levels = group_levels)
+data_all <- data %>% filter(Cohort == "HQ_shared")
+data_quality <- data %>% filter(Cohort == "HQ_quality")
+lengths_all <- data_all %>% filter(Length_eligible == 1)
+lengths_quality <- data_quality %>% filter(Length_eligible == 1)
+summary_all <- summary %>% filter(Cohort == "HQ_shared")
+summary_quality <- summary %>% filter(Cohort == "HQ_quality")
+
 
 # ----------------------------- #
-# Panel 2: Relative taxon PD (gtdb_PD vs midas_PD)
+# Panels a-b: all matched pairs
 # ----------------------------- #
-data_selected_RPD <- data[, c("Clade", "gtdb_PD", "midas_PD")]
-data_selected_RPD$Clade <- factor(data_selected_RPD$Clade, levels = clade_levels)
 
-data_long2 <- tidyr::pivot_longer(
-  data_selected_RPD,
-  cols = c("gtdb_PD", "midas_PD"),
-  names_to = "variable",
-  values_to = "value"
-)
+# Panel a
+p_a <- ggplot(data_all, aes(x = Complete_regions, y = Catalog, fill = Catalog)) +
+  geom_violin(orientation = "y", scale = "width", trim = TRUE,
+    width = 0.62, linewidth = 0.25, colour = "black", alpha = 0.88) +
+  geom_point(position = position_jitter(width = 0, height = 0.055, seed = 20261113),
+    colour = "black", size = point_size, alpha = point_alpha) +
+  geom_boxplot(orientation = "y", width = 0.16, outlier.shape = NA,
+    fill = "white", linewidth = 0.3) +
+  geom_text(data = summary_all %>% filter(Metric == "Complete_regions"),
+    aes(x = Median, y = Catalog, label = format(round(Median), trim = TRUE, scientific = FALSE)),
+    inherit.aes = FALSE, nudge_y = median_y_offset, size = value_text_size) +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.82), name = NULL) +
+  scale_x_continuous(breaks = c(0, 10, 20, 30, 40),
+    expand = expansion(mult = c(0.02, 0.06))) +
+  coord_cartesian(xlim = c(-0.8, 41), clip = "off") +
+  labs(x = "Complete predicted BGC regions per MAG") +
+  theme_base(show_y_text = TRUE)
 
-p2 <- ggplot(data_long2, aes(y = Clade, x = value, fill = variable)) +
-  geom_bar(
-    aes(y = Clade, x = 100, fill = variable),
-    stat = "identity",
-    position = position_dodge2(width = 1, preserve = "single"),
-    color = "#595959",
-    fill = "white",
-    alpha = 1
-  ) +
-  geom_bar(
-    stat = "identity",
-    position = position_dodge2(width = 1, preserve = "single")
-  ) +
-  labs(x = "", y = "") +
-  scale_fill_manual(values = c("gtdb_PD" = "#E1872799", "midas_PD" = "#7876B1FF")) +
-  theme_void() +
-  theme(
-    axis.title.x = element_blank(),
-    axis.text.x = element_blank(),
-    legend.position = "none"
-  )
-
-# ----------------------------- #
-# Panel 3: MiDAS PG (midas_PG)
-# ----------------------------- #
-data_selected_PG <- data[, c("Clade", "midas_PG")]
-data_selected_PG$Clade <- factor(data_selected_PG$Clade, levels = clade_levels)
-
-data_long3 <- tidyr::pivot_longer(
-  data_selected_PG,
-  cols = "midas_PG",
-  names_to = "variable",
-  values_to = "value"
-)
-
-p3 <- ggplot(data_long3, aes(x = value, y = Clade, fill = variable)) +
-  geom_bar(
-    aes(y = Clade, x = 100, fill = variable),
-    stat = "identity",
-    position = position_dodge2(width = 1, preserve = "single"),
-    color = "#595959",
-    fill = "white",
-    alpha = 1
-  ) +
-  geom_bar(stat = "identity", position = "dodge") +
-  geom_text(
-    aes(x = 20, label = sprintf("%.1f%%", value)),
-    position = position_dodge2(width = 1, preserve = "single"),
-    hjust = 0.2,
-    vjust = 0.5,
-    color = "black"
-  ) +
-  scale_fill_manual(values = c("midas_PG" = "#7876B1FF")) +
-  labs(x = "", y = "") +
-  theme_void() +
-  theme(
-    axis.title.x = element_blank(),
-    axis.text.x = element_blank(),
-    legend.position = "none"
-  )
+# Panel b
+p_b <- ggplot(lengths_all, aes(x = Median_region_length_kb, y = Catalog, fill = Catalog)) +
+  geom_violin(orientation = "y", scale = "width", trim = TRUE,
+    width = 0.62, linewidth = 0.25, colour = "black", alpha = 0.88) +
+  geom_point(position = position_jitter(width = 0, height = 0.055, seed = 20261113),
+    colour = "black", size = point_size, alpha = point_alpha) +
+  geom_boxplot(orientation = "y", width = 0.16, outlier.shape = NA,
+    fill = "white", linewidth = 0.3) +
+  geom_text(data = summary_all %>% filter(Metric == "Median_region_length_kb"),
+    aes(x = Median, y = Catalog, label = sprintf("%.2f", Median)),
+    inherit.aes = FALSE, nudge_y = median_y_offset, size = value_text_size) +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.82), name = NULL) +
+  scale_x_continuous(breaks = c(0, 20, 40, 60, 80),
+    expand = expansion(mult = c(0.02, 0.06))) +
+  coord_cartesian(xlim = c(0, 82), clip = "off") +
+  labs(x = "Median region length per MAG (kbp)") +
+  theme_base(show_y_text = FALSE)
 
 # ----------------------------- #
-# Combine and export
+# Panels c-d: quality-comparable pairs
 # ----------------------------- #
-p_combined <- ggpubr::ggarrange(
-  p1, p2, p3,
-  ncol = 3,
-  common.legend = TRUE,
-  legend = "bottom",
-  widths = c(5, 2.5, 1.5)
-)
 
-p_combined
+# Panel c
+p_c <- ggplot(data_quality, aes(x = Complete_regions, y = Catalog, fill = Catalog)) +
+  geom_violin(orientation = "y", scale = "width", trim = TRUE,
+    width = 0.62, linewidth = 0.25, colour = "black", alpha = 0.88) +
+  geom_point(position = position_jitter(width = 0, height = 0.055, seed = 20261113),
+    colour = "black", size = point_size, alpha = point_alpha) +
+  geom_boxplot(orientation = "y", width = 0.16, outlier.shape = NA,
+    fill = "white", linewidth = 0.3) +
+  geom_text(data = summary_quality %>% filter(Metric == "Complete_regions"),
+    aes(x = Median, y = Catalog, label = format(round(Median), trim = TRUE, scientific = FALSE)),
+    inherit.aes = FALSE, nudge_y = median_y_offset, size = value_text_size) +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.82), name = NULL) +
+  scale_x_continuous(breaks = c(0, 10, 20, 30, 40),
+    expand = expansion(mult = c(0.02, 0.06))) +
+  coord_cartesian(xlim = c(-0.8, 41), clip = "off") +
+  labs(x = "Complete predicted BGC regions per MAG") +
+  theme_base(show_y_text = TRUE)
 
-ggsave("figures/FigS4.pre.pdf", p_combined, width = 9, height = 12)
+# Panel d
+p_d <- ggplot(lengths_quality, aes(x = Median_region_length_kb, y = Catalog, fill = Catalog)) +
+  geom_violin(orientation = "y", scale = "width", trim = TRUE,
+    width = 0.62, linewidth = 0.25, colour = "black", alpha = 0.88) +
+  geom_point(position = position_jitter(width = 0, height = 0.055, seed = 20261113),
+    colour = "black", size = point_size, alpha = point_alpha) +
+  geom_boxplot(orientation = "y", width = 0.16, outlier.shape = NA,
+    fill = "white", linewidth = 0.3) +
+  geom_text(data = summary_quality %>% filter(Metric == "Median_region_length_kb"),
+    aes(x = Median, y = Catalog, label = sprintf("%.2f", Median)),
+    inherit.aes = FALSE, nudge_y = median_y_offset, size = value_text_size) +
+  scale_fill_manual(values = group_colors, guide = "none") +
+  scale_y_discrete(limits = group_levels, expand = expansion(add = 0.82), name = NULL) +
+  scale_x_continuous(breaks = c(0, 20, 40, 60, 80),
+    expand = expansion(mult = c(0.02, 0.06))) +
+  coord_cartesian(xlim = c(0, 82), clip = "off") +
+  labs(x = "Median region length per MAG (kbp)") +
+  theme_base(show_y_text = FALSE)
 
+p_combined <- ((p_a | p_b) / (p_c | p_d)) +
+  plot_annotation(tag_levels = "a")
+
+# ----------------------------- #
+# Assemble and export
+# ----------------------------- #
+
+ggsave("figures/FigS4.pdf", p_combined, device = cairo_pdf,
+  width = figure_width, height = figure_height, units = "in", bg = "white")
+#ggsave("figures/FigS4.png", p_combined,
+#  width = figure_width, height = figure_height, units = "in",
+#  dpi = png_dpi, type = "cairo", bg = "white")
+if (interactive()) print(p_combined)
 writeLines(capture.output(sessionInfo()), "../envs/FigS4.sessionInfo.txt")

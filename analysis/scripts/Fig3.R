@@ -21,7 +21,7 @@
 ##   - figures/Fig3.pdf
 ##   #- results/Fig3c_comparison.tsv
 ##   #- results/Fig3c_summary_statistics.tsv
-##   - ../envs/Fig.3.sessionInfo.txt
+##   - ../envs/Fig3.sessionInfo.txt
 ############################################################
 
 suppressPackageStartupMessages({
@@ -36,7 +36,7 @@ suppressPackageStartupMessages({
 input_reference <- "sources/Fig3b.xlsx"
 input_gwasmc <- "sources/Fig3b_GWASMC_recovery.tsv"
 input_core <- "sources/Fig3c.xlsx"
-output_figure <- "figures/Fig.3.pdf"
+output_figure <- "figures/Fig3.pdf"
 
 for (directory in c("figures", "results", "../envs")) {
   if (!dir.exists(directory)) dir.create(directory, recursive = TRUE)
@@ -427,5 +427,5 @@ ggsave(
   height = 16,
   bg = "white"
 )
-writeLines(capture.output(sessionInfo()), "../envs/Fig.3.sessionInfo.txt")
+writeLines(capture.output(sessionInfo()), "../envs/Fig3.sessionInfo.txt")
 

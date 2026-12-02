@@ -7,9 +7,10 @@
 ##   across countries/regions.
 ##
 ##   Relative abundance is first summed at the genus level for
-##   each WWTP and then averaged across all WWTPs within each
-##   country. A genus not detected in a WWTP is assigned a
-##   relative abundance of zero before country-level averaging.
+##   each WWTP and then averaged within each country or region
+##   across the 73 WWTPs in sources/Fig5b1.tsv, i.e. those in which
+##   at least one target genus was detected. Within these WWTPs,
+##   a genus that was not detected counts as zero
 ##
 ## Inputs:
 ##   - sources/Fig5b1.tsv
@@ -152,9 +153,9 @@ geo_metadata <- geo_metadata %>%
 # ----------------------------- #
 # Construct metadata for all WWTPs
 # ----------------------------- #
+# The WWTP list comes from the abundance table, 
+# which only contains the 73 WWTPs with at least one target genus detected.
 
-# The complete WWTP list is derived from the full abundance table,
-# rather than only from WWTPs where a target genus was detected.
 wwtp_geo <- abundance_data %>%
   distinct(WWTP = Sample) %>%
   mutate(
@@ -249,9 +250,9 @@ wwtp_genus_full <- tidyr::expand_grid(
 # ----------------------------- #
 # Calculate country-level means
 # ----------------------------- #
+# Mean relative abundance across the included WWTPs in each country; u
+# ndetected genera count as zero.
 
-# Mean relative abundance is calculated across all WWTPs in
-# each country, including WWTPs in which the genus is absent.
 country_mean <- wwtp_genus_full %>%
   group_by(
     genus,

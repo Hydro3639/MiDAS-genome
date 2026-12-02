@@ -1,503 +1,189 @@
 ############################################################
-## Figure S12 — WWTP-level distribution of nitrite oxidizers
-##
-## Description:
-##   This script generates a discrete heatmap showing the
-##   relative abundance of seven target nitrite-oxidizing
-##   genera across individual wastewater treatment plants.
-##
-##   Relative abundance is summed at the genus level within
-##   each WWTP. Missing genus–WWTP combinations are assigned
-##   a relative abundance of zero.
+## Figure S12: sensitivity of genus-pathway classifications
 ##
 ## Inputs:
-##   - sources/Fig5b1.tsv
-##       Species-level abundance table containing:
-##       gtdb.r226, abundance, and Sample
+##   - sources/FigS12_category_counts.tsv
+##   - sources/FigS12_stability_counts.tsv
+##   - sources/FigS12_transition_counts.tsv
 ##
-##   - sources/Fig5b2.tsv
-##       Tab-delimited WWTP metadata without a header:
-##       key, continent, country, and city
-##
-## Output:
+## Outputs:
 ##   - figures/FigS12.pdf
-##
-## Notes:
-##   - Relative abundance values are assumed to be expressed
-##     as percentages (e.g. 2.3 represents 2.3%).
-##   - WWTPs are ordered by continent, country, and sample key.
-##   - Genera are ordered by their mean relative abundance
-##     across all WWTPs.
+##   #- figures/FigS12.png (600 dpi)
+##   - ../envs/FigS12.sessionInfo.txt
 ############################################################
 
 suppressPackageStartupMessages({
-  library(dplyr)
-  library(tidyr)
-  library(stringr)
   library(ggplot2)
-  library(ggtext)
+  library(patchwork)
+  library(grid)
 })
 
 # ----------------------------- #
-# Input and output paths
+# Shared settings
 # ----------------------------- #
 
-abundance_file <- "sources/Fig5b1.tsv"
-metadata_file  <- "sources/Fig5b2.tsv"
-output_file    <- "figures/FigS12.pdf"
+cutoff_levels <- c("70/30", "80/20", "90/10")
+cutoff_labels <- c("70/30" = "70/30", "80/20" = "80/20\n(reference)",
+  "90/10" = "90/10")
+category_levels <- c("Conserved present", "Mixed", "Conserved absent")
+category_colors <- c("Conserved present" = "#4C78A8", "Mixed" = "#F2A541",
+  "Conserved absent" = "#D9DDE2")
+stability_colors <- c("Unchanged from 80/20" = "#5A93B2", "Changed" = "#ED665D")
+transition_colors <- c("Same category" = "#5A93B2", "Different category" = "#ED665D",
+  "Zero" = "#F4F5F6")
+base_text_size <- 12
+value_text_size <- 3.4
+matrix_text_size <- 3.5
+figure_width <- 9.1
+figure_height <- 8.2
+#png_dpi <- 600
 
-if (!dir.exists("figures")) {
-  dir.create("figures", recursive = TRUE)
+dir.create("figures", showWarnings = FALSE, recursive = TRUE)
+dir.create("../envs", showWarnings = FALSE, recursive = TRUE)
+
+theme_base <- function() {
+  theme_classic(base_size = base_text_size, base_family = "sans") +
+    theme(
+      legend.position = "bottom",
+      legend.title = element_blank(),
+      legend.text = element_text(size = 10),
+      legend.key.size = unit(0.3, "cm"),
+      axis.text = element_text(colour = "black", size = 10),
+      axis.title.x = element_text(margin = margin(t = 7)),
+      axis.ticks.x = element_blank(),
+      plot.tag = element_text(size = 14, face = "plain"),
+      plot.tag.position = "topleft",
+      plot.margin = margin(7, 9, 5, 5)
+    )
 }
 
-required_files <- c(
-  abundance_file,
-  metadata_file
+format_count <- function(x) format(x, big.mark = ",", trim = TRUE, scientific = FALSE)
+
+# ----------------------------- #
+# Load prepared figure inputs
+# ----------------------------- #
+
+categories <- read.delim("sources/FigS12_category_counts.tsv", stringsAsFactors = FALSE)
+stability <- read.delim("sources/FigS12_stability_counts.tsv", stringsAsFactors = FALSE)
+transitions <- read.delim("sources/FigS12_transition_counts.tsv", stringsAsFactors = FALSE)
+
+# Category labels: conserved absent at the bottom, conserved present at the top.
+categories$Cutoff <- factor(categories$Cutoff, levels = cutoff_levels)
+categories$Status <- factor(categories$Status, levels = rev(category_levels))
+categories <- categories[order(categories$Cutoff, categories$Status), ]
+categories$Label_y <- ave(categories$Percentage, categories$Cutoff,
+  FUN = function(x) cumsum(x) - x / 2)
+categories$Label <- sprintf("%.1f%%", categories$Percentage)
+categories$Label_colour <- ifelse(categories$Status == "Conserved present", "white", "#202020")
+
+# Aggregate labels: percentages of all 6,094 genus-pathway combinations.
+stability$Cutoff <- factor(stability$Cutoff, levels = cutoff_levels)
+stability <- stability[order(stability$Cutoff), ]
+stability$Unchanged_label <- paste0(format_count(stability$Unchanged), "\n(",
+  sprintf("%.1f", stability$Unchanged_pct), "%)")
+stability$Changed_label <- paste0(format_count(stability$Changed), " (",
+  sprintf("%.1f", stability$Changed_pct), "%)")
+stability_long <- rbind(
+  data.frame(Cutoff = stability$Cutoff, Stability = "Unchanged from 80/20", Count = stability$Unchanged),
+  data.frame(Cutoff = stability$Cutoff, Stability = "Changed", Count = stability$Changed)
 )
+stability_long$Stability <- factor(stability_long$Stability, levels = names(stability_colors))
 
-missing_files <- required_files[!file.exists(required_files)]
+# Matrix labels: percentages within each original 80/20 category (row).
+transitions$Baseline_status <- factor(transitions$Baseline_status, levels = rev(category_levels))
+transitions$Alternative_status <- factor(transitions$Alternative_status, levels = category_levels)
+transitions$Tile <- ifelse(transitions$Count == 0, "Zero", transitions$Change)
+transitions$Label <- ifelse(transitions$Count == 0, "0",
+  paste0(format_count(transitions$Count), "\n(",
+    sprintf("%.1f", transitions$Percentage_of_baseline_category), "%)"))
+transitions$Label_colour <- ifelse(transitions$Count == 0, "#777777",
+  ifelse(transitions$Change == "Same category", "white", "#202020"))
 
-if (length(missing_files) > 0) {
-  stop(
-    "Missing input file(s): ",
-    paste(missing_files, collapse = ", ")
-  )
+# ----------------------------- #
+# Panel a: category proportions
+# ----------------------------- #
+
+p_a <- ggplot(categories, aes(x = Cutoff, y = Percentage, fill = Status)) +
+  geom_col(width = 0.58, position = position_stack(reverse = TRUE),
+    colour = "white", linewidth = 0.3) +
+  geom_text(aes(y = Label_y, label = Label, colour = Label_colour),
+    size = value_text_size, show.legend = FALSE) +
+  scale_colour_identity() +
+  scale_fill_manual(values = category_colors, breaks = category_levels) +
+  scale_x_discrete(labels = cutoff_labels, expand = expansion(add = 0.65)) +
+  scale_y_continuous(limits = c(0, 108), breaks = seq(0, 100, 20),
+    expand = expansion(mult = 0)) +
+  guides(fill = guide_legend(nrow = 1)) +
+  labs(x = "Conservation cutoffs (present/absent)",
+    y = "Genus-pathway combinations (%)", tag = "a") +
+  theme_base()
+
+# ----------------------------- #
+# Panel b: aggregate classification changes
+# ----------------------------- #
+
+p_b <- ggplot(stability_long, aes(x = Cutoff, y = Count, fill = Stability)) +
+  geom_col(width = 0.58, position = position_stack(reverse = TRUE),
+    colour = "white", linewidth = 0.3) +
+  geom_text(data = stability, aes(x = Cutoff, y = Unchanged / 2, label = Unchanged_label),
+    inherit.aes = FALSE, colour = "white", size = 3.1, lineheight = 1.2) +
+  geom_text(data = stability, aes(x = Cutoff, y = Total + 185, label = Changed_label),
+    inherit.aes = FALSE, colour = "#B9423B", size = value_text_size, vjust = 0) +
+  scale_fill_manual(values = stability_colors, breaks = names(stability_colors)) +
+  scale_x_discrete(labels = cutoff_labels, expand = expansion(add = 0.65)) +
+  scale_y_continuous(limits = c(0, 6990), breaks = c(0, 2000, 4000, 6000),
+    labels = format_count, expand = expansion(mult = 0)) +
+  guides(fill = guide_legend(nrow = 1)) +
+  labs(x = "Conservation cutoffs (present/absent)",
+    y = "Genus-pathway combinations (n)", tag = "b") +
+  theme_base()
+
+# ----------------------------- #
+# Panels c-d: category transition matrices
+# ----------------------------- #
+
+matrix_panel <- function(cutoff, tag) {
+  axis_labels <- c("Conserved present" = "Conserved\npresent", "Mixed" = "Mixed",
+    "Conserved absent" = "Conserved\nabsent")
+  ggplot(transitions[transitions$Cutoff == cutoff, ],
+    aes(x = Alternative_status, y = Baseline_status, fill = Tile)) +
+    geom_tile(colour = "white", linewidth = 0.8) +
+    geom_text(aes(label = Label, colour = Label_colour), size = matrix_text_size,
+      lineheight = 1.2, show.legend = FALSE) +
+    scale_colour_identity() +
+    scale_fill_manual(values = transition_colors,
+      breaks = c("Same category", "Different category"), drop = FALSE) +
+    scale_x_discrete(labels = axis_labels, limits = category_levels,
+      expand = expansion(mult = 0)) +
+    scale_y_discrete(labels = axis_labels, limits = rev(category_levels),
+      expand = expansion(mult = 0)) +
+    coord_fixed() +
+    guides(fill = guide_legend(nrow = 1)) +
+    labs(x = paste("Classification at", cutoff),
+      y = "Original classification (80/20)", tag = tag) +
+    theme_base() +
+    theme(axis.line = element_blank(), axis.ticks = element_blank())
 }
 
-# ----------------------------- #
-# Target genera
-# ----------------------------- #
+# Panel c: 80/20 to 70/30.
+p_c <- matrix_panel("70/30", "c")
 
-target_genera <- c(
-  "g__BQWY01",
-  "g__JAHBWI01",
-  "g__Nitrospira_A",
-  "g__Nitrospira_D",
-  "g__Nitrospira_G",
-  "g__Nitrospira_C",
-  "g__Nitrotoga"
-)
+# Panel d: 80/20 to 90/10.
+p_d <- matrix_panel("90/10", "d")
 
 # ----------------------------- #
-# Read and validate abundance data
+# Assemble and export
 # ----------------------------- #
 
-abundance_data <- read.table(
-  abundance_file,
-  header = TRUE,
-  sep = "\t",
-  stringsAsFactors = FALSE,
-  check.names = FALSE
-)
+p_upper <- (p_a | p_b) + plot_layout(guides = "keep")
+p_lower <- ((p_c | p_d) + plot_layout(guides = "collect")) &
+  theme(legend.position = "bottom")
+p_combined <- (p_upper / p_lower) + plot_layout(heights = c(1, 1))
 
-required_abundance_columns <- c(
-  "gtdb.r226",
-  "abundance",
-  "Sample"
-)
-
-missing_abundance_columns <- setdiff(
-  required_abundance_columns,
-  colnames(abundance_data)
-)
-
-if (length(missing_abundance_columns) > 0) {
-  stop(
-    "Missing required columns in ",
-    abundance_file,
-    ": ",
-    paste(missing_abundance_columns, collapse = ", ")
-  )
-}
-
-abundance_data <- abundance_data %>%
-  mutate(
-    Sample = trimws(Sample),
-    gtdb.r226 = trimws(gtdb.r226),
-    abundance = as.numeric(abundance),
-    
-    # Extract genus-level GTDB taxonomy while retaining
-    # suffixes such as Nitrospira_A, Nitrospira_D, and
-    # Nitrospira_G.
-    genus = stringr::str_extract(
-      gtdb.r226,
-      "g__[^;\\s]+"
-    ),
-    genus = trimws(genus)
-  )
-
-if (anyNA(abundance_data$abundance)) {
-  warning(
-    "Some abundance values could not be converted to numeric ",
-    "and will be treated as missing values."
-  )
-}
-
-# ----------------------------- #
-# Read and validate WWTP metadata
-# ----------------------------- #
-
-geo_metadata <- read.table(
-  metadata_file,
-  header = FALSE,
-  sep = "\t",
-  stringsAsFactors = FALSE,
-  quote = "",
-  comment.char = ""
-)
-
-if (ncol(geo_metadata) != 4) {
-  stop(
-    metadata_file,
-    "must contain exactly four columns: ",
-    "key, continent, country, and city."
-  )
-}
-
-colnames(geo_metadata) <- c(
-  "key",
-  "continent",
-  "country",
-  "city"
-)
-
-geo_metadata <- geo_metadata %>%
-  mutate(
-    across(everything(), trimws)
-  )
-
-# ----------------------------- #
-# Construct metadata for all WWTPs
-# ----------------------------- #
-
-# Derive the complete WWTP list from the full abundance table.
-# This retains WWTPs where none of the target genera were found.
-wwtp_metadata <- abundance_data %>%
-  distinct(WWTP = Sample) %>%
-  mutate(
-    # Convert identifiers such as 076-IN-18 to IN-18.
-    key = sub("^[0-9]+-", "", WWTP),
-    key = trimws(key)
-  ) %>%
-  left_join(
-    geo_metadata,
-    by = "key"
-  ) %>%
-  mutate(
-    continent = ifelse(
-      is.na(continent) | continent == "",
-      "Unknown",
-      continent
-    ),
-    country = ifelse(
-      is.na(country) | country == "",
-      "Unknown",
-      country
-    )
-  ) %>%
-  distinct(
-    WWTP,
-    key,
-    continent,
-    country,
-    city
-  )
-
-unmatched_wwtps <- wwtp_metadata %>%
-  filter(
-    continent == "Unknown" |
-      country == "Unknown"
-  ) %>%
-  pull(WWTP)
-
-if (length(unmatched_wwtps) > 0) {
-  warning(
-    "Geographic metadata could not be resolved for: ",
-    paste(unmatched_wwtps, collapse = ", ")
-  )
-}
-
-# ----------------------------- #
-# Sum relative abundance by genus and WWTP
-# ----------------------------- #
-
-genus_sum <- abundance_data %>%
-  filter(
-    !is.na(genus),
-    genus != "",
-    genus %in% target_genera
-  ) %>%
-  group_by(
-    genus,
-    WWTP = Sample
-  ) %>%
-  summarise(
-    RA = sum(abundance, na.rm = TRUE),
-    .groups = "drop"
-  )
-
-# ----------------------------- #
-# Define WWTP order
-# ----------------------------- #
-
-continent_levels <- c(
-  "Asia",
-  "Europe",
-  "North America",
-  "South America",
-  "Oceania",
-  "Africa",
-  "Unknown"
-)
-
-wwtp_metadata <- wwtp_metadata %>%
-  mutate(
-    continent = factor(
-      continent,
-      levels = continent_levels
-    )
-  ) %>%
-  arrange(
-    continent,
-    country,
-    key
-  )
-
-wwtp_order <- wwtp_metadata$WWTP
-
-wwtp_metadata <- wwtp_metadata %>%
-  mutate(
-    WWTP = factor(
-      WWTP,
-      levels = wwtp_order
-    )
-  )
-
-# ----------------------------- #
-# Complete the genus × WWTP grid
-# ----------------------------- #
-
-# Every target genus is represented for every WWTP. Missing
-# combinations are assigned a relative abundance of zero.
-plot_data <- tidyr::expand_grid(
-  genus = target_genera,
-  WWTP = wwtp_order
-) %>%
-  left_join(
-    genus_sum,
-    by = c(
-      "genus",
-      "WWTP"
-    )
-  ) %>%
-  left_join(
-    wwtp_metadata %>%
-      mutate(WWTP = as.character(WWTP)),
-    by = "WWTP"
-  ) %>%
-  mutate(
-    RA = replace_na(RA, 0),
-    WWTP = factor(
-      WWTP,
-      levels = wwtp_order
-    )
-  )
-
-# ----------------------------- #
-# Order genera by mean abundance
-# ----------------------------- #
-
-genus_order <- plot_data %>%
-  group_by(genus) %>%
-  summarise(
-    mean_RA = mean(RA, na.rm = TRUE),
-    .groups = "drop"
-  ) %>%
-  arrange(desc(mean_RA)) %>%
-  pull(genus)
-
-# Reverse the factor levels so that the most abundant genus
-# appears at the top of the heatmap.
-plot_data <- plot_data %>%
-  mutate(
-    genus = factor(
-      genus,
-      levels = rev(genus_order)
-    )
-  )
-
-# ----------------------------- #
-# Define abundance bins and labels
-# ----------------------------- #
-
-plot_data <- plot_data %>%
-  mutate(
-    RA_bin = case_when(
-      RA > 1    ~ ">1%",
-      RA > 0.1  ~ "0.1%-1%",
-      RA > 0.01 ~ "0.01%-0.1%",
-      RA > 0    ~ "<0.01%",
-      TRUE      ~ NA_character_
-    ),
-    RA_bin = factor(
-      RA_bin,
-      levels = c(
-        ">1%",
-        "0.1%-1%",
-        "0.01%-0.1%",
-        "<0.01%"
-      )
-    ),
-    RA_label = case_when(
-      RA == 0 ~ "",
-      TRUE ~ sprintf(
-        "%.1f",
-        round(RA, 1)
-      )
-    )
-  )
-
-# ----------------------------- #
-# Fill colors
-# ----------------------------- #
-
-fill_values <- c(
-  ">1%"        = "#d7301f",
-  "0.1%-1%"    = "#fc8d59",
-  "0.01%-0.1%" = "#fdd49e",
-  "<0.01%"     = "#fef0d9"
-)
-
-# ----------------------------- #
-# Construct continent-based axis-label colors
-# ----------------------------- #
-
-# Assign alternating red and black colors to consecutive
-# continent blocks.
-continent_color_table <- wwtp_metadata %>%
-  arrange(
-    continent,
-    country,
-    key
-  ) %>%
-  distinct(continent) %>%
-  mutate(
-    label_color = rep(
-      c("#b2182b", "black"),
-      length.out = n()
-    )
-  )
-
-wwtp_label_data <- wwtp_metadata %>%
-  left_join(
-    continent_color_table,
-    by = "continent"
-  ) %>%
-  arrange(WWTP)
-
-wwtp_color_vector <- wwtp_label_data$label_color
-names(wwtp_color_vector) <- as.character(
-  wwtp_label_data$WWTP
-)
-
-axis_label_colors <- wwtp_color_vector[wwtp_order]
-axis_label_colors[is.na(axis_label_colors)] <- "black"
-
-# Use HTML labels so that each WWTP label can be colored
-# independently and rendered consistently by ggtext.
-wwtp_axis_labels <- setNames(
-  paste0(
-    "<span style='color:",
-    axis_label_colors,
-    ";'>",
-    wwtp_order,
-    "</span>"
-  ),
-  wwtp_order
-)
-
-# ----------------------------- #
-# Generate Figure S12
-# ----------------------------- #
-
-p_figS12 <- ggplot(
-  plot_data,
-  aes(
-    x = WWTP,
-    y = genus
-  )
-) +
-  geom_tile(
-    aes(fill = RA_bin),
-    color = "white",
-    linewidth = 0.2
-  ) +
-  geom_text(
-    aes(label = RA_label),
-    size = 2
-  ) +
-  scale_fill_manual(
-    values = fill_values,
-    name = "Relative abundance",
-    drop = FALSE,
-    na.translate = FALSE,
-    na.value = "white"
-  ) +
-  scale_x_discrete(
-    labels = wwtp_axis_labels,
-    drop = FALSE
-  ) +
-  scale_y_discrete(
-    labels = function(x) {
-      sub("^g__", "", x)
-    },
-    drop = FALSE
-  ) +
-  theme_bw() +
-  theme(
-    panel.grid = element_blank(),
-    axis.title = element_blank(),
-    axis.text.y = element_text(
-      size = 9,
-      color = "black"
-    ),
-    axis.text.x = ggtext::element_markdown(
-      angle = 90,
-      hjust = 1,
-      vjust = 0.5,
-      size = 7
-    ),
-    legend.position = "bottom",
-    legend.title = element_text(size = 11),
-    legend.text = element_text(size = 10)
-  )
-
-p_figS12
-
-# ----------------------------- #
-# Export
-# ----------------------------- #
-
-ggsave(
-  filename = output_file,
-  plot = p_figS12,
-  width = 16,
-  height = 2.9,
-  useDingbats = FALSE
-)
-
-# ----------------------------- #
-# Record the R environment
-# ----------------------------- #
-
-if (!dir.exists("../envs")) {
-  dir.create(
-    "../envs",
-    recursive = TRUE
-  )
-}
-
-writeLines(
-  capture.output(sessionInfo()),
-  "../envs/FigS12.sessionInfo.txt"
-)
+ggsave("figures/FigS12.pdf", p_combined,
+  width = figure_width, height = figure_height, units = "in", bg = "white")
+#ggsave("figures/FigS12.png", p_combined,
+#  width = figure_width, height = figure_height, units = "in",
+#  dpi = png_dpi, type = "cairo", bg = "white")
+if (interactive()) print(p_combined)
+writeLines(capture.output(sessionInfo()), "../envs/FigS12.sessionInfo.txt")
