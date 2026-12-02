@@ -167,7 +167,7 @@ geo_metadata <- geo_metadata %>%
   )
 
 # ----------------------------- #
-# Construct metadata for all WWTPs
+# Construct metadata for the included WWTPs
 # ----------------------------- #
 
 # The WWTP list comes from the abundance table,

@@ -151,7 +151,7 @@ geo_metadata <- geo_metadata %>%
   )
 
 # ----------------------------- #
-# Construct metadata for all WWTPs
+# Construct metadata for the included WWTPs
 # ----------------------------- #
 # The WWTP list comes from the abundance table, 
 # which only contains the 73 WWTPs with at least one target genus detected.
@@ -250,8 +250,8 @@ wwtp_genus_full <- tidyr::expand_grid(
 # ----------------------------- #
 # Calculate country-level means
 # ----------------------------- #
-# Mean relative abundance across the included WWTPs in each country; u
-# ndetected genera count as zero.
+# Mean relative abundance across the included WWTPs in each country;
+# undetected genera count as zero.
 
 country_mean <- wwtp_genus_full %>%
   group_by(
