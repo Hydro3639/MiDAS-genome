@@ -1,0 +1,1966 @@
+Tax_rank	Taxon	Genus	Pathway	n_MAGs	n_present	freq_present	Status	entropy
+Species	001-SG-02.bin.1.135	g__UBA2033	Glycolysis	3	0	0	Conserved absent	0
+Species	001-SG-02.bin.1.15	g__Nocardioides	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	001-SG-02.bin.1.15	g__Nocardioides	Calvin_cycle	4	4	1	Conserved present	0
+Species	001-SG-02.bin.1.15	g__Nocardioides	Gluconeogenesis	4	4	1	Conserved present	0
+Species	001-SG-02.bin.1.15	g__Nocardioides	Glycolysis	4	4	1	Conserved present	0
+Species	001-SG-02.bin.1.262	g__CALMFQ01	Pentose_phosphate_pathway	8	7	0.875	Conserved present	0.5435644431995964
+Species	001-SG-02.bin.1.45	g__WHSN01	Assimilatory_sulfate_reduction	5	0	0	Conserved absent	0
+Species	001-SG-02.bin.1.45	g__WHSN01	Gluconeogenesis	5	5	1	Conserved present	0
+Species	001-SG-02.bin.1.45	g__WHSN01	Glycolysis	5	5	1	Conserved present	0
+Species	001-SG-02.bin.1.535	g__CADEFQ01	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	001-SG-02.bin.1.66	g__VBCG01	Gluconeogenesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	001-SG-02.bin.1.66	g__VBCG01	Glycogen_biosynthesis	5	0	0	Conserved absent	0
+Species	001-SG-02.bin.1.66	g__VBCG01	Glycolysis	5	0	0	Conserved absent	0
+Species	001-SG-02.bin.1.66	g__VBCG01	Oxidative dsr	5	5	1	Conserved present	0
+Species	001-SG-02.bin.1.66	g__VBCG01	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	001-SG-02.bin.1.66	g__VBCG01	SOX	5	5	1	Conserved present	0
+Species	001-SG-02.bin.1.75	g__Phosphoribacter	Glycolysis	8	0	0	Conserved absent	0
+Species	001-SG-02.bin.2.107	g__JAEUIE01	DNRA	3	3	1	Conserved present	0
+Species	001-SG-02.bin.2.107	g__JAEUIE01	Fatty_acid_beta-oxidation	3	3	1	Conserved present	0
+Species	001-SG-02.bin.2.107	g__JAEUIE01	TCA_cycle	3	3	1	Conserved present	0
+Species	001-SG-02.bin.2.200	g__67-14	Assimilatory_sulfate_reduction	16	0	0	Conserved absent	0
+Species	001-SG-02.bin.2.200	g__67-14	Fatty_acid_beta-oxidation	16	16	1	Conserved present	0
+Species	001-SG-02.bin.2.200	g__67-14	Pentose_phosphate_pathway	16	1	0.0625	Conserved absent	0.3372900666170139
+Species	002-MX-07.bin.1.119	g__JADKIY01	Pentose_phosphate_pathway	8	7	0.875	Conserved present	0.5435644431995964
+Species	002-MX-07.bin.1.13	g__CAIWHR01	Glycogen_degradation	3	3	1	Conserved present	0
+Species	002-MX-07.bin.1.13	g__CAIWHR01	Oxidative dsr	3	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.13	g__CAIWHR01	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	002-MX-07.bin.1.567	g__Accumulibacter	Calvin_cycle	4	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.567	g__Accumulibacter	Glycolysis	4	4	1	Conserved present	0
+Species	002-MX-07.bin.1.567	g__Accumulibacter	PHA_degradation	4	3	0.75	Mixed	0.8112781244591328
+Species	002-MX-07.bin.1.572	g__JARSSO01	Denitrification	3	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.572	g__JARSSO01	Fatty_acid_beta-oxidation	3	3	1	Conserved present	0
+Species	002-MX-07.bin.1.572	g__JARSSO01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	002-MX-07.bin.1.572	g__JARSSO01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	002-MX-07.bin.1.572	g__JARSSO01	Oxidative_phosphorylation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	002-MX-07.bin.1.572	g__JARSSO01	PHA_accumulation	3	3	1	Conserved present	0
+Species	002-MX-07.bin.1.58	g__VBCG01	Gluconeogenesis	3	3	1	Conserved present	0
+Species	002-MX-07.bin.1.58	g__VBCG01	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.58	g__VBCG01	Glycolysis	3	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.58	g__VBCG01	Oxidative dsr	3	3	1	Conserved present	0
+Species	002-MX-07.bin.1.58	g__VBCG01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.58	g__VBCG01	SOX	3	3	1	Conserved present	0
+Species	002-MX-07.bin.1.632	g__VBCG01	Gluconeogenesis	6	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.632	g__VBCG01	Glycogen_biosynthesis	6	6	1	Conserved present	0
+Species	002-MX-07.bin.1.632	g__VBCG01	Glycolysis	6	4	0.6666666666666666	Mixed	0.9182958340544896
+Species	002-MX-07.bin.1.632	g__VBCG01	Oxidative dsr	6	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.632	g__VBCG01	Pentose_phosphate_pathway	6	6	1	Conserved present	0
+Species	002-MX-07.bin.1.632	g__VBCG01	SOX	6	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.718	g__PFJX01	Denitrification	6	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.718	g__PFJX01	Oxidative_phosphorylation	6	4	0.6666666666666666	Mixed	0.9182958340544896
+Species	002-MX-07.bin.1.779	g__CALMFQ01	Pentose_phosphate_pathway	4	3	0.75	Mixed	0.8112781244591328
+Species	002-MX-07.bin.1.829	g__Rubrivivax	Calvin_cycle	5	5	1	Conserved present	0
+Species	002-MX-07.bin.1.829	g__Rubrivivax	Glycogen_degradation	5	0	0	Conserved absent	0
+Species	002-MX-07.bin.1.829	g__Rubrivivax	Oxidative dsr	5	5	1	Conserved present	0
+Species	002-MX-07.bin.1.829	g__Rubrivivax	Pentose_phosphate_pathway	5	5	1	Conserved present	0
+Species	002-MX-07.bin.2.265	g__Accumulibacter	Calvin_cycle	4	4	1	Conserved present	0
+Species	002-MX-07.bin.2.265	g__Accumulibacter	Glycolysis	4	0	0	Conserved absent	0
+Species	002-MX-07.bin.2.265	g__Accumulibacter	PHA_degradation	4	0	0	Conserved absent	0
+Species	002-MX-07.bin.2.35	g__Obscuribacter	Glycolysis	9	0	0	Conserved absent	0
+Species	002-MX-07.bin.2.358	g__Nannocystis	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	002-MX-07.bin.2.358	g__Nannocystis	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	002-MX-07.bin.2.358	g__Nannocystis	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	002-MX-07.bin.2.358	g__Nannocystis	PHA_degradation	3	3	1	Conserved present	0
+Species	003-CA-05.bin.1.10	g__JABFXX01	Fatty_acid_beta-oxidation	8	8	1	Conserved present	0
+Species	003-CA-05.bin.1.10	g__JABFXX01	PHA_degradation	8	8	1	Conserved present	0
+Species	003-CA-05.bin.1.10	g__JABFXX01	Pentose_phosphate_pathway	8	0	0	Conserved absent	0
+Species	003-CA-05.bin.1.172	g__Accumulibacter	Calvin_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	003-CA-05.bin.1.172	g__Accumulibacter	Glycolysis	4	0	0	Conserved absent	0
+Species	003-CA-05.bin.1.172	g__Accumulibacter	PHA_degradation	4	0	0	Conserved absent	0
+Species	003-CA-05.bin.1.196	g__Flavobacterium	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	003-CA-05.bin.1.196	g__Flavobacterium	Pyruvate_oxidation	3	3	1	Conserved present	0
+Species	003-CA-05.bin.1.196	g__Flavobacterium	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	003-CA-05.bin.1.355	g__Azonexus	Calvin_cycle	4	0	0	Conserved absent	0
+Species	003-CA-05.bin.1.355	g__Azonexus	Denitrification	4	0	0	Conserved absent	0
+Species	003-CA-05.bin.1.355	g__Azonexus	Gluconeogenesis	4	0	0	Conserved absent	0
+Species	003-CA-05.bin.1.355	g__Azonexus	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	003-CA-05.bin.1.355	g__Azonexus	Glycolysis	4	2	0.5	Mixed	1
+Species	003-CA-05.bin.1.355	g__Azonexus	SOX	4	4	1	Conserved present	0
+Species	003-CA-05.bin.1.4	g__Draconibacterium	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	003-CA-05.bin.1.4	g__Draconibacterium	DNRA	4	0	0	Conserved absent	0
+Species	003-CA-05.bin.1.4	g__Draconibacterium	Glycolysis	4	4	1	Conserved present	0
+Species	003-CA-05.bin.1.448	g__JAAFHV01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	003-CA-05.bin.1.80	g__OLB11	Gluconeogenesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	003-CA-05.bin.1.80	g__OLB11	Glycolysis	5	0	0	Conserved absent	0
+Species	003-CA-05.bin.1.84	g__JAGQSI01	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	004-NL-18.bin.1.114	g__JABFXX01	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.114	g__JABFXX01	PHA_degradation	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.114	g__JABFXX01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.123	g__SCUS01	Assimilatory_sulfate_reduction	18	16	0.8888888888888888	Conserved present	0.5032583347756459
+Species	004-NL-18.bin.1.123	g__SCUS01	DNRA	18	15	0.8333333333333334	Conserved present	0.6500224216483541
+Species	004-NL-18.bin.1.123	g__SCUS01	Denitrification	18	17	0.9444444444444444	Conserved present	0.3095434291503253
+Species	004-NL-18.bin.1.123	g__SCUS01	Glyoxylate_cycle	18	15	0.8333333333333334	Conserved present	0.6500224216483541
+Species	004-NL-18.bin.1.170	g__Ferruginibacter	Glycogen_degradation	5	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.170	g__Ferruginibacter	Pentose_phosphate_pathway	5	1	0.2	Mixed	0.7219280948873623
+Species	004-NL-18.bin.1.197	g__Vicinibacter	PHA_accumulation	4	4	1	Conserved present	0
+Species	004-NL-18.bin.1.243	g__Aestuariivirga	Pentose_phosphate_pathway	10	9	0.9	Conserved present	0.4689955935892811
+Species	004-NL-18.bin.1.263	g__Daejeonella	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.263	g__Daejeonella	Gluconeogenesis	3	3	1	Conserved present	0
+Species	004-NL-18.bin.1.263	g__Daejeonella	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	004-NL-18.bin.1.270	g__Methylophosphatis	Calvin_cycle	3	3	1	Conserved present	0
+Species	004-NL-18.bin.1.270	g__Methylophosphatis	Denitrification	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.270	g__Methylophosphatis	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.270	g__Methylophosphatis	Glycogen_degradation	3	3	1	Conserved present	0
+Species	004-NL-18.bin.1.270	g__Methylophosphatis	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	004-NL-18.bin.1.270	g__Methylophosphatis	Oxidative dsr	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.270	g__Methylophosphatis	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	004-NL-18.bin.1.270	g__Methylophosphatis	SOX	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.270	g__Methylophosphatis	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	004-NL-18.bin.1.309	g__Propionivibrio	Fatty_acid_beta-oxidation	4	4	1	Conserved present	0
+Species	004-NL-18.bin.1.309	g__Propionivibrio	Glyoxylate_cycle	4	4	1	Conserved present	0
+Species	004-NL-18.bin.1.309	g__Propionivibrio	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	004-NL-18.bin.1.309	g__Propionivibrio	PHA_accumulation	4	4	1	Conserved present	0
+Species	004-NL-18.bin.1.309	g__Propionivibrio	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.419	g__Nitrospira_A	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	004-NL-18.bin.1.427	g__Nitrospira_A	Glycogen_biosynthesis	6	2	0.3333333333333333	Mixed	0.9182958340544896
+Species	004-NL-18.bin.1.548	g__Fen-999	Denitrification	3	3	1	Conserved present	0
+Species	004-NL-18.bin.1.548	g__Fen-999	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.548	g__Fen-999	Glycolysis	3	3	1	Conserved present	0
+Species	004-NL-18.bin.1.6	g__JAEUQQ01	DNRA	11	11	1	Conserved present	0
+Species	004-NL-18.bin.1.6	g__JAEUQQ01	Glyoxylate_cycle	11	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.609	g__Vicinibacter	PHA_accumulation	4	0	0	Conserved absent	0
+Species	004-NL-18.bin.1.758	g__JJ008	Glycogen_degradation	3	3	1	Conserved present	0
+Species	004-NL-18.bin.1.758	g__JJ008	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	004-NL-18.bin.2.186	g__JAAKGP01	Calvin_cycle	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	004-NL-18.bin.2.356	g__IGN3	DNRA	5	0	0	Conserved absent	0
+Species	004-NL-18.bin.2.356	g__IGN3	TCA_cycle	5	2	0.4	Mixed	0.9709505944546686
+Species	004-NL-18.bin.c.1	g__TMP-24	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	006-MY-06.bin.1.135	g__JADJSS01	Assimilatory_sulfate_reduction	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	006-MY-06.bin.1.149	g__JADZAI01	Glycolysis	8	5	0.625	Mixed	0.954434002924965
+Species	006-MY-06.bin.1.149	g__JADZAI01	Oxidative_phosphorylation	8	5	0.625	Mixed	0.954434002924965
+Species	006-MY-06.bin.1.149	g__JADZAI01	TCA_cycle	8	6	0.75	Mixed	0.8112781244591328
+Species	006-MY-06.bin.1.395	g__WHSN01	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	006-MY-06.bin.1.395	g__WHSN01	Gluconeogenesis	4	4	1	Conserved present	0
+Species	006-MY-06.bin.1.395	g__WHSN01	Glycolysis	4	4	1	Conserved present	0
+Species	006-MY-06.bin.1.416	g__UBA7239	TCA_cycle	3	3	1	Conserved present	0
+Species	006-MY-06.bin.1.613	g__Mycobacterium	Glyoxylate_cycle	5	5	1	Conserved present	0
+Species	006-MY-06.bin.1.613	g__Mycobacterium	Oxidative_phosphorylation	5	4	0.8	Conserved present	0.7219280948873623
+Species	006-MY-06.bin.1.668	g__JJ008	Glycogen_degradation	3	3	1	Conserved present	0
+Species	006-MY-06.bin.1.668	g__JJ008	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	006-MY-06.bin.1.863	g__Vitreimonas	Oxidative_phosphorylation	5	5	1	Conserved present	0
+Species	006-MY-06.bin.1.863	g__Vitreimonas	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	006-MY-06.bin.1.866	g__Nocardioides	Assimilatory_sulfate_reduction	4	1	0.25	Mixed	0.8112781244591328
+Species	006-MY-06.bin.1.866	g__Nocardioides	Calvin_cycle	4	0	0	Conserved absent	0
+Species	006-MY-06.bin.1.866	g__Nocardioides	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	006-MY-06.bin.1.866	g__Nocardioides	Glycolysis	4	4	1	Conserved present	0
+Species	006-MY-06.bin.c.1	g__JAGNNV01	Gluconeogenesis	3	3	1	Conserved present	0
+Species	006-MY-06.bin.c.1	g__JAGNNV01	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	006-MY-06.bin.c.2	g__Baekduia	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	006-MY-06.bin.c.2	g__Baekduia	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	006-MY-06.bin.c.2	g__Baekduia	TCA_cycle	4	2	0.5	Mixed	1
+Species	006-MY-06.bin.c.45	g__JADIYM01	DNRA	3	0	0	Conserved absent	0
+Species	006-MY-06.bin.c.45	g__JADIYM01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	006-MY-06.bin.c.45	g__JADIYM01	Pentose_phosphate_pathway	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	006-MY-06.bin.c.45	g__JADIYM01	Pyruvate_oxidation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	007-SA-08.bin.1.118	g__UBA7239	TCA_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	007-SA-08.bin.1.219	g__Vicinibacter	PHA_accumulation	4	4	1	Conserved present	0
+Species	007-SA-08.bin.1.316	g__Defluviicoccus	Assimilatory_sulfate_reduction	5	0	0	Conserved absent	0
+Species	007-SA-08.bin.1.316	g__Defluviicoccus	Gluconeogenesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	007-SA-08.bin.1.316	g__Defluviicoccus	Glycogen_degradation	5	4	0.8	Conserved present	0.7219280948873623
+Species	007-SA-08.bin.1.505	g__OLB10	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	007-SA-08.bin.1.51	g__Baekduia	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	007-SA-08.bin.1.51	g__Baekduia	Glycogen_biosynthesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	007-SA-08.bin.1.51	g__Baekduia	TCA_cycle	3	0	0	Conserved absent	0
+Species	007-SA-08.bin.1.708	g__JADKAV01	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	007-SA-08.bin.c.18	g__Nitrosomonas	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	007-SA-08.bin.c.18	g__Nitrosomonas	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.210	g__OLB11	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	008-AR-23.bin.1.210	g__OLB11	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	008-AR-23.bin.1.252	g__JAGNNV01	Gluconeogenesis	6	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.252	g__JAGNNV01	Glyoxylate_cycle	6	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.298	g__CAIKXD01	PHA_accumulation	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	008-AR-23.bin.1.298	g__CAIKXD01	TCA_cycle	6	6	1	Conserved present	0
+Species	008-AR-23.bin.1.299	g__JADKBO01	Assimilatory_sulfate_reduction	9	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.299	g__JADKBO01	Gluconeogenesis	9	9	1	Conserved present	0
+Species	008-AR-23.bin.1.299	g__JADKBO01	Glycolysis	9	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.299	g__JADKBO01	TCA_cycle	9	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.3	g__JJ008	Glycogen_degradation	5	5	1	Conserved present	0
+Species	008-AR-23.bin.1.3	g__JJ008	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.304	g__Aestuariivirga	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	008-AR-23.bin.1.338	g__Lacunisphaera	Pentose_phosphate_pathway	14	13	0.9285714285714286	Conserved present	0.3712323266408755
+Species	008-AR-23.bin.1.344	g__WYBB01	Glycogen_degradation	10	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.344	g__WYBB01	Glyoxylate_cycle	10	9	0.9	Conserved present	0.4689955935892811
+Species	008-AR-23.bin.1.350	g__Gordonia	Glyoxylate_cycle	11	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.350	g__Gordonia	Oxidative_phosphorylation	11	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.381	g__JADLDI01	DNRA	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	008-AR-23.bin.1.381	g__JADLDI01	Pentose_phosphate_pathway	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	008-AR-23.bin.1.419	g__Accumulibacter	Calvin_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	008-AR-23.bin.1.419	g__Accumulibacter	Glycolysis	3	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.419	g__Accumulibacter	PHA_degradation	3	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.434	g__UBA4416	Assimilatory_sulfate_reduction	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	008-AR-23.bin.1.434	g__UBA4416	TCA_cycle	6	3	0.5	Mixed	1
+Species	008-AR-23.bin.1.540	g__Ferruginibacter	Glycogen_degradation	3	3	1	Conserved present	0
+Species	008-AR-23.bin.1.540	g__Ferruginibacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.580	g__JAEUUZ01	Gluconeogenesis	3	3	1	Conserved present	0
+Species	008-AR-23.bin.1.580	g__JAEUUZ01	TCA_cycle	3	3	1	Conserved present	0
+Species	008-AR-23.bin.1.63	g__Rubrivivax	Calvin_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	008-AR-23.bin.1.63	g__Rubrivivax	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.63	g__Rubrivivax	Oxidative dsr	3	3	1	Conserved present	0
+Species	008-AR-23.bin.1.63	g__Rubrivivax	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.642	g__RAM1	Gluconeogenesis	12	10	0.8333333333333334	Conserved present	0.6500224216483541
+Species	008-AR-23.bin.1.642	g__RAM1	Glycolysis	12	10	0.8333333333333334	Conserved present	0.6500224216483541
+Species	008-AR-23.bin.1.654	g__Ottowia	Calvin_cycle	5	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.708	g__Ferruginibacter	Glycogen_degradation	5	4	0.8	Conserved present	0.7219280948873623
+Species	008-AR-23.bin.1.708	g__Ferruginibacter	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.72	g__Mesorhizobium_I	Assimilatory_sulfate_reduction	17	5	0.29411764705882354	Mixed	0.873981048127358
+Species	008-AR-23.bin.1.72	g__Mesorhizobium_I	Fatty_acid_beta-oxidation	17	10	0.5882352941176471	Mixed	0.9774178175281716
+Species	008-AR-23.bin.1.72	g__Mesorhizobium_I	Glycolysis	17	12	0.7058823529411765	Mixed	0.8739810481273578
+Species	008-AR-23.bin.1.770	g__VFMC01	Fatty_acid_beta-oxidation	5	3	0.6	Mixed	0.9709505944546686
+Species	008-AR-23.bin.1.770	g__VFMC01	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	008-AR-23.bin.1.83	g__UBA2031	Assimilatory_sulfate_reduction	6	1	0.16666666666666666	Conserved absent	0.6500224216483541
+Species	008-AR-23.bin.c.37	g__Parvibacillus	TCA_cycle	16	16	1	Conserved present	0
+Species	008-AR-23.bin.c.4	g__Nitrosomonas	Assimilatory_sulfate_reduction	4	3	0.75	Mixed	0.8112781244591328
+Species	008-AR-23.bin.c.4	g__Nitrosomonas	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	009-AU-01.bin.1.112	g__JAEUUZ01	Gluconeogenesis	4	2	0.5	Mixed	1
+Species	009-AU-01.bin.1.112	g__JAEUUZ01	TCA_cycle	4	2	0.5	Mixed	1
+Species	009-AU-01.bin.1.171	g__JJ008	Glycogen_degradation	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	009-AU-01.bin.1.171	g__JJ008	Pentose_phosphate_pathway	6	0	0	Conserved absent	0
+Species	009-AU-01.bin.1.204	g__Novosphingobium	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	009-AU-01.bin.1.204	g__Novosphingobium	Glycolysis	3	3	1	Conserved present	0
+Species	009-AU-01.bin.1.594	g__Ferruginibacter	Glycogen_degradation	4	4	1	Conserved present	0
+Species	009-AU-01.bin.1.594	g__Ferruginibacter	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	009-AU-01.bin.1.72	g__M3007	Glyoxylate_cycle	17	13	0.7647058823529411	Mixed	0.7871265862012691
+Species	009-AU-01.bin.1.72	g__M3007	TCA_cycle	17	13	0.7647058823529411	Mixed	0.7871265862012691
+Species	009-AU-01.bin.1.75	g__JADKHK01	Glycolysis	20	17	0.85	Conserved present	0.6098403047164005
+Species	009-AU-01.bin.1.75	g__JADKHK01	SOX	20	0	0	Conserved absent	0
+Species	009-AU-01.bin.2.196	g__Lacunisphaera	Pentose_phosphate_pathway	8	2	0.25	Mixed	0.8112781244591328
+Species	009-AU-01.bin.3.228	g__Flavobacterium	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	009-AU-01.bin.3.228	g__Flavobacterium	Pyruvate_oxidation	3	3	1	Conserved present	0
+Species	009-AU-01.bin.3.228	g__Flavobacterium	TCA_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	009-AU-01.bin.c.26	g__JADKAV01	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	010-BE-17.bin.1.109	g__JADJJE01	Pentose_phosphate_pathway	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	010-BE-17.bin.1.111	g__Aureliella	Fatty_acid_beta-oxidation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	010-BE-17.bin.1.145	g__M3007	Glyoxylate_cycle	11	0	0	Conserved absent	0
+Species	010-BE-17.bin.1.145	g__M3007	TCA_cycle	11	6	0.5454545454545454	Mixed	0.9940302114769565
+Species	010-BE-17.bin.1.202	g__Promineifilum	Gluconeogenesis	4	4	1	Conserved present	0
+Species	010-BE-17.bin.1.202	g__Promineifilum	Glycolysis	4	4	1	Conserved present	0
+Species	010-BE-17.bin.1.202	g__Promineifilum	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	010-BE-17.bin.1.292	g__Ottowia	Calvin_cycle	6	0	0	Conserved absent	0
+Species	010-BE-17.bin.1.311	g__SXXK01	Assimilatory_sulfate_reduction	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	010-BE-17.bin.1.311	g__SXXK01	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	010-BE-17.bin.1.311	g__SXXK01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	010-BE-17.bin.1.311	g__SXXK01	Glycolysis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	010-BE-17.bin.1.311	g__SXXK01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	010-BE-17.bin.1.356	g__Ferruginibacter	Glycogen_degradation	11	10	0.9090909090909091	Conserved present	0.4394969869215134
+Species	010-BE-17.bin.1.356	g__Ferruginibacter	Pentose_phosphate_pathway	11	0	0	Conserved absent	0
+Species	010-BE-17.bin.1.51	g__OLB10	TCA_cycle	11	8	0.7272727272727273	Mixed	0.8453509366224364
+Species	010-BE-17.bin.c.12	g__Nitrosomonas	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	010-BE-17.bin.c.12	g__Nitrosomonas	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	011-CY-01.bin.1.102	g__CADEFQ01	Pentose_phosphate_pathway	11	10	0.9090909090909091	Conserved present	0.4394969869215134
+Species	011-CY-01.bin.1.182	g__JAEUMD01	Denitrification	4	4	1	Conserved present	0
+Species	011-CY-01.bin.1.182	g__JAEUMD01	Glycogen_biosynthesis	4	0	0	Conserved absent	0
+Species	011-CY-01.bin.1.182	g__JAEUMD01	Glycolysis	4	0	0	Conserved absent	0
+Species	011-CY-01.bin.1.187	g__Phycicoccus_A	Fatty_acid_beta-oxidation	8	8	1	Conserved present	0
+Species	011-CY-01.bin.1.187	g__Phycicoccus_A	Pentose_phosphate_pathway	8	6	0.75	Mixed	0.8112781244591328
+Species	011-CY-01.bin.1.245	g__Ga0077555	Oxidative_phosphorylation	4	1	0.25	Mixed	0.8112781244591328
+Species	011-CY-01.bin.1.362	g__Rubrivivax	Calvin_cycle	9	9	1	Conserved present	0
+Species	011-CY-01.bin.1.362	g__Rubrivivax	Glycogen_degradation	9	8	0.8888888888888888	Conserved present	0.5032583347756459
+Species	011-CY-01.bin.1.362	g__Rubrivivax	Oxidative dsr	9	9	1	Conserved present	0
+Species	011-CY-01.bin.1.362	g__Rubrivivax	Pentose_phosphate_pathway	9	0	0	Conserved absent	0
+Species	011-CY-01.bin.1.432	g__WHSN01	Assimilatory_sulfate_reduction	5	1	0.2	Mixed	0.7219280948873623
+Species	011-CY-01.bin.1.432	g__WHSN01	Gluconeogenesis	5	0	0	Conserved absent	0
+Species	011-CY-01.bin.1.432	g__WHSN01	Glycolysis	5	0	0	Conserved absent	0
+Species	011-CY-01.bin.1.53	g__UBA2031	Assimilatory_sulfate_reduction	5	1	0.2	Mixed	0.7219280948873623
+Species	011-CY-01.bin.1.549	g__CAIMTB01	Assimilatory_sulfate_reduction	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	011-CY-01.bin.1.549	g__CAIMTB01	DNRA	3	3	1	Conserved present	0
+Species	011-CY-01.bin.1.58	g__Nostocoides_A	Fatty_acid_beta-oxidation	6	0	0	Conserved absent	0
+Species	011-CY-01.bin.1.59	g__Ga0074137	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	011-CY-01.bin.2.80	g__JAAEKA01	DNRA	3	0	0	Conserved absent	0
+Species	011-CY-01.bin.2.80	g__JAAEKA01	Fatty_acid_beta-oxidation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	011-CY-01.bin.2.80	g__JAAEKA01	TCA_cycle	3	3	1	Conserved present	0
+Species	012-PT-06.bin.1.211	g__ZC4RG30	Assimilatory_sulfate_reduction	9	0	0	Conserved absent	0
+Species	012-PT-06.bin.1.211	g__ZC4RG30	Glyoxylate_cycle	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	012-PT-06.bin.1.307	g__Nocardioides	Assimilatory_sulfate_reduction	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	012-PT-06.bin.1.307	g__Nocardioides	Calvin_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	012-PT-06.bin.1.307	g__Nocardioides	Gluconeogenesis	3	3	1	Conserved present	0
+Species	012-PT-06.bin.1.307	g__Nocardioides	Glycolysis	3	0	0	Conserved absent	0
+Species	012-PT-06.bin.1.374	g__Amarobacillus	TCA_cycle	4	2	0.5	Mixed	1
+Species	012-PT-06.bin.1.383	g__Desulfobacillus	Assimilatory_sulfate_reduction	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	012-PT-06.bin.1.383	g__Desulfobacillus	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	012-PT-06.bin.1.383	g__Desulfobacillus	Oxidative_phosphorylation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	012-PT-06.bin.1.744	g__Fredericiella	Assimilatory_sulfate_reduction	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	012-PT-06.bin.1.758	g__JADKAV01	Pentose_phosphate_pathway	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	012-PT-06.bin.1.839	g__JJ008	Glycogen_degradation	5	5	1	Conserved present	0
+Species	012-PT-06.bin.1.839	g__JJ008	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	012-PT-06.bin.1.842	g__RAM1	Gluconeogenesis	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	012-PT-06.bin.1.842	g__RAM1	Glycolysis	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	012-PT-06.bin.2.575	g__Brachythrix	Glycogen_degradation	9	4	0.4444444444444444	Mixed	0.9910760598382222
+Species	012-PT-06.bin.2.575	g__Brachythrix	Pentose_phosphate_pathway	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	013-IT-11.bin.1.106	g__Flavobacterium	Glycogen_biosynthesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	013-IT-11.bin.1.106	g__Flavobacterium	Pyruvate_oxidation	3	3	1	Conserved present	0
+Species	013-IT-11.bin.1.106	g__Flavobacterium	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	013-IT-11.bin.1.108	g__OLB5	Gluconeogenesis	4	1	0.25	Mixed	0.8112781244591328
+Species	013-IT-11.bin.1.108	g__OLB5	Glycolysis	4	1	0.25	Mixed	0.8112781244591328
+Species	013-IT-11.bin.1.116	g__Aquabacterium_A	Calvin_cycle	9	8	0.8888888888888888	Conserved present	0.5032583347756459
+Species	013-IT-11.bin.1.116	g__Aquabacterium_A	Oxidative dsr	9	9	1	Conserved present	0
+Species	013-IT-11.bin.1.116	g__Aquabacterium_A	SOX	9	9	1	Conserved present	0
+Species	013-IT-11.bin.1.124	g__Novosphingobium	Glycogen_biosynthesis	10	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.124	g__Novosphingobium	Glycolysis	10	3	0.3	Mixed	0.8812908992306927
+Species	013-IT-11.bin.1.129	g__JAGQSI01	Pentose_phosphate_pathway	12	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.236	g__JADJSS01	Assimilatory_sulfate_reduction	8	6	0.75	Mixed	0.8112781244591328
+Species	013-IT-11.bin.1.326	g__Mycobacterium	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	013-IT-11.bin.1.326	g__Mycobacterium	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	013-IT-11.bin.1.37	g__JADKBO01	Assimilatory_sulfate_reduction	11	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.37	g__JADKBO01	Gluconeogenesis	11	9	0.8181818181818182	Conserved present	0.6840384356390417
+Species	013-IT-11.bin.1.37	g__JADKBO01	Glycolysis	11	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.37	g__JADKBO01	TCA_cycle	11	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.4	g__JJ008	Glycogen_degradation	7	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.4	g__JJ008	Pentose_phosphate_pathway	7	7	1	Conserved present	0
+Species	013-IT-11.bin.1.443	g__Dermatobacter	Glycogen_biosynthesis	15	15	1	Conserved present	0
+Species	013-IT-11.bin.1.443	g__Dermatobacter	PHA_degradation	15	6	0.4	Mixed	0.9709505944546686
+Species	013-IT-11.bin.1.443	g__Dermatobacter	Pentose_phosphate_pathway	15	15	1	Conserved present	0
+Species	013-IT-11.bin.1.443	g__Dermatobacter	TCA_cycle	15	15	1	Conserved present	0
+Species	013-IT-11.bin.1.606	g__CAITIQ01	TCA_cycle	3	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.679	g__Hyphomicrobium_B	Denitrification	11	8	0.7272727272727273	Mixed	0.8453509366224364
+Species	013-IT-11.bin.1.679	g__Hyphomicrobium_B	Gluconeogenesis	11	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.722	g__JAAFHV01	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.95	g__JABFXX01	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.95	g__JABFXX01	PHA_degradation	3	0	0	Conserved absent	0
+Species	013-IT-11.bin.1.95	g__JABFXX01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	013-IT-11.bin.2.346	g__TH-plancto1	Pentose_phosphate_pathway	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	013-IT-11.bin.2.487	g__UBA9464	Assimilatory_sulfate_reduction	5	4	0.8	Conserved present	0.7219280948873623
+Species	013-IT-11.bin.2.487	g__UBA9464	Glycolysis	5	4	0.8	Conserved present	0.7219280948873623
+Species	013-IT-11.bin.c.14	g__Nitrosomonas	Assimilatory_sulfate_reduction	7	7	1	Conserved present	0
+Species	013-IT-11.bin.c.14	g__Nitrosomonas	Pentose_phosphate_pathway	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	014-ES-23.bin.1.125	g__Flavobacterium	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	014-ES-23.bin.1.125	g__Flavobacterium	Pyruvate_oxidation	3	3	1	Conserved present	0
+Species	014-ES-23.bin.1.125	g__Flavobacterium	TCA_cycle	3	3	1	Conserved present	0
+Species	014-ES-23.bin.1.196	g__Thermomonas	Assimilatory_sulfate_reduction	5	3	0.6	Mixed	0.9709505944546686
+Species	014-ES-23.bin.1.196	g__Thermomonas	Oxidative_phosphorylation	5	4	0.8	Conserved present	0.7219280948873623
+Species	014-ES-23.bin.1.210	g__Sphaerotilus	Calvin_cycle	15	13	0.8666666666666667	Conserved present	0.5665095065529052
+Species	014-ES-23.bin.1.210	g__Sphaerotilus	Denitrification	15	14	0.9333333333333333	Conserved present	0.3533593350214213
+Species	014-ES-23.bin.1.210	g__Sphaerotilus	Glycogen_degradation	15	13	0.8666666666666667	Conserved present	0.5665095065529052
+Species	014-ES-23.bin.1.210	g__Sphaerotilus	Oxidative dsr	15	15	1	Conserved present	0
+Species	014-ES-23.bin.1.210	g__Sphaerotilus	Oxidative_phosphorylation	15	10	0.6666666666666666	Mixed	0.9182958340544896
+Species	014-ES-23.bin.1.232	g__Aquabacterium	Denitrification	6	4	0.6666666666666666	Mixed	0.9182958340544896
+Species	014-ES-23.bin.1.232	g__Aquabacterium	Gluconeogenesis	6	6	1	Conserved present	0
+Species	014-ES-23.bin.1.232	g__Aquabacterium	Oxidative_phosphorylation	6	6	1	Conserved present	0
+Species	014-ES-23.bin.1.234	g__WHSN01	Assimilatory_sulfate_reduction	7	7	1	Conserved present	0
+Species	014-ES-23.bin.1.234	g__WHSN01	Gluconeogenesis	7	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.234	g__WHSN01	Glycolysis	7	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.261	g__Rubrivivax	Calvin_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	014-ES-23.bin.1.261	g__Rubrivivax	Glycogen_degradation	3	3	1	Conserved present	0
+Species	014-ES-23.bin.1.261	g__Rubrivivax	Oxidative dsr	3	3	1	Conserved present	0
+Species	014-ES-23.bin.1.261	g__Rubrivivax	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	014-ES-23.bin.1.282	g__M3007	Glyoxylate_cycle	5	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.282	g__M3007	TCA_cycle	5	3	0.6	Mixed	0.9709505944546686
+Species	014-ES-23.bin.1.319	g__Rhodoferax	Denitrification	3	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.328	g__Rubrivivax	Calvin_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	014-ES-23.bin.1.328	g__Rubrivivax	Glycogen_degradation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	014-ES-23.bin.1.328	g__Rubrivivax	Oxidative dsr	3	3	1	Conserved present	0
+Species	014-ES-23.bin.1.328	g__Rubrivivax	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.33	g__Nocardioides	Assimilatory_sulfate_reduction	6	6	1	Conserved present	0
+Species	014-ES-23.bin.1.33	g__Nocardioides	Calvin_cycle	6	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.33	g__Nocardioides	Gluconeogenesis	6	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.33	g__Nocardioides	Glycolysis	6	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.37	g__Proximibacter	Denitrification	4	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.375	g__Bog-950	Assimilatory_sulfate_reduction	7	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.435	g__Prosthecobacter	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	014-ES-23.bin.1.435	g__Prosthecobacter	Fatty_acid_beta-oxidation	4	4	1	Conserved present	0
+Species	014-ES-23.bin.1.435	g__Prosthecobacter	Pentose_phosphate_pathway	4	2	0.5	Mixed	1
+Species	014-ES-23.bin.1.482	g__OLB9	Gluconeogenesis	4	2	0.5	Mixed	1
+Species	014-ES-23.bin.1.482	g__OLB9	TCA_cycle	4	2	0.5	Mixed	1
+Species	014-ES-23.bin.1.496	g__CAISIP01	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	014-ES-23.bin.1.496	g__CAISIP01	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	014-ES-23.bin.1.496	g__CAISIP01	Glycogen_degradation	4	3	0.75	Mixed	0.8112781244591328
+Species	014-ES-23.bin.1.496	g__CAISIP01	SOX	4	4	1	Conserved present	0
+Species	015-DE-14.bin.1.131	g__Ga0074137	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	015-DE-14.bin.1.544	g__Rubrivivax	Calvin_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	015-DE-14.bin.1.544	g__Rubrivivax	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	015-DE-14.bin.1.544	g__Rubrivivax	Oxidative dsr	3	0	0	Conserved absent	0
+Species	015-DE-14.bin.1.544	g__Rubrivivax	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	015-DE-14.bin.1.555	g__Dokdonella	Assimilatory_sulfate_reduction	5	2	0.4	Mixed	0.9709505944546686
+Species	015-DE-14.bin.2.151	g__Agitococcus	Gluconeogenesis	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	015-DE-14.bin.2.224	g__Flavobacterium	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	015-DE-14.bin.2.224	g__Flavobacterium	Pyruvate_oxidation	4	4	1	Conserved present	0
+Species	015-DE-14.bin.2.224	g__Flavobacterium	TCA_cycle	4	0	0	Conserved absent	0
+Species	015-DE-14.bin.c.1	g__Cypionkella	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	015-DE-14.bin.c.1	g__Cypionkella	Calvin_cycle	4	4	1	Conserved present	0
+Species	016-PL-06.bin.1.101	g__Hyphomicrobium_B	Denitrification	14	13	0.9285714285714286	Conserved present	0.3712323266408755
+Species	016-PL-06.bin.1.101	g__Hyphomicrobium_B	Gluconeogenesis	14	14	1	Conserved present	0
+Species	016-PL-06.bin.1.122	g__Albidovulum	Assimilatory_sulfate_reduction	10	10	1	Conserved present	0
+Species	016-PL-06.bin.1.122	g__Albidovulum	Denitrification	10	10	1	Conserved present	0
+Species	016-PL-06.bin.1.122	g__Albidovulum	TCA_cycle	10	6	0.6	Mixed	0.9709505944546686
+Species	016-PL-06.bin.1.304	g__CAIWHR01	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.304	g__CAIWHR01	Oxidative dsr	3	3	1	Conserved present	0
+Species	016-PL-06.bin.1.304	g__CAIWHR01	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	016-PL-06.bin.1.316	g__Aquabacterium_A	Calvin_cycle	5	5	1	Conserved present	0
+Species	016-PL-06.bin.1.316	g__Aquabacterium_A	Oxidative dsr	5	5	1	Conserved present	0
+Species	016-PL-06.bin.1.316	g__Aquabacterium_A	SOX	5	5	1	Conserved present	0
+Species	016-PL-06.bin.1.318	g__JADJVJ01	Glycogen_biosynthesis	6	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.358	g__TMP-24	Pentose_phosphate_pathway	6	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.487	g__Ferruginibacter	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.487	g__Ferruginibacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.536	g__Novosphingobium	Glycogen_biosynthesis	5	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.536	g__Novosphingobium	Glycolysis	5	2	0.4	Mixed	0.9709505944546686
+Species	016-PL-06.bin.1.547	g__OLB11	Gluconeogenesis	8	2	0.25	Mixed	0.8112781244591328
+Species	016-PL-06.bin.1.547	g__OLB11	Glycolysis	8	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.642	g__Baekduia	Assimilatory_sulfate_reduction	5	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.642	g__Baekduia	Glycogen_biosynthesis	5	5	1	Conserved present	0
+Species	016-PL-06.bin.1.642	g__Baekduia	TCA_cycle	5	1	0.2	Mixed	0.7219280948873623
+Species	016-PL-06.bin.1.694	g__Zoogloea	Gluconeogenesis	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	016-PL-06.bin.1.694	g__Zoogloea	Glycogen_biosynthesis	9	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.694	g__Zoogloea	Glycolysis	9	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.694	g__Zoogloea	Oxidative_phosphorylation	9	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.694	g__Zoogloea	PHA_degradation	9	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.694	g__Zoogloea	SOX	9	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.76	g__Ruminococcoides	Gluconeogenesis	18	14	0.7777777777777778	Mixed	0.7642045065086203
+Species	016-PL-06.bin.1.76	g__Ruminococcoides	Glycolysis	18	11	0.6111111111111112	Mixed	0.964078764808229
+Species	016-PL-06.bin.1.778	g__JBAOHV01	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.778	g__JBAOHV01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.778	g__JBAOHV01	TCA_cycle	3	3	1	Conserved present	0
+Species	016-PL-06.bin.1.797	g__JBBSAT01	Glyoxylate_cycle	6	6	1	Conserved present	0
+Species	016-PL-06.bin.1.797	g__JBBSAT01	PHA_degradation	6	6	1	Conserved present	0
+Species	016-PL-06.bin.1.797	g__JBBSAT01	TCA_cycle	6	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.802	g__JJ008	Glycogen_degradation	3	3	1	Conserved present	0
+Species	016-PL-06.bin.1.802	g__JJ008	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.816	g__Dermatobacter	Glycogen_biosynthesis	11	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.816	g__Dermatobacter	PHA_degradation	11	0	0	Conserved absent	0
+Species	016-PL-06.bin.1.816	g__Dermatobacter	Pentose_phosphate_pathway	11	9	0.8181818181818182	Conserved present	0.6840384356390417
+Species	016-PL-06.bin.1.816	g__Dermatobacter	TCA_cycle	11	8	0.7272727272727273	Mixed	0.8453509366224364
+Species	016-PL-06.bin.1.862	g__UBA964	Calvin_cycle	3	3	1	Conserved present	0
+Species	016-PL-06.bin.1.862	g__UBA964	PHA_degradation	3	3	1	Conserved present	0
+Species	016-PL-06.bin.2.423	g__Azonexus	Calvin_cycle	3	0	0	Conserved absent	0
+Species	016-PL-06.bin.2.423	g__Azonexus	Denitrification	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	016-PL-06.bin.2.423	g__Azonexus	Gluconeogenesis	3	3	1	Conserved present	0
+Species	016-PL-06.bin.2.423	g__Azonexus	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	016-PL-06.bin.2.423	g__Azonexus	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	016-PL-06.bin.2.423	g__Azonexus	SOX	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	016-PL-06.bin.c.19	g__JAEUMD01	Denitrification	3	3	1	Conserved present	0
+Species	016-PL-06.bin.c.19	g__JAEUMD01	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	016-PL-06.bin.c.19	g__JAEUMD01	Glycolysis	3	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.118	g__JAGQHB01	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	017-IL-02.bin.1.118	g__JAGQHB01	Gluconeogenesis	4	4	1	Conserved present	0
+Species	017-IL-02.bin.1.118	g__JAGQHB01	Glycolysis	4	4	1	Conserved present	0
+Species	017-IL-02.bin.1.133	g__JAEUQQ01	DNRA	8	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.133	g__JAEUQQ01	Glyoxylate_cycle	8	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.135	g__Denitratimonas	Assimilatory_sulfate_reduction	6	6	1	Conserved present	0
+Species	017-IL-02.bin.1.19	g__UBA2376	Assimilatory_sulfate_reduction	23	20	0.8695652173913043	Conserved present	0.5586293734521992
+Species	017-IL-02.bin.1.19	g__UBA2376	DNRA	23	16	0.6956521739130435	Mixed	0.8865408928220899
+Species	017-IL-02.bin.1.19	g__UBA2376	Denitrification	23	22	0.9565217391304348	Conserved present	0.2580186686648154
+Species	017-IL-02.bin.1.221	g__Gordonia	Glyoxylate_cycle	4	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.221	g__Gordonia	Oxidative_phosphorylation	4	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.255	g__JARSSO01	Denitrification	5	4	0.8	Conserved present	0.7219280948873623
+Species	017-IL-02.bin.1.255	g__JARSSO01	Fatty_acid_beta-oxidation	5	4	0.8	Conserved present	0.7219280948873623
+Species	017-IL-02.bin.1.255	g__JARSSO01	Gluconeogenesis	5	3	0.6	Mixed	0.9709505944546686
+Species	017-IL-02.bin.1.255	g__JARSSO01	Glycolysis	5	3	0.6	Mixed	0.9709505944546686
+Species	017-IL-02.bin.1.255	g__JARSSO01	Oxidative_phosphorylation	5	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.255	g__JARSSO01	PHA_accumulation	5	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.26	g__OLB9	Gluconeogenesis	4	4	1	Conserved present	0
+Species	017-IL-02.bin.1.26	g__OLB9	TCA_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	017-IL-02.bin.1.27	g__Nitrotoga	Glycolysis	5	4	0.8	Conserved present	0.7219280948873623
+Species	017-IL-02.bin.1.27	g__Nitrotoga	TCA_cycle	5	2	0.4	Mixed	0.9709505944546686
+Species	017-IL-02.bin.1.276	g__JADKHR01	Glycolysis	3	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.276	g__JADKHR01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.311	g__JADLHS01	Assimilatory_sulfate_reduction	4	1	0.25	Mixed	0.8112781244591328
+Species	017-IL-02.bin.1.311	g__JADLHS01	DNRA	4	2	0.5	Mixed	1
+Species	017-IL-02.bin.1.311	g__JADLHS01	Glycolysis	4	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.311	g__JADLHS01	Pentose_phosphate_pathway	4	3	0.75	Mixed	0.8112781244591328
+Species	017-IL-02.bin.1.39	g__Ottowia	Calvin_cycle	9	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.497	g__JBAOHV01	Glycogen_biosynthesis	5	3	0.6	Mixed	0.9709505944546686
+Species	017-IL-02.bin.1.497	g__JBAOHV01	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.497	g__JBAOHV01	TCA_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	017-IL-02.bin.1.504	g__Phosphoribacter	Glycolysis	13	10	0.7692307692307693	Mixed	0.779349837292085
+Species	017-IL-02.bin.1.51	g__JAAFHV01	Assimilatory_sulfate_reduction	13	13	1	Conserved present	0
+Species	017-IL-02.bin.1.567	g__Fodinibacter	Pentose_phosphate_pathway	14	11	0.7857142857142857	Mixed	0.74959525725948
+Species	017-IL-02.bin.1.567	g__Fodinibacter	TCA_cycle	14	8	0.5714285714285714	Mixed	0.9852281360342515
+Species	017-IL-02.bin.1.635	g__CAISIP01	Gluconeogenesis	6	6	1	Conserved present	0
+Species	017-IL-02.bin.1.635	g__CAISIP01	Glycogen_biosynthesis	6	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.635	g__CAISIP01	Glycogen_degradation	6	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.635	g__CAISIP01	SOX	6	0	0	Conserved absent	0
+Species	017-IL-02.bin.1.64	g__JADJJE01	Pentose_phosphate_pathway	4	3	0.75	Mixed	0.8112781244591328
+Species	017-IL-02.bin.1.65	g__Agitococcus	Gluconeogenesis	4	4	1	Conserved present	0
+Species	017-IL-02.bin.2.338	g__JACKQF01	TCA_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	017-IL-02.bin.c.32	g__Nitrosomonas	Assimilatory_sulfate_reduction	5	0	0	Conserved absent	0
+Species	017-IL-02.bin.c.32	g__Nitrosomonas	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.179	g__Devosia_A	Assimilatory_sulfate_reduction	5	1	0.2	Mixed	0.7219280948873623
+Species	018-CH-08.bin.1.179	g__Devosia_A	Calvin_cycle	5	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.179	g__Devosia_A	Glycolysis	5	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.179	g__Devosia_A	Glyoxylate_cycle	5	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.188	g__Nannocystis	Gluconeogenesis	4	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.188	g__Nannocystis	Glycolysis	4	2	0.5	Mixed	1
+Species	018-CH-08.bin.1.188	g__Nannocystis	Glyoxylate_cycle	4	2	0.5	Mixed	1
+Species	018-CH-08.bin.1.188	g__Nannocystis	PHA_degradation	4	3	0.75	Mixed	0.8112781244591328
+Species	018-CH-08.bin.1.205	g__JADJEF01	Calvin_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	018-CH-08.bin.1.205	g__JADJEF01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	018-CH-08.bin.1.205	g__JADJEF01	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	018-CH-08.bin.1.205	g__JADJEF01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	018-CH-08.bin.1.218	g__UBA5518	Assimilatory_sulfate_reduction	10	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.240	g__TH-plancto1	Pentose_phosphate_pathway	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	018-CH-08.bin.1.247	g__Lacunisphaera	Pentose_phosphate_pathway	15	13	0.8666666666666667	Conserved present	0.5665095065529052
+Species	018-CH-08.bin.1.258	g__JADJEF01	Calvin_cycle	10	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.258	g__JADJEF01	Gluconeogenesis	10	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.258	g__JADJEF01	Glycogen_biosynthesis	10	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.258	g__JADJEF01	Glycolysis	10	9	0.9	Conserved present	0.4689955935892811
+Species	018-CH-08.bin.1.308	g__JJ008	Glycogen_degradation	4	4	1	Conserved present	0
+Species	018-CH-08.bin.1.308	g__JJ008	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.346	g__Nitrosomonas	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.346	g__Nitrosomonas	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	018-CH-08.bin.1.366	g__PBB1	Pyruvate_oxidation	16	10	0.625	Mixed	0.954434002924965
+Species	018-CH-08.bin.1.450	g__Rubrivivax	Calvin_cycle	6	6	1	Conserved present	0
+Species	018-CH-08.bin.1.450	g__Rubrivivax	Glycogen_degradation	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	018-CH-08.bin.1.450	g__Rubrivivax	Oxidative dsr	6	6	1	Conserved present	0
+Species	018-CH-08.bin.1.450	g__Rubrivivax	Pentose_phosphate_pathway	6	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.464	g__Ga0074137	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	018-CH-08.bin.1.507	g__JAGQSI01	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	018-CH-08.bin.1.561	g__Villigracilis	Gluconeogenesis	6	3	0.5	Mixed	1
+Species	018-CH-08.bin.1.561	g__Villigracilis	Glycolysis	6	1	0.16666666666666666	Conserved absent	0.6500224216483541
+Species	018-CH-08.bin.1.561	g__Villigracilis	Glyoxylate_cycle	6	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.68	g__Flavobacterium	Glycogen_biosynthesis	4	0	0	Conserved absent	0
+Species	018-CH-08.bin.1.68	g__Flavobacterium	Pyruvate_oxidation	4	4	1	Conserved present	0
+Species	018-CH-08.bin.1.68	g__Flavobacterium	TCA_cycle	4	0	0	Conserved absent	0
+Species	018-CH-08.bin.2.227	g__JAEUJQ01	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	018-CH-08.bin.2.227	g__JAEUJQ01	TCA_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	019-HK-04.bin.1.123	g__Nostocoides_A	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.132	g__Baekduia	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.132	g__Baekduia	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	019-HK-04.bin.1.132	g__Baekduia	TCA_cycle	3	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.140	g__TH-plancto1	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.151	g__VBCG01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.151	g__VBCG01	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	019-HK-04.bin.1.151	g__VBCG01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	019-HK-04.bin.1.151	g__VBCG01	Oxidative dsr	3	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.151	g__VBCG01	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	019-HK-04.bin.1.151	g__VBCG01	SOX	3	3	1	Conserved present	0
+Species	019-HK-04.bin.1.207	g__Rubrivivax	Calvin_cycle	4	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.207	g__Rubrivivax	Glycogen_degradation	4	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.207	g__Rubrivivax	Oxidative dsr	4	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.207	g__Rubrivivax	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.284	g__Dokdonella	Assimilatory_sulfate_reduction	5	5	1	Conserved present	0
+Species	019-HK-04.bin.1.597	g__WYBB01	Glycogen_degradation	6	6	1	Conserved present	0
+Species	019-HK-04.bin.1.597	g__WYBB01	Glyoxylate_cycle	6	0	0	Conserved absent	0
+Species	019-HK-04.bin.1.72	g__JADJSS01	Assimilatory_sulfate_reduction	5	5	1	Conserved present	0
+Species	019-HK-04.bin.1.81	g__UBA2376	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	019-HK-04.bin.1.81	g__UBA2376	DNRA	4	1	0.25	Mixed	0.8112781244591328
+Species	019-HK-04.bin.1.81	g__UBA2376	Denitrification	4	3	0.75	Mixed	0.8112781244591328
+Species	019-HK-04.bin.c.2	g__Thermomonas	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	019-HK-04.bin.c.2	g__Thermomonas	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	020-NO1-03.bin.1.140	g__PBB1	Pyruvate_oxidation	3	3	1	Conserved present	0
+Species	020-NO1-03.bin.1.19	g__UBA964	Calvin_cycle	5	0	0	Conserved absent	0
+Species	020-NO1-03.bin.1.19	g__UBA964	PHA_degradation	5	0	0	Conserved absent	0
+Species	020-NO1-03.bin.1.20	g__Ferruginibacter	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	020-NO1-03.bin.1.20	g__Ferruginibacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	020-NO1-03.bin.1.403	g__Daejeonella	Assimilatory_sulfate_reduction	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	020-NO1-03.bin.1.403	g__Daejeonella	Gluconeogenesis	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	020-NO1-03.bin.1.403	g__Daejeonella	Glycogen_biosynthesis	6	6	1	Conserved present	0
+Species	020-NO1-03.bin.1.414	g__JADJSS01	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	020-NO1-03.bin.1.476	g__UBA4416	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	020-NO1-03.bin.1.476	g__UBA4416	TCA_cycle	3	3	1	Conserved present	0
+Species	020-NO1-03.bin.1.99	g__JAEUNB01	Assimilatory_sulfate_reduction	12	3	0.25	Mixed	0.8112781244591328
+Species	020-NO1-03.bin.1.99	g__JAEUNB01	Glycogen_degradation	12	9	0.75	Mixed	0.8112781244591328
+Species	020-NO1-03.bin.2.161	g__JBBQCW01	Assimilatory_sulfate_reduction	12	3	0.25	Mixed	0.8112781244591328
+Species	020-NO1-03.bin.2.320	g__UBA2376	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	020-NO1-03.bin.2.320	g__UBA2376	DNRA	4	3	0.75	Mixed	0.8112781244591328
+Species	020-NO1-03.bin.2.320	g__UBA2376	Denitrification	4	3	0.75	Mixed	0.8112781244591328
+Species	021-CZ-11.bin.1.100	g__UBA4417	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	021-CZ-11.bin.1.100	g__UBA4417	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	021-CZ-11.bin.1.100	g__UBA4417	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	021-CZ-11.bin.1.139	g__Phosphoribacter	Glycolysis	4	4	1	Conserved present	0
+Species	021-CZ-11.bin.1.240	g__Phosphoribacter	Glycolysis	7	0	0	Conserved absent	0
+Species	021-CZ-11.bin.1.255	g__Microthrix	Fatty_acid_beta-oxidation	10	9	0.9	Conserved present	0.4689955935892811
+Species	021-CZ-11.bin.1.272	g__UBA7239	TCA_cycle	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	021-CZ-11.bin.1.329	g__Nitrosomonas	Assimilatory_sulfate_reduction	11	0	0	Conserved absent	0
+Species	021-CZ-11.bin.1.329	g__Nitrosomonas	Pentose_phosphate_pathway	11	0	0	Conserved absent	0
+Species	021-CZ-11.bin.1.331	g__JADKHK01	Glycolysis	10	0	0	Conserved absent	0
+Species	021-CZ-11.bin.1.331	g__JADKHK01	SOX	10	10	1	Conserved present	0
+Species	021-CZ-11.bin.1.691	g__JAGPDF01	Gluconeogenesis	13	6	0.46153846153846156	Mixed	0.9957274520849255
+Species	021-CZ-11.bin.1.691	g__JAGPDF01	Glycolysis	13	5	0.38461538461538464	Mixed	0.9612366047228759
+Species	021-CZ-11.bin.1.691	g__JAGPDF01	Pentose_phosphate_pathway	13	5	0.38461538461538464	Mixed	0.9612366047228759
+Species	021-CZ-11.bin.1.790	g__Quisquiliibacterium	Glycogen_degradation	3	3	1	Conserved present	0
+Species	021-CZ-11.bin.1.790	g__Quisquiliibacterium	Glycolysis	3	0	0	Conserved absent	0
+Species	021-CZ-11.bin.1.790	g__Quisquiliibacterium	SOX	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	021-CZ-11.bin.1.937	g__UBA10649	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	021-CZ-11.bin.1.937	g__UBA10649	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	021-CZ-11.bin.1.937	g__UBA10649	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	021-CZ-11.bin.2.125	g__Baekduia	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	021-CZ-11.bin.2.125	g__Baekduia	Glycogen_biosynthesis	4	1	0.25	Mixed	0.8112781244591328
+Species	021-CZ-11.bin.2.125	g__Baekduia	TCA_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	021-CZ-11.bin.2.415	g__JAGQSI01	Pentose_phosphate_pathway	10	10	1	Conserved present	0
+Species	021-CZ-11.bin.3.1615	g__JACJWR01	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	023-IN-14.bin.1.151	g__CAIMTB01	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	023-IN-14.bin.1.151	g__CAIMTB01	DNRA	3	3	1	Conserved present	0
+Species	023-IN-14.bin.1.155	g__JADJSS01	Assimilatory_sulfate_reduction	10	9	0.9	Conserved present	0.4689955935892811
+Species	023-IN-14.bin.1.172	g__M3007	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	023-IN-14.bin.1.172	g__M3007	TCA_cycle	3	3	1	Conserved present	0
+Species	023-IN-14.bin.1.304	g__Defluviicoccus	Assimilatory_sulfate_reduction	7	7	1	Conserved present	0
+Species	023-IN-14.bin.1.304	g__Defluviicoccus	Gluconeogenesis	7	0	0	Conserved absent	0
+Species	023-IN-14.bin.1.304	g__Defluviicoccus	Glycogen_degradation	7	7	1	Conserved present	0
+Species	023-IN-14.bin.1.553	g__Thermomonas	Assimilatory_sulfate_reduction	9	0	0	Conserved absent	0
+Species	023-IN-14.bin.1.553	g__Thermomonas	Oxidative_phosphorylation	9	5	0.5555555555555556	Mixed	0.9910760598382222
+Species	023-IN-14.bin.1.603	g__Dermatobacter	Glycogen_biosynthesis	29	0	0	Conserved absent	0
+Species	023-IN-14.bin.1.603	g__Dermatobacter	PHA_degradation	29	29	1	Conserved present	0
+Species	023-IN-14.bin.1.603	g__Dermatobacter	Pentose_phosphate_pathway	29	1	0.034482758620689655	Conserved absent	0.21639693245126462
+Species	023-IN-14.bin.1.603	g__Dermatobacter	TCA_cycle	29	19	0.6551724137931034	Mixed	0.9293636260137187
+Species	023-IN-14.bin.1.72	g__UBA4416	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	023-IN-14.bin.1.72	g__UBA4416	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	023-IN-14.bin.2.241	g__Fluviicoccus	Gluconeogenesis	6	4	0.6666666666666666	Mixed	0.9182958340544896
+Species	023-IN-14.bin.2.241	g__Fluviicoccus	PHA_accumulation	6	1	0.16666666666666666	Conserved absent	0.6500224216483541
+Species	023-IN-14.bin.3.352	g__UBA5518	Assimilatory_sulfate_reduction	8	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.139	g__Tabrizicola	Pentose_phosphate_pathway	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	025-FI-01.bin.1.169	g__JJ008	Glycogen_degradation	3	3	1	Conserved present	0
+Species	025-FI-01.bin.1.169	g__JJ008	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.175	g__UBA7239	TCA_cycle	3	3	1	Conserved present	0
+Species	025-FI-01.bin.1.248	g__Ferruginibacter	Glycogen_degradation	9	8	0.8888888888888888	Conserved present	0.5032583347756459
+Species	025-FI-01.bin.1.248	g__Ferruginibacter	Pentose_phosphate_pathway	9	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.261	g__Zoogloea	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	025-FI-01.bin.1.261	g__Zoogloea	Glycogen_biosynthesis	4	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.261	g__Zoogloea	Glycolysis	4	1	0.25	Mixed	0.8112781244591328
+Species	025-FI-01.bin.1.261	g__Zoogloea	Oxidative_phosphorylation	4	4	1	Conserved present	0
+Species	025-FI-01.bin.1.261	g__Zoogloea	PHA_degradation	4	4	1	Conserved present	0
+Species	025-FI-01.bin.1.261	g__Zoogloea	SOX	4	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.273	g__JAEUUZ01	Gluconeogenesis	6	4	0.6666666666666666	Mixed	0.9182958340544896
+Species	025-FI-01.bin.1.273	g__JAEUUZ01	TCA_cycle	6	4	0.6666666666666666	Mixed	0.9182958340544896
+Species	025-FI-01.bin.1.274	g__JAJXWB01	Glycogen_degradation	6	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.274	g__JAJXWB01	Oxidative dsr	6	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.274	g__JAJXWB01	Oxidative_phosphorylation	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	025-FI-01.bin.1.274	g__JAJXWB01	SOX	6	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.30	g__Flavobacterium	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	025-FI-01.bin.1.30	g__Flavobacterium	Pyruvate_oxidation	3	3	1	Conserved present	0
+Species	025-FI-01.bin.1.30	g__Flavobacterium	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	025-FI-01.bin.1.312	g__CAISKJ01	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.312	g__CAISKJ01	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	025-FI-01.bin.1.312	g__CAISKJ01	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.380	g__JAEUKA01	Glycolysis	3	3	1	Conserved present	0
+Species	025-FI-01.bin.1.380	g__JAEUKA01	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	025-FI-01.bin.1.451	g__Nostocoides_A	Fatty_acid_beta-oxidation	8	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.549	g__Tabrizicola	Pentose_phosphate_pathway	9	9	1	Conserved present	0
+Species	025-FI-01.bin.1.78	g__QY30	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	025-FI-01.bin.1.78	g__QY30	Denitrification	3	0	0	Conserved absent	0
+Species	025-FI-01.bin.1.78	g__QY30	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	026-AT-03.bin.1.149	g__SXXK01	Assimilatory_sulfate_reduction	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	026-AT-03.bin.1.149	g__SXXK01	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	026-AT-03.bin.1.149	g__SXXK01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	026-AT-03.bin.1.149	g__SXXK01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	026-AT-03.bin.1.149	g__SXXK01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	026-AT-03.bin.1.287	g__Vicinibacter	PHA_accumulation	12	11	0.9166666666666666	Conserved present	0.41381685030363385
+Species	026-AT-03.bin.1.323	g__Tabrizicola	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	026-AT-03.bin.1.664	g__Agitococcus	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	026-AT-03.bin.1.79	g__Tabrizicola	Pentose_phosphate_pathway	11	9	0.8181818181818182	Conserved present	0.6840384356390417
+Species	026-AT-03.bin.c.13	g__Nostocoides_A	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	027-AU-18.bin.1.140	g__CAIMTB01	Assimilatory_sulfate_reduction	13	11	0.8461538461538461	Conserved present	0.6193821946787638
+Species	027-AU-18.bin.1.140	g__CAIMTB01	DNRA	13	13	1	Conserved present	0
+Species	027-AU-18.bin.1.189	g__JADKAV01	Pentose_phosphate_pathway	9	4	0.4444444444444444	Mixed	0.9910760598382222
+Species	027-AU-18.bin.1.30	g__Aquisediminimonas	Fatty_acid_beta-oxidation	6	6	1	Conserved present	0
+Species	027-AU-18.bin.1.30	g__Aquisediminimonas	Glycolysis	6	6	1	Conserved present	0
+Species	027-AU-18.bin.c.8	g__JAIXLE01	DNRA	6	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.126	g__Accumulibacter	Calvin_cycle	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.126	g__Accumulibacter	Glycolysis	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.126	g__Accumulibacter	PHA_degradation	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.194	g__Archangium_A	PHA_degradation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	028-AU-34.bin.1.194	g__Archangium_A	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.198	g__JADJEF01	Calvin_cycle	3	3	1	Conserved present	0
+Species	028-AU-34.bin.1.198	g__JADJEF01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	028-AU-34.bin.1.198	g__JADJEF01	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	028-AU-34.bin.1.198	g__JADJEF01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	028-AU-34.bin.1.216	g__Vicinibacter	PHA_accumulation	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.218	g__WHSN01	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.218	g__WHSN01	Gluconeogenesis	4	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.218	g__WHSN01	Glycolysis	4	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.230	g__OLB9	Gluconeogenesis	25	21	0.84	Conserved present	0.6343095546405662
+Species	028-AU-34.bin.1.230	g__OLB9	TCA_cycle	25	4	0.16	Conserved absent	0.6343095546405662
+Species	028-AU-34.bin.1.271	g__UBA5518	Assimilatory_sulfate_reduction	12	11	0.9166666666666666	Conserved present	0.41381685030363385
+Species	028-AU-34.bin.1.295	g__CAIMTB01	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.295	g__CAIMTB01	DNRA	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.320	g__Mycobacterium	Glyoxylate_cycle	11	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.320	g__Mycobacterium	Oxidative_phosphorylation	11	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.325	g__Marimicrobium	Fatty_acid_beta-oxidation	8	5	0.625	Mixed	0.954434002924965
+Species	028-AU-34.bin.1.325	g__Marimicrobium	Glycogen_biosynthesis	8	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.362	g__JAGNNV01	Gluconeogenesis	6	6	1	Conserved present	0
+Species	028-AU-34.bin.1.362	g__JAGNNV01	Glyoxylate_cycle	6	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.382	g__VBCG01	Gluconeogenesis	5	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.382	g__VBCG01	Glycogen_biosynthesis	5	1	0.2	Mixed	0.7219280948873623
+Species	028-AU-34.bin.1.382	g__VBCG01	Glycolysis	5	1	0.2	Mixed	0.7219280948873623
+Species	028-AU-34.bin.1.382	g__VBCG01	Oxidative dsr	5	5	1	Conserved present	0
+Species	028-AU-34.bin.1.382	g__VBCG01	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.382	g__VBCG01	SOX	5	5	1	Conserved present	0
+Species	028-AU-34.bin.1.424	g__Rubrivivax	Calvin_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	028-AU-34.bin.1.424	g__Rubrivivax	Glycogen_degradation	4	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.424	g__Rubrivivax	Oxidative dsr	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.424	g__Rubrivivax	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.562	g__Azonexus	Calvin_cycle	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.562	g__Azonexus	Denitrification	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.562	g__Azonexus	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	028-AU-34.bin.1.562	g__Azonexus	Glycogen_biosynthesis	4	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.562	g__Azonexus	Glycolysis	4	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.562	g__Azonexus	SOX	4	4	1	Conserved present	0
+Species	028-AU-34.bin.1.609	g__WHSN01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	028-AU-34.bin.1.609	g__WHSN01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	028-AU-34.bin.1.609	g__WHSN01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	028-AU-34.bin.1.61	g__Rhodoplanes	Assimilatory_sulfate_reduction	5	3	0.6	Mixed	0.9709505944546686
+Species	028-AU-34.bin.1.61	g__Rhodoplanes	Fatty_acid_beta-oxidation	5	3	0.6	Mixed	0.9709505944546686
+Species	028-AU-34.bin.1.61	g__Rhodoplanes	Pentose_phosphate_pathway	5	4	0.8	Conserved present	0.7219280948873623
+Species	028-AU-34.bin.1.61	g__Rhodoplanes	SOX	5	5	1	Conserved present	0
+Species	028-AU-34.bin.1.632	g__Nostocoides_A	Fatty_acid_beta-oxidation	4	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.725	g__Nostocoides_A	Fatty_acid_beta-oxidation	3	3	1	Conserved present	0
+Species	028-AU-34.bin.1.94	g__Rubrivivax	Calvin_cycle	5	5	1	Conserved present	0
+Species	028-AU-34.bin.1.94	g__Rubrivivax	Glycogen_degradation	5	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.94	g__Rubrivivax	Oxidative dsr	5	0	0	Conserved absent	0
+Species	028-AU-34.bin.1.94	g__Rubrivivax	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	028-AU-34.bin.2.143	g__Amarobacillus	TCA_cycle	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	028-AU-34.bin.c.4	g__Phosphoribacter	Glycolysis	9	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.146	g__Novosphingobium	Glycogen_biosynthesis	8	8	1	Conserved present	0
+Species	029-CA-06.bin.1.146	g__Novosphingobium	Glycolysis	8	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.16	g__Cypionkella	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.16	g__Cypionkella	Calvin_cycle	3	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.254	g__Flavobacterium	Glycogen_biosynthesis	5	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.254	g__Flavobacterium	Pyruvate_oxidation	5	5	1	Conserved present	0
+Species	029-CA-06.bin.1.254	g__Flavobacterium	TCA_cycle	5	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.325	g__Ferruginibacter	Glycogen_degradation	5	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.325	g__Ferruginibacter	Pentose_phosphate_pathway	5	5	1	Conserved present	0
+Species	029-CA-06.bin.1.55	g__Propioniciclava	DNRA	3	3	1	Conserved present	0
+Species	029-CA-06.bin.1.55	g__Propioniciclava	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.55	g__Propioniciclava	Glycogen_biosynthesis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	029-CA-06.bin.1.55	g__Propioniciclava	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.55	g__Propioniciclava	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	029-CA-06.bin.1.84	g__Propioniciclava	DNRA	10	10	1	Conserved present	0
+Species	029-CA-06.bin.1.84	g__Propioniciclava	Gluconeogenesis	10	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.84	g__Propioniciclava	Glycogen_biosynthesis	10	6	0.6	Mixed	0.9709505944546686
+Species	029-CA-06.bin.1.84	g__Propioniciclava	Glyoxylate_cycle	10	0	0	Conserved absent	0
+Species	029-CA-06.bin.1.84	g__Propioniciclava	Pentose_phosphate_pathway	10	0	0	Conserved absent	0
+Species	029-CA-06.bin.c.1	g__Mycobacterium	Glyoxylate_cycle	6	0	0	Conserved absent	0
+Species	029-CA-06.bin.c.1	g__Mycobacterium	Oxidative_phosphorylation	6	0	0	Conserved absent	0
+Species	031-CZ-17.bin.1.111	g__JADJSS01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	031-CZ-17.bin.1.176	g__UBA5518	Assimilatory_sulfate_reduction	8	0	0	Conserved absent	0
+Species	031-CZ-17.bin.1.349	g__Mycobacterium	Glyoxylate_cycle	5	5	1	Conserved present	0
+Species	031-CZ-17.bin.1.349	g__Mycobacterium	Oxidative_phosphorylation	5	0	0	Conserved absent	0
+Species	031-CZ-17.bin.1.419	g__Azonexus	Calvin_cycle	3	3	1	Conserved present	0
+Species	031-CZ-17.bin.1.419	g__Azonexus	Denitrification	3	3	1	Conserved present	0
+Species	031-CZ-17.bin.1.419	g__Azonexus	Gluconeogenesis	3	3	1	Conserved present	0
+Species	031-CZ-17.bin.1.419	g__Azonexus	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	031-CZ-17.bin.1.419	g__Azonexus	Glycolysis	3	0	0	Conserved absent	0
+Species	031-CZ-17.bin.1.419	g__Azonexus	SOX	3	3	1	Conserved present	0
+Species	031-CZ-17.bin.1.82	g__Phosphoribacter	Glycolysis	4	4	1	Conserved present	0
+Species	032-ES-07.bin.1.162	g__M3007	Glyoxylate_cycle	5	5	1	Conserved present	0
+Species	032-ES-07.bin.1.162	g__M3007	TCA_cycle	5	3	0.6	Mixed	0.9709505944546686
+Species	032-ES-07.bin.1.207	g__RXIV01	Glycolysis	7	7	1	Conserved present	0
+Species	032-ES-07.bin.1.207	g__RXIV01	TCA_cycle	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	032-ES-07.bin.1.401	g__Tabrizicola	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	032-ES-07.bin.2.219	g__Aureliella	Fatty_acid_beta-oxidation	5	5	1	Conserved present	0
+Species	032-ES-07.bin.3.220	g__Prosthecobacter	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	032-ES-07.bin.3.220	g__Prosthecobacter	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	032-ES-07.bin.3.220	g__Prosthecobacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	033-IN-11.bin.1.125	g__OLB11	Gluconeogenesis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	033-IN-11.bin.1.125	g__OLB11	Glycolysis	3	0	0	Conserved absent	0
+Species	033-IN-11.bin.1.201	g__JADLDI01	DNRA	3	3	1	Conserved present	0
+Species	033-IN-11.bin.1.201	g__JADLDI01	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	033-IN-11.bin.1.33	g__JAEUUZ01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	033-IN-11.bin.1.33	g__JAEUUZ01	TCA_cycle	3	3	1	Conserved present	0
+Species	033-IN-11.bin.1.330	g__JAJXWB01	Glycogen_degradation	5	5	1	Conserved present	0
+Species	033-IN-11.bin.1.330	g__JAJXWB01	Oxidative dsr	5	3	0.6	Mixed	0.9709505944546686
+Species	033-IN-11.bin.1.330	g__JAJXWB01	Oxidative_phosphorylation	5	4	0.8	Conserved present	0.7219280948873623
+Species	033-IN-11.bin.1.330	g__JAJXWB01	SOX	5	5	1	Conserved present	0
+Species	033-IN-11.bin.1.340	g__UBA964	Calvin_cycle	6	6	1	Conserved present	0
+Species	033-IN-11.bin.1.340	g__UBA964	PHA_degradation	6	6	1	Conserved present	0
+Species	033-IN-11.bin.1.483	g__Novosphingobium	Glycogen_biosynthesis	6	0	0	Conserved absent	0
+Species	033-IN-11.bin.1.483	g__Novosphingobium	Glycolysis	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	033-IN-11.bin.1.536	g__Dermatobacter	Glycogen_biosynthesis	5	0	0	Conserved absent	0
+Species	033-IN-11.bin.1.536	g__Dermatobacter	PHA_degradation	5	5	1	Conserved present	0
+Species	033-IN-11.bin.1.536	g__Dermatobacter	Pentose_phosphate_pathway	5	5	1	Conserved present	0
+Species	033-IN-11.bin.1.536	g__Dermatobacter	TCA_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	033-IN-11.bin.1.768	g__Mycobacterium	Glyoxylate_cycle	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	033-IN-11.bin.1.768	g__Mycobacterium	Oxidative_phosphorylation	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	033-IN-11.bin.1.807	g__Promineifilum	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	033-IN-11.bin.1.807	g__Promineifilum	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	033-IN-11.bin.1.807	g__Promineifilum	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	033-IN-11.bin.1.91	g__Aestuariivirga	Pentose_phosphate_pathway	6	0	0	Conserved absent	0
+Species	033-IN-11.bin.2.351	g__Bog-950	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	033-IN-11.bin.3.678	g__Villigracilis	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	033-IN-11.bin.3.678	g__Villigracilis	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	033-IN-11.bin.3.678	g__Villigracilis	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	034-IT-09.bin.1.12	g__UBA10649	Assimilatory_sulfate_reduction	25	19	0.76	Mixed	0.7950402793845223
+Species	034-IT-09.bin.1.12	g__UBA10649	Glycogen_biosynthesis	25	25	1	Conserved present	0
+Species	034-IT-09.bin.1.12	g__UBA10649	Pentose_phosphate_pathway	25	3	0.12	Conserved absent	0.5293608652873644
+Species	034-IT-09.bin.1.202	g__Aquabacterium	Denitrification	3	0	0	Conserved absent	0
+Species	034-IT-09.bin.1.202	g__Aquabacterium	Gluconeogenesis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	034-IT-09.bin.1.202	g__Aquabacterium	Oxidative_phosphorylation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	034-IT-09.bin.1.358	g__Opimibacter	Gluconeogenesis	7	3	0.42857142857142855	Mixed	0.9852281360342515
+Species	034-IT-09.bin.1.358	g__Opimibacter	TCA_cycle	7	3	0.42857142857142855	Mixed	0.9852281360342515
+Species	034-IT-09.bin.1.492	g__Phycicoccus_A	Fatty_acid_beta-oxidation	25	0	0	Conserved absent	0
+Species	034-IT-09.bin.1.492	g__Phycicoccus_A	Pentose_phosphate_pathway	25	14	0.56	Mixed	0.9895875212220556
+Species	034-IT-09.bin.1.532	g__JADJSS01	Assimilatory_sulfate_reduction	11	9	0.8181818181818182	Conserved present	0.6840384356390417
+Species	035-MX-06.bin.1.119	g__Lentimicrobium	Gluconeogenesis	5	3	0.6	Mixed	0.9709505944546686
+Species	035-MX-06.bin.1.119	g__Lentimicrobium	Glycolysis	5	3	0.6	Mixed	0.9709505944546686
+Species	035-MX-06.bin.1.119	g__Lentimicrobium	TCA_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	035-MX-06.bin.1.228	g__SCN-70-22	Calvin_cycle	3	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.228	g__SCN-70-22	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.228	g__SCN-70-22	Glycogen_degradation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	035-MX-06.bin.1.228	g__SCN-70-22	Glycolysis	3	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.258	g__FEB-7	Calvin_cycle	5	5	1	Conserved present	0
+Species	035-MX-06.bin.1.258	g__FEB-7	Glycogen_biosynthesis	5	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.263	g__Tabrizicola	Pentose_phosphate_pathway	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	035-MX-06.bin.1.274	g__Nitrospira_A	Glycogen_biosynthesis	10	7	0.7	Mixed	0.8812908992306927
+Species	035-MX-06.bin.1.28	g__JADJSS01	Assimilatory_sulfate_reduction	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	035-MX-06.bin.1.32	g__JADJBW01	Assimilatory_sulfate_reduction	27	6	0.2222222222222222	Mixed	0.7642045065086203
+Species	035-MX-06.bin.1.381	g__Ferruginibacter	Glycogen_degradation	14	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.381	g__Ferruginibacter	Pentose_phosphate_pathway	14	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.449	g__Lutibacillus	Assimilatory_sulfate_reduction	7	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.449	g__Lutibacillus	Fatty_acid_beta-oxidation	7	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.449	g__Lutibacillus	Glycogen_biosynthesis	7	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.449	g__Lutibacillus	Pentose_phosphate_pathway	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	035-MX-06.bin.1.451	g__Thauera	Calvin_cycle	10	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.451	g__Thauera	Glycogen_biosynthesis	10	10	1	Conserved present	0
+Species	035-MX-06.bin.1.451	g__Thauera	Glycolysis	10	7	0.7	Mixed	0.8812908992306927
+Species	035-MX-06.bin.1.451	g__Thauera	SOX	10	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.48	g__Flavobacterium	Glycogen_biosynthesis	4	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.48	g__Flavobacterium	Pyruvate_oxidation	4	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.48	g__Flavobacterium	TCA_cycle	4	4	1	Conserved present	0
+Species	035-MX-06.bin.1.489	g__WHSN01	Assimilatory_sulfate_reduction	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	035-MX-06.bin.1.489	g__WHSN01	Gluconeogenesis	7	7	1	Conserved present	0
+Species	035-MX-06.bin.1.489	g__WHSN01	Glycolysis	7	7	1	Conserved present	0
+Species	035-MX-06.bin.1.498	g__JJ008	Glycogen_degradation	3	3	1	Conserved present	0
+Species	035-MX-06.bin.1.498	g__JJ008	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.52	g__M3007	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.52	g__M3007	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	035-MX-06.bin.1.529	g__TH-plancto1	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.543	g__Zoogloea	Gluconeogenesis	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	035-MX-06.bin.1.543	g__Zoogloea	Glycogen_biosynthesis	6	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.543	g__Zoogloea	Glycolysis	6	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.543	g__Zoogloea	Oxidative_phosphorylation	6	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.543	g__Zoogloea	PHA_degradation	6	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.543	g__Zoogloea	SOX	6	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.6	g__UBA5518	Assimilatory_sulfate_reduction	16	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.609	g__JAGQSI01	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	035-MX-06.bin.1.88	g__Methylophosphatis	Calvin_cycle	18	12	0.6666666666666666	Mixed	0.9182958340544896
+Species	035-MX-06.bin.1.88	g__Methylophosphatis	Denitrification	18	18	1	Conserved present	0
+Species	035-MX-06.bin.1.88	g__Methylophosphatis	Glycogen_biosynthesis	18	18	1	Conserved present	0
+Species	035-MX-06.bin.1.88	g__Methylophosphatis	Glycogen_degradation	18	0	0	Conserved absent	0
+Species	035-MX-06.bin.1.88	g__Methylophosphatis	Glyoxylate_cycle	18	13	0.7222222222222222	Mixed	0.8524051786494786
+Species	035-MX-06.bin.1.88	g__Methylophosphatis	Oxidative dsr	18	18	1	Conserved present	0
+Species	035-MX-06.bin.1.88	g__Methylophosphatis	Oxidative_phosphorylation	18	13	0.7222222222222222	Mixed	0.8524051786494786
+Species	035-MX-06.bin.1.88	g__Methylophosphatis	SOX	18	18	1	Conserved present	0
+Species	035-MX-06.bin.1.88	g__Methylophosphatis	TCA_cycle	18	13	0.7222222222222222	Mixed	0.8524051786494786
+Species	035-MX-06.bin.2.102	g__UBA7239	TCA_cycle	4	2	0.5	Mixed	1
+Species	035-MX-06.bin.2.3	g__UBA2386	Fatty_acid_beta-oxidation	4	4	1	Conserved present	0
+Species	035-MX-06.bin.2.3	g__UBA2386	Glycogen_biosynthesis	4	0	0	Conserved absent	0
+Species	035-MX-06.bin.2.3	g__UBA2386	Pentose_phosphate_pathway	4	3	0.75	Mixed	0.8112781244591328
+Species	035-MX-06.bin.2.340	g__Ancrocorticia	TCA_cycle	4	2	0.5	Mixed	1
+Species	035-MX-06.bin.c.12	g__JADLHS01	Assimilatory_sulfate_reduction	4	3	0.75	Mixed	0.8112781244591328
+Species	035-MX-06.bin.c.12	g__JADLHS01	DNRA	4	0	0	Conserved absent	0
+Species	035-MX-06.bin.c.12	g__JADLHS01	Glycolysis	4	2	0.5	Mixed	1
+Species	035-MX-06.bin.c.12	g__JADLHS01	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.120	g__Albidovulum	Assimilatory_sulfate_reduction	5	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.120	g__Albidovulum	Denitrification	5	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.120	g__Albidovulum	TCA_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	036-NL-06.bin.1.195	g__Quisquiliibacterium	Glycogen_degradation	4	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.195	g__Quisquiliibacterium	Glycolysis	4	4	1	Conserved present	0
+Species	036-NL-06.bin.1.195	g__Quisquiliibacterium	SOX	4	4	1	Conserved present	0
+Species	036-NL-06.bin.1.206	g__Obscuribacter	Glycolysis	10	9	0.9	Conserved present	0.4689955935892811
+Species	036-NL-06.bin.1.214	g__JADKHK01	Glycolysis	6	6	1	Conserved present	0
+Species	036-NL-06.bin.1.214	g__JADKHK01	SOX	6	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.266	g__UBA668	Assimilatory_sulfate_reduction	11	11	1	Conserved present	0
+Species	036-NL-06.bin.1.268	g__M3007	Glyoxylate_cycle	7	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.268	g__M3007	TCA_cycle	7	7	1	Conserved present	0
+Species	036-NL-06.bin.1.281	g__Rhodoferax_C	Calvin_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	036-NL-06.bin.1.281	g__Rhodoferax_C	Denitrification	3	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.281	g__Rhodoferax_C	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	036-NL-06.bin.1.281	g__Rhodoferax_C	Oxidative dsr	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	036-NL-06.bin.1.281	g__Rhodoferax_C	SOX	3	3	1	Conserved present	0
+Species	036-NL-06.bin.1.281	g__Rhodoferax_C	TCA_cycle	3	3	1	Conserved present	0
+Species	036-NL-06.bin.1.318	g__CAIWHR01	Glycogen_degradation	4	4	1	Conserved present	0
+Species	036-NL-06.bin.1.318	g__CAIWHR01	Oxidative dsr	4	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.318	g__CAIWHR01	Oxidative_phosphorylation	4	2	0.5	Mixed	1
+Species	036-NL-06.bin.1.353	g__OLB11	Gluconeogenesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	036-NL-06.bin.1.353	g__OLB11	Glycolysis	5	4	0.8	Conserved present	0.7219280948873623
+Species	036-NL-06.bin.1.444	g__IGN3	DNRA	5	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.444	g__IGN3	TCA_cycle	5	3	0.6	Mixed	0.9709505944546686
+Species	036-NL-06.bin.1.47	g__JAAKGP01	Calvin_cycle	7	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.495	g__JAGNNV01	Gluconeogenesis	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	036-NL-06.bin.1.495	g__JAGNNV01	Glyoxylate_cycle	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	036-NL-06.bin.1.514	g__Novosphingobium	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	036-NL-06.bin.1.514	g__Novosphingobium	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	036-NL-06.bin.1.544	g__VFMC01	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.544	g__VFMC01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.575	g__Rubrivivax	Calvin_cycle	3	3	1	Conserved present	0
+Species	036-NL-06.bin.1.575	g__Rubrivivax	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.575	g__Rubrivivax	Oxidative dsr	3	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.575	g__Rubrivivax	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.61	g__Aestuariivirga	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.647	g__Ferruginibacter	Glycogen_degradation	4	4	1	Conserved present	0
+Species	036-NL-06.bin.1.647	g__Ferruginibacter	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.760	g__UBA4417	Gluconeogenesis	4	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.760	g__UBA4417	Glycolysis	4	0	0	Conserved absent	0
+Species	036-NL-06.bin.1.760	g__UBA4417	TCA_cycle	4	2	0.5	Mixed	1
+Species	036-NL-06.bin.1.98	g__TMP-24	Pentose_phosphate_pathway	9	0	0	Conserved absent	0
+Species	036-NL-06.bin.2.422	g__Villigracilis	Gluconeogenesis	4	4	1	Conserved present	0
+Species	036-NL-06.bin.2.422	g__Villigracilis	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	036-NL-06.bin.2.422	g__Villigracilis	Glyoxylate_cycle	4	0	0	Conserved absent	0
+Species	037-NO2-03.bin.1.144	g__Propioniciclava	DNRA	8	6	0.75	Mixed	0.8112781244591328
+Species	037-NO2-03.bin.1.144	g__Propioniciclava	Gluconeogenesis	8	0	0	Conserved absent	0
+Species	037-NO2-03.bin.1.144	g__Propioniciclava	Glycogen_biosynthesis	8	8	1	Conserved present	0
+Species	037-NO2-03.bin.1.144	g__Propioniciclava	Glyoxylate_cycle	8	0	0	Conserved absent	0
+Species	037-NO2-03.bin.1.144	g__Propioniciclava	Pentose_phosphate_pathway	8	8	1	Conserved present	0
+Species	037-NO2-03.bin.1.193	g__OLB10	TCA_cycle	20	15	0.75	Mixed	0.8112781244591328
+Species	037-NO2-03.bin.1.297	g__Nostocoides_A	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	037-NO2-03.bin.1.485	g__JAAFJR01	Calvin_cycle	7	4	0.5714285714285714	Mixed	0.9852281360342515
+Species	037-NO2-03.bin.1.485	g__JAAFJR01	Gluconeogenesis	7	4	0.5714285714285714	Mixed	0.9852281360342515
+Species	037-NO2-03.bin.1.485	g__JAAFJR01	Glycolysis	7	4	0.5714285714285714	Mixed	0.9852281360342515
+Species	037-NO2-03.bin.1.485	g__JAAFJR01	Oxidative_phosphorylation	7	1	0.14285714285714285	Conserved absent	0.5916727785823273
+Species	037-NO2-03.bin.1.485	g__JAAFJR01	TCA_cycle	7	4	0.5714285714285714	Mixed	0.9852281360342515
+Species	037-NO2-03.bin.1.67	g__Microbacterium	Glyoxylate_cycle	7	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.11	g__Novosphingobium	Glycogen_biosynthesis	7	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.11	g__Novosphingobium	Glycolysis	7	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.18	g__Hyphomicrobium_B	Denitrification	25	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.18	g__Hyphomicrobium_B	Gluconeogenesis	25	24	0.96	Conserved present	0.24229218908241493
+Species	038-SE-10.bin.1.313	g__Ferruginibacter	Glycogen_degradation	5	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.313	g__Ferruginibacter	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.327	g__Phosphoribacter	Glycolysis	7	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.421	g__Nitrosomonas	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.421	g__Nitrosomonas	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.497	g__Nitrosomonas	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.497	g__Nitrosomonas	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	038-SE-10.bin.1.517	g__Flavobacterium	Glycogen_biosynthesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	038-SE-10.bin.1.517	g__Flavobacterium	Pyruvate_oxidation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	038-SE-10.bin.1.517	g__Flavobacterium	TCA_cycle	3	3	1	Conserved present	0
+Species	038-SE-10.bin.1.90	g__Aestuariivirga	Pentose_phosphate_pathway	11	11	1	Conserved present	0
+Species	038-SE-10.bin.2.24	g__Ferruginibacter	Glycogen_degradation	4	4	1	Conserved present	0
+Species	038-SE-10.bin.2.24	g__Ferruginibacter	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	038-SE-10.bin.2.250	g__UBA2376	Assimilatory_sulfate_reduction	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	038-SE-10.bin.2.250	g__UBA2376	DNRA	3	0	0	Conserved absent	0
+Species	038-SE-10.bin.2.250	g__UBA2376	Denitrification	3	3	1	Conserved present	0
+Species	038-SE-10.bin.2.302	g__Propioniciclava	DNRA	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	038-SE-10.bin.2.302	g__Propioniciclava	Gluconeogenesis	3	3	1	Conserved present	0
+Species	038-SE-10.bin.2.302	g__Propioniciclava	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	038-SE-10.bin.2.302	g__Propioniciclava	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	038-SE-10.bin.2.302	g__Propioniciclava	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	039-SE-29.bin.1.113	g__Nitrotoga	Glycolysis	3	0	0	Conserved absent	0
+Species	039-SE-29.bin.1.113	g__Nitrotoga	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	039-SE-29.bin.1.340	g__CAISKJ01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	039-SE-29.bin.1.340	g__CAISKJ01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	039-SE-29.bin.1.340	g__CAISKJ01	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	039-SE-29.bin.1.95	g__JADKCL01	TCA_cycle	20	8	0.4	Mixed	0.9709505944546686
+Species	039-SE-29.bin.3.265	g__CAIKXD01	PHA_accumulation	4	1	0.25	Mixed	0.8112781244591328
+Species	039-SE-29.bin.3.265	g__CAIKXD01	TCA_cycle	4	0	0	Conserved absent	0
+Species	039-SE-29.bin.c.1	g__Flavobacterium	Glycogen_biosynthesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	039-SE-29.bin.c.1	g__Flavobacterium	Pyruvate_oxidation	5	5	1	Conserved present	0
+Species	039-SE-29.bin.c.1	g__Flavobacterium	TCA_cycle	5	3	0.6	Mixed	0.9709505944546686
+Species	040-UK-14.bin.1.190	g__PFJX01	Denitrification	12	9	0.75	Mixed	0.8112781244591328
+Species	040-UK-14.bin.1.190	g__PFJX01	Oxidative_phosphorylation	12	9	0.75	Mixed	0.8112781244591328
+Species	040-UK-14.bin.1.269	g__JADKHR01	Glycolysis	6	3	0.5	Mixed	1
+Species	040-UK-14.bin.1.269	g__JADKHR01	Pentose_phosphate_pathway	6	6	1	Conserved present	0
+Species	040-UK-14.bin.1.304	g__Promineifilum	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	040-UK-14.bin.1.304	g__Promineifilum	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	040-UK-14.bin.1.304	g__Promineifilum	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	040-UK-14.bin.1.32	g__JAAKGP01	Calvin_cycle	3	0	0	Conserved absent	0
+Species	040-UK-14.bin.1.455	g__Thauera	Calvin_cycle	8	0	0	Conserved absent	0
+Species	040-UK-14.bin.1.455	g__Thauera	Glycogen_biosynthesis	8	0	0	Conserved absent	0
+Species	040-UK-14.bin.1.455	g__Thauera	Glycolysis	8	4	0.5	Mixed	1
+Species	040-UK-14.bin.1.455	g__Thauera	SOX	8	8	1	Conserved present	0
+Species	040-UK-14.bin.1.460	g__JAGPCH01	Gluconeogenesis	4	4	1	Conserved present	0
+Species	040-UK-14.bin.1.460	g__JAGPCH01	Glycolysis	4	4	1	Conserved present	0
+Species	040-UK-14.bin.1.460	g__JAGPCH01	Glyoxylate_cycle	4	4	1	Conserved present	0
+Species	040-UK-14.bin.1.542	g__Aquabacterium_A	Calvin_cycle	12	5	0.4166666666666667	Mixed	0.9798687566511528
+Species	040-UK-14.bin.1.542	g__Aquabacterium_A	Oxidative dsr	12	0	0	Conserved absent	0
+Species	040-UK-14.bin.1.542	g__Aquabacterium_A	SOX	12	1	0.08333333333333333	Conserved absent	0.41381685030363374
+Species	040-UK-14.bin.1.61	g__Vicinibacter	PHA_accumulation	15	13	0.8666666666666667	Conserved present	0.5665095065529052
+Species	040-UK-14.bin.1.652	g__OLB11	Gluconeogenesis	4	2	0.5	Mixed	1
+Species	040-UK-14.bin.1.652	g__OLB11	Glycolysis	4	0	0	Conserved absent	0
+Species	040-UK-14.bin.c.8	g__Nitrosomonas	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	040-UK-14.bin.c.8	g__Nitrosomonas	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	041-UK2-07.bin.1.149	g__Ferruginibacter	Glycogen_degradation	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	041-UK2-07.bin.1.149	g__Ferruginibacter	Pentose_phosphate_pathway	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	041-UK2-07.bin.1.153	g__UBA10649	Assimilatory_sulfate_reduction	5	5	1	Conserved present	0
+Species	041-UK2-07.bin.1.153	g__UBA10649	Glycogen_biosynthesis	5	0	0	Conserved absent	0
+Species	041-UK2-07.bin.1.153	g__UBA10649	Pentose_phosphate_pathway	5	5	1	Conserved present	0
+Species	041-UK2-07.bin.1.163	g__JBEIFN01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	041-UK2-07.bin.1.163	g__JBEIFN01	Gluconeogenesis	3	3	1	Conserved present	0
+Species	041-UK2-07.bin.1.163	g__JBEIFN01	Glycolysis	3	3	1	Conserved present	0
+Species	041-UK2-07.bin.1.163	g__JBEIFN01	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	041-UK2-07.bin.1.163	g__JBEIFN01	TCA_cycle	3	3	1	Conserved present	0
+Species	041-UK2-07.bin.1.347	g__Rubrivivax	Calvin_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	041-UK2-07.bin.1.347	g__Rubrivivax	Glycogen_degradation	5	0	0	Conserved absent	0
+Species	041-UK2-07.bin.1.347	g__Rubrivivax	Oxidative dsr	5	5	1	Conserved present	0
+Species	041-UK2-07.bin.1.347	g__Rubrivivax	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	041-UK2-07.bin.1.426	g__Azonexus	Calvin_cycle	9	9	1	Conserved present	0
+Species	041-UK2-07.bin.1.426	g__Azonexus	Denitrification	9	9	1	Conserved present	0
+Species	041-UK2-07.bin.1.426	g__Azonexus	Gluconeogenesis	9	5	0.5555555555555556	Mixed	0.9910760598382222
+Species	041-UK2-07.bin.1.426	g__Azonexus	Glycogen_biosynthesis	9	0	0	Conserved absent	0
+Species	041-UK2-07.bin.1.426	g__Azonexus	Glycolysis	9	0	0	Conserved absent	0
+Species	041-UK2-07.bin.1.426	g__Azonexus	SOX	9	9	1	Conserved present	0
+Species	041-UK2-07.bin.1.445	g__UBA668	Assimilatory_sulfate_reduction	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	041-UK2-07.bin.1.64	g__Aestuariivirga	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	041-UK2-07.bin.3.274	g__Aeromonas	Oxidative_phosphorylation	4	0	0	Conserved absent	0
+Species	041-UK2-07.bin.3.274	g__Aeromonas	PHA_accumulation	4	2	0.5	Mixed	1
+Species	042-US1-105.bin.1.159	g__JAEUKA01	Glycolysis	7	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.159	g__JAEUKA01	Pentose_phosphate_pathway	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	042-US1-105.bin.1.259	g__JAEUKA01	Glycolysis	9	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.259	g__JAEUKA01	Pentose_phosphate_pathway	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	042-US1-105.bin.1.269	g__Zoogloea	Gluconeogenesis	3	3	1	Conserved present	0
+Species	042-US1-105.bin.1.269	g__Zoogloea	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.269	g__Zoogloea	Glycolysis	3	3	1	Conserved present	0
+Species	042-US1-105.bin.1.269	g__Zoogloea	Oxidative_phosphorylation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	042-US1-105.bin.1.269	g__Zoogloea	PHA_degradation	3	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.269	g__Zoogloea	SOX	3	3	1	Conserved present	0
+Species	042-US1-105.bin.1.519	g__JAAKGP01	Calvin_cycle	7	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.57	g__RPQJ01	Calvin_cycle	7	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.57	g__RPQJ01	Glycogen_degradation	7	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.57	g__RPQJ01	Pentose_phosphate_pathway	7	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.586	g__Albidovulum	Assimilatory_sulfate_reduction	7	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.586	g__Albidovulum	Denitrification	7	7	1	Conserved present	0
+Species	042-US1-105.bin.1.586	g__Albidovulum	TCA_cycle	7	3	0.42857142857142855	Mixed	0.9852281360342515
+Species	042-US1-105.bin.1.658	g__Rubrivivax	Calvin_cycle	6	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.658	g__Rubrivivax	Glycogen_degradation	6	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.658	g__Rubrivivax	Oxidative dsr	6	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.658	g__Rubrivivax	Pentose_phosphate_pathway	6	6	1	Conserved present	0
+Species	042-US1-105.bin.1.70	g__Rubrivivax	Calvin_cycle	3	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.70	g__Rubrivivax	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.70	g__Rubrivivax	Oxidative dsr	3	0	0	Conserved absent	0
+Species	042-US1-105.bin.1.70	g__Rubrivivax	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	042-US1-105.bin.2.194	g__WHSN01	Assimilatory_sulfate_reduction	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	042-US1-105.bin.2.194	g__WHSN01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	042-US1-105.bin.2.194	g__WHSN01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	042-US1-105.bin.c.20	g__Competibacter	Assimilatory_sulfate_reduction	16	5	0.3125	Mixed	0.8960382325345574
+Species	042-US1-105.bin.c.20	g__Competibacter	Glycolysis	16	13	0.8125	Conserved present	0.6962122601251458
+Species	042-US1-105.bin.c.20	g__Competibacter	Glyoxylate_cycle	16	13	0.8125	Conserved present	0.6962122601251458
+Species	042-US1-105.bin.c.20	g__Competibacter	TCA_cycle	16	12	0.75	Mixed	0.8112781244591328
+Species	043-US1-27.bin.1.122	g__VFMC01	Fatty_acid_beta-oxidation	8	8	1	Conserved present	0
+Species	043-US1-27.bin.1.122	g__VFMC01	Pentose_phosphate_pathway	8	5	0.625	Mixed	0.954434002924965
+Species	043-US1-27.bin.1.153	g__JADKBO01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	043-US1-27.bin.1.153	g__JADKBO01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.153	g__JADKBO01	Glycolysis	3	3	1	Conserved present	0
+Species	043-US1-27.bin.1.153	g__JADKBO01	TCA_cycle	3	3	1	Conserved present	0
+Species	043-US1-27.bin.1.158	g__Quisquiliibacterium	Glycogen_degradation	6	6	1	Conserved present	0
+Species	043-US1-27.bin.1.158	g__Quisquiliibacterium	Glycolysis	6	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.158	g__Quisquiliibacterium	SOX	6	6	1	Conserved present	0
+Species	043-US1-27.bin.1.163	g__Vitreimonas	Oxidative_phosphorylation	8	7	0.875	Conserved present	0.5435644431995964
+Species	043-US1-27.bin.1.163	g__Vitreimonas	Pentose_phosphate_pathway	8	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.178	g__Rubrivivax	Calvin_cycle	4	4	1	Conserved present	0
+Species	043-US1-27.bin.1.178	g__Rubrivivax	Glycogen_degradation	4	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.178	g__Rubrivivax	Oxidative dsr	4	4	1	Conserved present	0
+Species	043-US1-27.bin.1.178	g__Rubrivivax	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.209	g__Aestuariivirga	Pentose_phosphate_pathway	8	8	1	Conserved present	0
+Species	043-US1-27.bin.1.342	g__JJ008	Glycogen_degradation	21	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.342	g__JJ008	Pentose_phosphate_pathway	21	20	0.9523809523809523	Conserved present	0.27619542764793925
+Species	043-US1-27.bin.1.46	g__JBAOHV01	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	043-US1-27.bin.1.46	g__JBAOHV01	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.46	g__JBAOHV01	TCA_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	043-US1-27.bin.1.517	g__Devosia_A	Assimilatory_sulfate_reduction	12	12	1	Conserved present	0
+Species	043-US1-27.bin.1.517	g__Devosia_A	Calvin_cycle	12	12	1	Conserved present	0
+Species	043-US1-27.bin.1.517	g__Devosia_A	Glycolysis	12	12	1	Conserved present	0
+Species	043-US1-27.bin.1.517	g__Devosia_A	Glyoxylate_cycle	12	11	0.9166666666666666	Conserved present	0.41381685030363385
+Species	043-US1-27.bin.1.540	g__PFJX01	Denitrification	5	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.540	g__PFJX01	Oxidative_phosphorylation	5	4	0.8	Conserved present	0.7219280948873623
+Species	043-US1-27.bin.1.546	g__Azonexus	Calvin_cycle	6	6	1	Conserved present	0
+Species	043-US1-27.bin.1.546	g__Azonexus	Denitrification	6	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.546	g__Azonexus	Gluconeogenesis	6	6	1	Conserved present	0
+Species	043-US1-27.bin.1.546	g__Azonexus	Glycogen_biosynthesis	6	6	1	Conserved present	0
+Species	043-US1-27.bin.1.546	g__Azonexus	Glycolysis	6	0	0	Conserved absent	0
+Species	043-US1-27.bin.1.546	g__Azonexus	SOX	6	0	0	Conserved absent	0
+Species	043-US1-27.bin.2.125	g__JAEUWI01	Assimilatory_sulfate_reduction	5	5	1	Conserved present	0
+Species	043-US1-27.bin.2.125	g__JAEUWI01	Glycolysis	5	5	1	Conserved present	0
+Species	043-US1-27.bin.2.251	g__Phosphoribacter	Glycolysis	8	0	0	Conserved absent	0
+Species	043-US1-27.bin.c.15	g__M0108	Gluconeogenesis	5	3	0.6	Mixed	0.9709505944546686
+Species	043-US1-27.bin.c.15	g__M0108	Pentose_phosphate_pathway	5	4	0.8	Conserved present	0.7219280948873623
+Species	044-US1-41.bin.1.1	g__Rhodoferax_C	Calvin_cycle	3	0	0	Conserved absent	0
+Species	044-US1-41.bin.1.1	g__Rhodoferax_C	Denitrification	3	0	0	Conserved absent	0
+Species	044-US1-41.bin.1.1	g__Rhodoferax_C	Glycogen_biosynthesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	044-US1-41.bin.1.1	g__Rhodoferax_C	Oxidative dsr	3	0	0	Conserved absent	0
+Species	044-US1-41.bin.1.1	g__Rhodoferax_C	SOX	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	044-US1-41.bin.1.1	g__Rhodoferax_C	TCA_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	044-US1-41.bin.1.33	g__RXIV01	Glycolysis	6	3	0.5	Mixed	1
+Species	044-US1-41.bin.1.33	g__RXIV01	TCA_cycle	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	044-US1-41.bin.1.89	g__Phosphoribacter	Glycolysis	4	4	1	Conserved present	0
+Species	044-US1-41.bin.2.22	g__JADKAV01	Pentose_phosphate_pathway	7	4	0.5714285714285714	Mixed	0.9852281360342515
+Species	045-US1-87.bin.1.135	g__Quisquiliibacterium	Glycogen_degradation	4	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.135	g__Quisquiliibacterium	Glycolysis	4	4	1	Conserved present	0
+Species	045-US1-87.bin.1.135	g__Quisquiliibacterium	SOX	4	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.185	g__M0108	Gluconeogenesis	5	5	1	Conserved present	0
+Species	045-US1-87.bin.1.185	g__M0108	Pentose_phosphate_pathway	5	1	0.2	Mixed	0.7219280948873623
+Species	045-US1-87.bin.1.190	g__Nocardioides	Assimilatory_sulfate_reduction	4	3	0.75	Mixed	0.8112781244591328
+Species	045-US1-87.bin.1.190	g__Nocardioides	Calvin_cycle	4	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.190	g__Nocardioides	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	045-US1-87.bin.1.190	g__Nocardioides	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	045-US1-87.bin.1.205	g__M3007	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.205	g__M3007	TCA_cycle	3	3	1	Conserved present	0
+Species	045-US1-87.bin.1.22	g__OLB9	Gluconeogenesis	6	6	1	Conserved present	0
+Species	045-US1-87.bin.1.22	g__OLB9	TCA_cycle	6	1	0.16666666666666666	Conserved absent	0.6500224216483541
+Species	045-US1-87.bin.1.228	g__UBA10649	Assimilatory_sulfate_reduction	9	9	1	Conserved present	0
+Species	045-US1-87.bin.1.228	g__UBA10649	Glycogen_biosynthesis	9	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.228	g__UBA10649	Pentose_phosphate_pathway	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	045-US1-87.bin.1.249	g__CAIMTB01	Assimilatory_sulfate_reduction	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	045-US1-87.bin.1.249	g__CAIMTB01	DNRA	3	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.268	g__JAGQSI01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.37	g__QY30	Assimilatory_sulfate_reduction	13	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.37	g__QY30	Denitrification	13	9	0.6923076923076923	Mixed	0.8904916402194913
+Species	045-US1-87.bin.1.37	g__QY30	Pentose_phosphate_pathway	13	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.463	g__Mycobacterium	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.463	g__Mycobacterium	Oxidative_phosphorylation	3	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.479	g__Novosphingobium	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.479	g__Novosphingobium	Glycolysis	3	3	1	Conserved present	0
+Species	045-US1-87.bin.1.488	g__Aestuariivirga	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	045-US1-87.bin.1.495	g__JACKQF01	TCA_cycle	25	5	0.2	Mixed	0.7219280948873623
+Species	045-US1-87.bin.1.563	g__SCN-70-22	Calvin_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	045-US1-87.bin.1.563	g__SCN-70-22	Gluconeogenesis	4	4	1	Conserved present	0
+Species	045-US1-87.bin.1.563	g__SCN-70-22	Glycogen_degradation	4	4	1	Conserved present	0
+Species	045-US1-87.bin.1.563	g__SCN-70-22	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	046-US2-03.bin.1.305	g__Nitrosomonas	Assimilatory_sulfate_reduction	4	2	0.5	Mixed	1
+Species	046-US2-03.bin.1.305	g__Nitrosomonas	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	046-US2-03.bin.1.425	g__Sulfuritalea	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	046-US2-03.bin.1.425	g__Sulfuritalea	TCA_cycle	3	3	1	Conserved present	0
+Species	046-US2-03.bin.1.433	g__Lacipirellula	Fatty_acid_beta-oxidation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	046-US2-03.bin.1.433	g__Lacipirellula	Gluconeogenesis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	046-US2-03.bin.1.433	g__Lacipirellula	Glycolysis	3	3	1	Conserved present	0
+Species	046-US2-03.bin.1.433	g__Lacipirellula	PHA_accumulation	3	0	0	Conserved absent	0
+Species	046-US2-03.bin.1.97	g__Mycobacterium	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	046-US2-03.bin.1.97	g__Mycobacterium	Oxidative_phosphorylation	3	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.104	g__Quisquiliibacterium	Glycogen_degradation	5	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.104	g__Quisquiliibacterium	Glycolysis	5	5	1	Conserved present	0
+Species	048-UY-15.bin.1.104	g__Quisquiliibacterium	SOX	5	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.189	g__OLB11	Gluconeogenesis	3	3	1	Conserved present	0
+Species	048-UY-15.bin.1.189	g__OLB11	Glycolysis	3	3	1	Conserved present	0
+Species	048-UY-15.bin.1.202	g__Rubrivivax	Calvin_cycle	3	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.202	g__Rubrivivax	Glycogen_degradation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	048-UY-15.bin.1.202	g__Rubrivivax	Oxidative dsr	3	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.202	g__Rubrivivax	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	048-UY-15.bin.1.204	g__OLB5	Gluconeogenesis	4	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.204	g__OLB5	Glycolysis	4	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.210	g__JADKBO01	Assimilatory_sulfate_reduction	13	13	1	Conserved present	0
+Species	048-UY-15.bin.1.210	g__JADKBO01	Gluconeogenesis	13	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.210	g__JADKBO01	Glycolysis	13	8	0.6153846153846154	Mixed	0.9612366047228759
+Species	048-UY-15.bin.1.210	g__JADKBO01	TCA_cycle	13	9	0.6923076923076923	Mixed	0.8904916402194913
+Species	048-UY-15.bin.1.270	g__Aureliella	Fatty_acid_beta-oxidation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	048-UY-15.bin.1.321	g__Rubrivivax	Calvin_cycle	3	3	1	Conserved present	0
+Species	048-UY-15.bin.1.321	g__Rubrivivax	Glycogen_degradation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	048-UY-15.bin.1.321	g__Rubrivivax	Oxidative dsr	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	048-UY-15.bin.1.321	g__Rubrivivax	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.341	g__Daejeonella	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.341	g__Daejeonella	Gluconeogenesis	4	4	1	Conserved present	0
+Species	048-UY-15.bin.1.341	g__Daejeonella	Glycogen_biosynthesis	4	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.382	g__Quisquiliibacterium	Glycogen_degradation	5	3	0.6	Mixed	0.9709505944546686
+Species	048-UY-15.bin.1.382	g__Quisquiliibacterium	Glycolysis	5	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.382	g__Quisquiliibacterium	SOX	5	5	1	Conserved present	0
+Species	048-UY-15.bin.1.631	g__67-14	Assimilatory_sulfate_reduction	10	9	0.9	Conserved present	0.4689955935892811
+Species	048-UY-15.bin.1.631	g__67-14	Fatty_acid_beta-oxidation	10	9	0.9	Conserved present	0.4689955935892811
+Species	048-UY-15.bin.1.631	g__67-14	Pentose_phosphate_pathway	10	10	1	Conserved present	0
+Species	048-UY-15.bin.1.673	g__Rubrivivax	Calvin_cycle	4	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.673	g__Rubrivivax	Glycogen_degradation	4	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.673	g__Rubrivivax	Oxidative dsr	4	0	0	Conserved absent	0
+Species	048-UY-15.bin.1.673	g__Rubrivivax	Pentose_phosphate_pathway	4	2	0.5	Mixed	1
+Species	048-UY-15.bin.2.114	g__Romboutsia	Gluconeogenesis	22	16	0.7272727272727273	Mixed	0.8453509366224364
+Species	048-UY-15.bin.c.17	g__F1-60-MAGs163	Assimilatory_sulfate_reduction	4	3	0.75	Mixed	0.8112781244591328
+Species	048-UY-15.bin.c.17	g__F1-60-MAGs163	Gluconeogenesis	4	0	0	Conserved absent	0
+Species	048-UY-15.bin.c.17	g__F1-60-MAGs163	Glycogen_biosynthesis	4	1	0.25	Mixed	0.8112781244591328
+Species	048-UY-15.bin.c.17	g__F1-60-MAGs163	Glycolysis	4	0	0	Conserved absent	0
+Species	048-UY-15.bin.c.17	g__F1-60-MAGs163	Pentose_phosphate_pathway	4	2	0.5	Mixed	1
+Species	048-UY-15.bin.c.17	g__F1-60-MAGs163	TCA_cycle	4	1	0.25	Mixed	0.8112781244591328
+Species	048-UY-15.bin.c.9	g__Mycobacterium	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	048-UY-15.bin.c.9	g__Mycobacterium	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	050-BE-09.bin.1.244	g__JADKBO01	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	050-BE-09.bin.1.244	g__JADKBO01	Gluconeogenesis	4	4	1	Conserved present	0
+Species	050-BE-09.bin.1.244	g__JADKBO01	Glycolysis	4	1	0.25	Mixed	0.8112781244591328
+Species	050-BE-09.bin.1.244	g__JADKBO01	TCA_cycle	4	0	0	Conserved absent	0
+Species	050-BE-09.bin.1.256	g__CADEFQ01	Pentose_phosphate_pathway	4	3	0.75	Mixed	0.8112781244591328
+Species	050-BE-09.bin.1.294	g__Promineifilum	Gluconeogenesis	3	3	1	Conserved present	0
+Species	050-BE-09.bin.1.294	g__Promineifilum	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	050-BE-09.bin.1.294	g__Promineifilum	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	050-BE-09.bin.1.437	g__SCN-70-22	Calvin_cycle	29	2	0.06896551724137931	Conserved absent	0.362051251733998
+Species	050-BE-09.bin.1.437	g__SCN-70-22	Gluconeogenesis	29	2	0.06896551724137931	Conserved absent	0.362051251733998
+Species	050-BE-09.bin.1.437	g__SCN-70-22	Glycogen_degradation	29	5	0.1724137931034483	Conserved absent	0.6631968402398287
+Species	050-BE-09.bin.1.437	g__SCN-70-22	Glycolysis	29	2	0.06896551724137931	Conserved absent	0.362051251733998
+Species	050-BE-09.bin.1.665	g__Parvibacillus	TCA_cycle	19	3	0.15789473684210525	Conserved absent	0.6292492238560345
+Species	050-BE-09.bin.1.795	g__Rubrivivax	Calvin_cycle	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	050-BE-09.bin.1.795	g__Rubrivivax	Glycogen_degradation	7	7	1	Conserved present	0
+Species	050-BE-09.bin.1.795	g__Rubrivivax	Oxidative dsr	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	050-BE-09.bin.1.795	g__Rubrivivax	Pentose_phosphate_pathway	7	0	0	Conserved absent	0
+Species	050-BE-09.bin.1.86	g__Opimibacter	Gluconeogenesis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	050-BE-09.bin.1.86	g__Opimibacter	TCA_cycle	3	0	0	Conserved absent	0
+Species	050-BE-09.bin.2.17	g__Flavobacterium	Glycogen_biosynthesis	4	3	0.75	Mixed	0.8112781244591328
+Species	050-BE-09.bin.2.17	g__Flavobacterium	Pyruvate_oxidation	4	2	0.5	Mixed	1
+Species	050-BE-09.bin.2.17	g__Flavobacterium	TCA_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	050-BE-09.bin.2.418	g__Aureliella	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	052-CH-10.bin.1.119	g__Tabrizicola	Pentose_phosphate_pathway	21	19	0.9047619047619048	Conserved present	0.4537163391869448
+Species	052-CH-10.bin.1.189	g__JADLHS01	Assimilatory_sulfate_reduction	6	0	0	Conserved absent	0
+Species	052-CH-10.bin.1.189	g__JADLHS01	DNRA	6	0	0	Conserved absent	0
+Species	052-CH-10.bin.1.189	g__JADLHS01	Glycolysis	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	052-CH-10.bin.1.189	g__JADLHS01	Pentose_phosphate_pathway	6	4	0.6666666666666666	Mixed	0.9182958340544896
+Species	052-CH-10.bin.1.192	g__Methyloversatilis	Calvin_cycle	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	052-CH-10.bin.1.192	g__Methyloversatilis	SOX	9	0	0	Conserved absent	0
+Species	052-CH-10.bin.1.328	g__JJ008	Glycogen_degradation	7	7	1	Conserved present	0
+Species	052-CH-10.bin.1.328	g__JJ008	Pentose_phosphate_pathway	7	0	0	Conserved absent	0
+Species	052-CH-10.bin.1.397	g__JABFRJ01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	052-CH-10.bin.1.485	g__Thermomonas	Assimilatory_sulfate_reduction	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	052-CH-10.bin.1.485	g__Thermomonas	Oxidative_phosphorylation	7	7	1	Conserved present	0
+Species	052-CH-10.bin.1.502	g__UBA668	Assimilatory_sulfate_reduction	22	1	0.045454545454545456	Conserved absent	0.26676498780302604
+Species	052-CH-10.bin.1.61	g__JADLHS01	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	052-CH-10.bin.1.61	g__JADLHS01	DNRA	4	4	1	Conserved present	0
+Species	052-CH-10.bin.1.61	g__JADLHS01	Glycolysis	4	0	0	Conserved absent	0
+Species	052-CH-10.bin.1.61	g__JADLHS01	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	052-CH-10.bin.1.90	g__Aquisediminimonas	Fatty_acid_beta-oxidation	20	16	0.8	Conserved present	0.7219280948873623
+Species	052-CH-10.bin.1.90	g__Aquisediminimonas	Glycolysis	20	0	0	Conserved absent	0
+Species	052-CH-10.bin.2.341	g__Acidovorax	Denitrification	5	4	0.8	Conserved present	0.7219280948873623
+Species	052-CH-10.bin.2.341	g__Acidovorax	Gluconeogenesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	052-CH-10.bin.2.341	g__Acidovorax	Glycolysis	5	0	0	Conserved absent	0
+Species	052-CH-10.bin.2.341	g__Acidovorax	TCA_cycle	5	2	0.4	Mixed	0.9709505944546686
+Species	053-PL-24.bin.1.162	g__JADKHK01	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	053-PL-24.bin.1.162	g__JADKHK01	SOX	4	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.182	g__Dokdonella	Assimilatory_sulfate_reduction	21	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.203	g__Novosphingobium	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	053-PL-24.bin.1.203	g__Novosphingobium	Glycolysis	3	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.213	g__Phycicoccus_A	Fatty_acid_beta-oxidation	5	5	1	Conserved present	0
+Species	053-PL-24.bin.1.213	g__Phycicoccus_A	Pentose_phosphate_pathway	5	4	0.8	Conserved present	0.7219280948873623
+Species	053-PL-24.bin.1.230	g__Nostocoides_A	Fatty_acid_beta-oxidation	8	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.245	g__SXXK01	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	053-PL-24.bin.1.245	g__SXXK01	Fatty_acid_beta-oxidation	4	4	1	Conserved present	0
+Species	053-PL-24.bin.1.245	g__SXXK01	Gluconeogenesis	4	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.245	g__SXXK01	Glycolysis	4	2	0.5	Mixed	1
+Species	053-PL-24.bin.1.245	g__SXXK01	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.433	g__OLB11	Gluconeogenesis	26	21	0.8076923076923077	Conserved present	0.7062740891876007
+Species	053-PL-24.bin.1.433	g__OLB11	Glycolysis	26	1	0.038461538461538464	Conserved absent	0.23519338181924143
+Species	053-PL-24.bin.1.450	g__JAAKGP01	Calvin_cycle	5	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.457	g__M3007	Glyoxylate_cycle	11	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.457	g__M3007	TCA_cycle	11	7	0.6363636363636364	Mixed	0.9456603046006401
+Species	053-PL-24.bin.1.462	g__Daejeonella	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.462	g__Daejeonella	Gluconeogenesis	3	3	1	Conserved present	0
+Species	053-PL-24.bin.1.462	g__Daejeonella	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	053-PL-24.bin.1.493	g__Aquabacterium	Denitrification	8	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.493	g__Aquabacterium	Gluconeogenesis	8	4	0.5	Mixed	1
+Species	053-PL-24.bin.1.493	g__Aquabacterium	Oxidative_phosphorylation	8	3	0.375	Mixed	0.954434002924965
+Species	053-PL-24.bin.1.541	g__Ferruginibacter	Glycogen_degradation	7	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.541	g__Ferruginibacter	Pentose_phosphate_pathway	7	7	1	Conserved present	0
+Species	053-PL-24.bin.1.591	g__ZC4RG30	Assimilatory_sulfate_reduction	10	1	0.1	Conserved absent	0.4689955935892812
+Species	053-PL-24.bin.1.591	g__ZC4RG30	Glyoxylate_cycle	10	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.625	g__Nitrosomonas	Assimilatory_sulfate_reduction	9	0	0	Conserved absent	0
+Species	053-PL-24.bin.1.625	g__Nitrosomonas	Pentose_phosphate_pathway	9	0	0	Conserved absent	0
+Species	053-PL-24.bin.2.119	g__Aureliella	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	053-PL-24.bin.2.317	g__V1-33	Gluconeogenesis	9	8	0.8888888888888888	Conserved present	0.5032583347756459
+Species	053-PL-24.bin.2.317	g__V1-33	TCA_cycle	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	055-AR-06.bin.1.103	g__Azonexus	Calvin_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	055-AR-06.bin.1.103	g__Azonexus	Denitrification	3	0	0	Conserved absent	0
+Species	055-AR-06.bin.1.103	g__Azonexus	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	055-AR-06.bin.1.103	g__Azonexus	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	055-AR-06.bin.1.103	g__Azonexus	Glycolysis	3	0	0	Conserved absent	0
+Species	055-AR-06.bin.1.103	g__Azonexus	SOX	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	055-AR-06.bin.1.59	g__Aeromonas	Oxidative_phosphorylation	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	055-AR-06.bin.1.59	g__Aeromonas	PHA_accumulation	9	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.1	g__OLB11	Gluconeogenesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	058-AR-20.bin.1.1	g__OLB11	Glycolysis	5	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.111	g__Aquisediminimonas	Fatty_acid_beta-oxidation	4	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.111	g__Aquisediminimonas	Glycolysis	4	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.142	g__Pseudogemmobacter	Calvin_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	058-AR-20.bin.1.142	g__Pseudogemmobacter	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	058-AR-20.bin.1.142	g__Pseudogemmobacter	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	058-AR-20.bin.1.142	g__Pseudogemmobacter	SOX	4	4	1	Conserved present	0
+Species	058-AR-20.bin.1.176	g__UBA7239	TCA_cycle	13	10	0.7692307692307693	Mixed	0.779349837292085
+Species	058-AR-20.bin.1.180	g__Hyphomicrobium_B	Denitrification	4	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.180	g__Hyphomicrobium_B	Gluconeogenesis	4	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.186	g__Aestuariivirga	Pentose_phosphate_pathway	12	12	1	Conserved present	0
+Species	058-AR-20.bin.1.199	g__SXXK01	Assimilatory_sulfate_reduction	12	7	0.5833333333333334	Mixed	0.9798687566511528
+Species	058-AR-20.bin.1.199	g__SXXK01	Fatty_acid_beta-oxidation	12	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.199	g__SXXK01	Gluconeogenesis	12	11	0.9166666666666666	Conserved present	0.41381685030363385
+Species	058-AR-20.bin.1.199	g__SXXK01	Glycolysis	12	10	0.8333333333333334	Conserved present	0.6500224216483541
+Species	058-AR-20.bin.1.199	g__SXXK01	Pentose_phosphate_pathway	12	12	1	Conserved present	0
+Species	058-AR-20.bin.1.330	g__Tabrizicola	Pentose_phosphate_pathway	12	11	0.9166666666666666	Conserved present	0.41381685030363385
+Species	058-AR-20.bin.1.334	g__Rubrivivax	Calvin_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	058-AR-20.bin.1.334	g__Rubrivivax	Glycogen_degradation	5	1	0.2	Mixed	0.7219280948873623
+Species	058-AR-20.bin.1.334	g__Rubrivivax	Oxidative dsr	5	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.334	g__Rubrivivax	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.337	g__Microbacterium	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.339	g__Ottowia	Calvin_cycle	12	1	0.08333333333333333	Conserved absent	0.41381685030363374
+Species	058-AR-20.bin.1.40	g__Sphaerotilus	Calvin_cycle	6	6	1	Conserved present	0
+Species	058-AR-20.bin.1.40	g__Sphaerotilus	Denitrification	6	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.40	g__Sphaerotilus	Glycogen_degradation	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	058-AR-20.bin.1.40	g__Sphaerotilus	Oxidative dsr	6	6	1	Conserved present	0
+Species	058-AR-20.bin.1.40	g__Sphaerotilus	Oxidative_phosphorylation	6	6	1	Conserved present	0
+Species	058-AR-20.bin.1.465	g__Inhella	Glycogen_degradation	14	13	0.9285714285714286	Conserved present	0.3712323266408755
+Species	058-AR-20.bin.1.465	g__Inhella	Glyoxylate_cycle	14	11	0.7857142857142857	Mixed	0.74959525725948
+Species	058-AR-20.bin.1.49	g__Hyphomicrobium_B	Denitrification	8	8	1	Conserved present	0
+Species	058-AR-20.bin.1.49	g__Hyphomicrobium_B	Gluconeogenesis	8	8	1	Conserved present	0
+Species	058-AR-20.bin.1.64	g__Devosia_A	Assimilatory_sulfate_reduction	5	3	0.6	Mixed	0.9709505944546686
+Species	058-AR-20.bin.1.64	g__Devosia_A	Calvin_cycle	5	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.64	g__Devosia_A	Glycolysis	5	0	0	Conserved absent	0
+Species	058-AR-20.bin.1.64	g__Devosia_A	Glyoxylate_cycle	5	5	1	Conserved present	0
+Species	058-AR-20.bin.c.12	g__Haliscomenobacter	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	058-AR-20.bin.c.12	g__Haliscomenobacter	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	058-AR-20.bin.c.12	g__Haliscomenobacter	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	058-AR-20.bin.c.12	g__Haliscomenobacter	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	059-AT-02.bin.1.200	g__ZC4RG30	Assimilatory_sulfate_reduction	6	0	0	Conserved absent	0
+Species	059-AT-02.bin.1.200	g__ZC4RG30	Glyoxylate_cycle	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	059-AT-02.bin.1.302	g__Ottowia	Calvin_cycle	13	13	1	Conserved present	0
+Species	059-AT-02.bin.1.34	g__OLB10	TCA_cycle	5	5	1	Conserved present	0
+Species	059-AT-02.bin.1.443	g__Mycobacterium	Glyoxylate_cycle	9	8	0.8888888888888888	Conserved present	0.5032583347756459
+Species	059-AT-02.bin.1.443	g__Mycobacterium	Oxidative_phosphorylation	9	0	0	Conserved absent	0
+Species	059-AT-02.bin.1.55	g__JADJSS01	Assimilatory_sulfate_reduction	25	22	0.88	Conserved present	0.5293608652873644
+Species	059-AT-02.bin.1.604	g__UBA964	Calvin_cycle	4	0	0	Conserved absent	0
+Species	059-AT-02.bin.1.604	g__UBA964	PHA_degradation	4	4	1	Conserved present	0
+Species	059-AT-02.bin.c.10	g__IGN3	DNRA	3	3	1	Conserved present	0
+Species	059-AT-02.bin.c.10	g__IGN3	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	060-AU-05.bin.1.1105	g__CADEFD01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.1105	g__CADEFD01	Glycolysis	3	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.1105	g__CADEFD01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.144	g__Aquihabitans	Glycolysis	6	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.217	g__Ferruginibacter	Glycogen_degradation	3	3	1	Conserved present	0
+Species	060-AU-05.bin.1.217	g__Ferruginibacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.302	g__Vicinibacter	PHA_accumulation	12	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.39	g__Nitrosomonas	Assimilatory_sulfate_reduction	10	9	0.9	Conserved present	0.4689955935892811
+Species	060-AU-05.bin.1.39	g__Nitrosomonas	Pentose_phosphate_pathway	10	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.446	g__Desulfobacillus	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	060-AU-05.bin.1.446	g__Desulfobacillus	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	060-AU-05.bin.1.446	g__Desulfobacillus	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	060-AU-05.bin.1.468	g__JAEUKA01	Glycolysis	3	3	1	Conserved present	0
+Species	060-AU-05.bin.1.468	g__JAEUKA01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.506	g__Sphaerotilus	Calvin_cycle	4	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.506	g__Sphaerotilus	Denitrification	4	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.506	g__Sphaerotilus	Glycogen_degradation	4	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.506	g__Sphaerotilus	Oxidative dsr	4	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.506	g__Sphaerotilus	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	060-AU-05.bin.1.832	g__Agitococcus	Gluconeogenesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	060-AU-05.bin.1.87	g__Ferruginibacter	Glycogen_degradation	6	6	1	Conserved present	0
+Species	060-AU-05.bin.1.87	g__Ferruginibacter	Pentose_phosphate_pathway	6	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.903	g__JJ008	Glycogen_degradation	4	4	1	Conserved present	0
+Species	060-AU-05.bin.1.903	g__JJ008	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.99	g__Baekduia	Assimilatory_sulfate_reduction	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	060-AU-05.bin.1.99	g__Baekduia	Glycogen_biosynthesis	7	0	0	Conserved absent	0
+Species	060-AU-05.bin.1.99	g__Baekduia	TCA_cycle	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	060-AU-05.bin.c.34	g__OLB9	Gluconeogenesis	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	060-AU-05.bin.c.34	g__OLB9	TCA_cycle	7	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.112	g__VBCG01	Gluconeogenesis	8	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.112	g__VBCG01	Glycogen_biosynthesis	8	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.112	g__VBCG01	Glycolysis	8	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.112	g__VBCG01	Oxidative dsr	8	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.112	g__VBCG01	Pentose_phosphate_pathway	8	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.112	g__VBCG01	SOX	8	8	1	Conserved present	0
+Species	061-AU-11.bin.1.209	g__Accumulibacter	Calvin_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	061-AU-11.bin.1.209	g__Accumulibacter	Glycolysis	3	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.209	g__Accumulibacter	PHA_degradation	3	3	1	Conserved present	0
+Species	061-AU-11.bin.1.23	g__Phosphoribacter	Glycolysis	4	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.237	g__Phosphoribacter	Glycolysis	7	7	1	Conserved present	0
+Species	061-AU-11.bin.1.272	g__ZC4RG30	Assimilatory_sulfate_reduction	8	2	0.25	Mixed	0.8112781244591328
+Species	061-AU-11.bin.1.272	g__ZC4RG30	Glyoxylate_cycle	8	7	0.875	Conserved present	0.5435644431995964
+Species	061-AU-11.bin.1.292	g__Thauera	Calvin_cycle	3	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.292	g__Thauera	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.292	g__Thauera	Glycolysis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	061-AU-11.bin.1.292	g__Thauera	SOX	3	3	1	Conserved present	0
+Species	061-AU-11.bin.1.332	g__Lutibacillus	Assimilatory_sulfate_reduction	15	3	0.2	Mixed	0.7219280948873623
+Species	061-AU-11.bin.1.332	g__Lutibacillus	Fatty_acid_beta-oxidation	15	14	0.9333333333333333	Conserved present	0.3533593350214213
+Species	061-AU-11.bin.1.332	g__Lutibacillus	Glycogen_biosynthesis	15	14	0.9333333333333333	Conserved present	0.3533593350214213
+Species	061-AU-11.bin.1.332	g__Lutibacillus	Pentose_phosphate_pathway	15	11	0.7333333333333333	Mixed	0.8366407419411672
+Species	061-AU-11.bin.1.451	g__67-14	Assimilatory_sulfate_reduction	10	10	1	Conserved present	0
+Species	061-AU-11.bin.1.451	g__67-14	Fatty_acid_beta-oxidation	10	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.451	g__67-14	Pentose_phosphate_pathway	10	10	1	Conserved present	0
+Species	061-AU-11.bin.1.453	g__Albidovulum	Assimilatory_sulfate_reduction	10	0	0	Conserved absent	0
+Species	061-AU-11.bin.1.453	g__Albidovulum	Denitrification	10	7	0.7	Mixed	0.8812908992306927
+Species	061-AU-11.bin.1.453	g__Albidovulum	TCA_cycle	10	6	0.6	Mixed	0.9709505944546686
+Species	061-AU-11.bin.1.622	g__JADKAV01	Pentose_phosphate_pathway	8	8	1	Conserved present	0
+Species	061-AU-11.bin.1.94	g__Phosphoribacter	Glycolysis	8	6	0.75	Mixed	0.8112781244591328
+Species	061-AU-11.bin.2.34	g__SXXK01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	061-AU-11.bin.2.34	g__SXXK01	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	061-AU-11.bin.2.34	g__SXXK01	Gluconeogenesis	3	3	1	Conserved present	0
+Species	061-AU-11.bin.2.34	g__SXXK01	Glycolysis	3	3	1	Conserved present	0
+Species	061-AU-11.bin.2.34	g__SXXK01	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	061-AU-11.bin.2.99	g__Nannocystis	Gluconeogenesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	061-AU-11.bin.2.99	g__Nannocystis	Glycolysis	5	4	0.8	Conserved present	0.7219280948873623
+Species	061-AU-11.bin.2.99	g__Nannocystis	Glyoxylate_cycle	5	0	0	Conserved absent	0
+Species	061-AU-11.bin.2.99	g__Nannocystis	PHA_degradation	5	0	0	Conserved absent	0
+Species	061-AU-11.bin.c.45	g__JAAEKA01	DNRA	3	0	0	Conserved absent	0
+Species	061-AU-11.bin.c.45	g__JAAEKA01	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	061-AU-11.bin.c.45	g__JAAEKA01	TCA_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	061-AU-11.bin.c.51	g__Marimicrobium	Fatty_acid_beta-oxidation	6	1	0.16666666666666666	Conserved absent	0.6500224216483541
+Species	061-AU-11.bin.c.51	g__Marimicrobium	Glycogen_biosynthesis	6	6	1	Conserved present	0
+Species	062-AU-26.bin.1.125	g__Vicinibacter	PHA_accumulation	5	4	0.8	Conserved present	0.7219280948873623
+Species	062-AU-26.bin.1.204	g__JADJEF01	Calvin_cycle	11	0	0	Conserved absent	0
+Species	062-AU-26.bin.1.204	g__JADJEF01	Gluconeogenesis	11	0	0	Conserved absent	0
+Species	062-AU-26.bin.1.204	g__JADJEF01	Glycogen_biosynthesis	11	0	0	Conserved absent	0
+Species	062-AU-26.bin.1.204	g__JADJEF01	Glycolysis	11	0	0	Conserved absent	0
+Species	062-AU-26.bin.1.242	g__Mycobacterium	Glyoxylate_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	062-AU-26.bin.1.242	g__Mycobacterium	Oxidative_phosphorylation	3	0	0	Conserved absent	0
+Species	062-AU-26.bin.1.283	g__Ga0077555	Oxidative_phosphorylation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	062-AU-26.bin.1.346	g__Simplicispira	Denitrification	4	0	0	Conserved absent	0
+Species	062-AU-26.bin.1.346	g__Simplicispira	Glycolysis	4	4	1	Conserved present	0
+Species	062-AU-26.bin.1.41	g__CADEFQ01	Pentose_phosphate_pathway	12	0	0	Conserved absent	0
+Species	062-AU-26.bin.1.432	g__Opimibacter	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	062-AU-26.bin.1.432	g__Opimibacter	TCA_cycle	3	3	1	Conserved present	0
+Species	062-AU-26.bin.1.54	g__JACJWR01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	062-AU-26.bin.1.728	g__Vicinibacter	PHA_accumulation	3	3	1	Conserved present	0
+Species	062-AU-26.bin.1.84	g__JAAFJR01	Calvin_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	062-AU-26.bin.1.84	g__JAAFJR01	Gluconeogenesis	3	3	1	Conserved present	0
+Species	062-AU-26.bin.1.84	g__JAAFJR01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	062-AU-26.bin.1.84	g__JAAFJR01	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	062-AU-26.bin.1.84	g__JAAFJR01	TCA_cycle	3	3	1	Conserved present	0
+Species	062-AU-26.bin.1.98	g__Simplicispira	Denitrification	6	3	0.5	Mixed	1
+Species	062-AU-26.bin.1.98	g__Simplicispira	Glycolysis	6	6	1	Conserved present	0
+Species	062-AU-26.bin.2.554	g__Sulfuritalea	Oxidative_phosphorylation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	062-AU-26.bin.2.554	g__Sulfuritalea	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	062-AU-26.bin.c.12	g__Mycobacterium	Glyoxylate_cycle	4	0	0	Conserved absent	0
+Species	062-AU-26.bin.c.12	g__Mycobacterium	Oxidative_phosphorylation	4	0	0	Conserved absent	0
+Species	062-AU-26.bin.c.20	g__Nitrosomonas	Assimilatory_sulfate_reduction	6	0	0	Conserved absent	0
+Species	062-AU-26.bin.c.20	g__Nitrosomonas	Pentose_phosphate_pathway	6	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.12	g__Microthrix	Fatty_acid_beta-oxidation	17	1	0.058823529411764705	Conserved absent	0.3227569588973982
+Species	063-AU-32.bin.1.138	g__Mycobacterium	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.138	g__Mycobacterium	Oxidative_phosphorylation	3	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.155	g__Ferruginibacter	Glycogen_degradation	17	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.155	g__Ferruginibacter	Pentose_phosphate_pathway	17	16	0.9411764705882353	Conserved present	0.3227569588973983
+Species	063-AU-32.bin.1.161	g__Prosthecobacter	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.161	g__Prosthecobacter	Fatty_acid_beta-oxidation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	063-AU-32.bin.1.161	g__Prosthecobacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.230	g__JADJGJ01	Assimilatory_sulfate_reduction	5	5	1	Conserved present	0
+Species	063-AU-32.bin.1.252	g__F1-60-MAGs163	Assimilatory_sulfate_reduction	6	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.252	g__F1-60-MAGs163	Gluconeogenesis	6	6	1	Conserved present	0
+Species	063-AU-32.bin.1.252	g__F1-60-MAGs163	Glycogen_biosynthesis	6	6	1	Conserved present	0
+Species	063-AU-32.bin.1.252	g__F1-60-MAGs163	Glycolysis	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	063-AU-32.bin.1.252	g__F1-60-MAGs163	Pentose_phosphate_pathway	6	6	1	Conserved present	0
+Species	063-AU-32.bin.1.252	g__F1-60-MAGs163	TCA_cycle	6	2	0.3333333333333333	Mixed	0.9182958340544896
+Species	063-AU-32.bin.1.292	g__Mycobacterium	Glyoxylate_cycle	4	4	1	Conserved present	0
+Species	063-AU-32.bin.1.292	g__Mycobacterium	Oxidative_phosphorylation	4	4	1	Conserved present	0
+Species	063-AU-32.bin.1.343	g__Rubrivivax	Calvin_cycle	5	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.343	g__Rubrivivax	Glycogen_degradation	5	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.343	g__Rubrivivax	Oxidative dsr	5	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.343	g__Rubrivivax	Pentose_phosphate_pathway	5	3	0.6	Mixed	0.9709505944546686
+Species	063-AU-32.bin.1.60	g__Vitreimonas	Oxidative_phosphorylation	8	4	0.5	Mixed	1
+Species	063-AU-32.bin.1.60	g__Vitreimonas	Pentose_phosphate_pathway	8	0	0	Conserved absent	0
+Species	063-AU-32.bin.1.726	g__Nitrosomonas	Assimilatory_sulfate_reduction	4	1	0.25	Mixed	0.8112781244591328
+Species	063-AU-32.bin.1.726	g__Nitrosomonas	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	063-AU-32.bin.2.578	g__JADZDL01	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	063-AU-32.bin.3.199	g__Tabrizicola	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	063-AU-32.bin.c.21	g__RPQJ01	Calvin_cycle	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	063-AU-32.bin.c.21	g__RPQJ01	Glycogen_degradation	9	0	0	Conserved absent	0
+Species	063-AU-32.bin.c.21	g__RPQJ01	Pentose_phosphate_pathway	9	0	0	Conserved absent	0
+Species	063-AU-32.bin.c.25	g__JAGNTT01	Glycolysis	6	6	1	Conserved present	0
+Species	064-CA-01.bin.1.145	g__OLB9	Gluconeogenesis	12	6	0.5	Mixed	1
+Species	064-CA-01.bin.1.145	g__OLB9	TCA_cycle	12	0	0	Conserved absent	0
+Species	064-CA-01.bin.1.243	g__Accumulibacter	Calvin_cycle	3	3	1	Conserved present	0
+Species	064-CA-01.bin.1.243	g__Accumulibacter	Glycolysis	3	3	1	Conserved present	0
+Species	064-CA-01.bin.1.243	g__Accumulibacter	PHA_degradation	3	0	0	Conserved absent	0
+Species	064-CA-01.bin.1.274	g__JJ008	Glycogen_degradation	5	5	1	Conserved present	0
+Species	064-CA-01.bin.1.274	g__JJ008	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	064-CA-01.bin.1.307	g__Amarobacillus	TCA_cycle	12	9	0.75	Mixed	0.8112781244591328
+Species	064-CA-01.bin.1.400	g__Tabrizicola	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	064-CA-01.bin.1.64	g__JACJWR01	Assimilatory_sulfate_reduction	8	7	0.875	Conserved present	0.5435644431995964
+Species	064-CA-01.bin.1.702	g__Lutibacillus	Assimilatory_sulfate_reduction	5	3	0.6	Mixed	0.9709505944546686
+Species	064-CA-01.bin.1.702	g__Lutibacillus	Fatty_acid_beta-oxidation	5	1	0.2	Mixed	0.7219280948873623
+Species	064-CA-01.bin.1.702	g__Lutibacillus	Glycogen_biosynthesis	5	5	1	Conserved present	0
+Species	064-CA-01.bin.1.702	g__Lutibacillus	Pentose_phosphate_pathway	5	5	1	Conserved present	0
+Species	064-CA-01.bin.c.11	g__Mycobacterium	Glyoxylate_cycle	14	13	0.9285714285714286	Conserved present	0.3712323266408755
+Species	064-CA-01.bin.c.11	g__Mycobacterium	Oxidative_phosphorylation	14	0	0	Conserved absent	0
+Species	065-CA-03.bin.1.128	g__Fredericiella	Assimilatory_sulfate_reduction	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	065-CA-03.bin.1.147	g__JADJSS01	Assimilatory_sulfate_reduction	12	12	1	Conserved present	0
+Species	065-CA-03.bin.1.148	g__Draconibacterium	Assimilatory_sulfate_reduction	5	2	0.4	Mixed	0.9709505944546686
+Species	065-CA-03.bin.1.148	g__Draconibacterium	DNRA	5	2	0.4	Mixed	0.9709505944546686
+Species	065-CA-03.bin.1.148	g__Draconibacterium	Glycolysis	5	2	0.4	Mixed	0.9709505944546686
+Species	065-CA-03.bin.1.251	g__UBA2031	Assimilatory_sulfate_reduction	13	4	0.3076923076923077	Mixed	0.8904916402194913
+Species	065-CA-03.bin.1.625	g__JADZDL01	Glycogen_biosynthesis	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	065-CA-03.bin.1.657	g__Opimibacter	Gluconeogenesis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	065-CA-03.bin.1.657	g__Opimibacter	TCA_cycle	3	0	0	Conserved absent	0
+Species	065-CA-03.bin.1.69	g__JADIYW01	Gluconeogenesis	16	9	0.5625	Mixed	0.98869940828849745
+Species	065-CA-03.bin.2.475	g__Fredericiella	Assimilatory_sulfate_reduction	4	1	0.25	Mixed	0.8112781244591328
+Species	065-CA-03.bin.c.12	g__Phosphoribacter	Glycolysis	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	066-CH-22.bin.1.143	g__Flavobacterium	Glycogen_biosynthesis	5	0	0	Conserved absent	0
+Species	066-CH-22.bin.1.143	g__Flavobacterium	Pyruvate_oxidation	5	0	0	Conserved absent	0
+Species	066-CH-22.bin.1.143	g__Flavobacterium	TCA_cycle	5	5	1	Conserved present	0
+Species	066-CH-22.bin.1.152	g__JADJVJ01	Glycogen_biosynthesis	12	12	1	Conserved present	0
+Species	066-CH-22.bin.1.222	g__Aquabacterium	Denitrification	4	0	0	Conserved absent	0
+Species	066-CH-22.bin.1.222	g__Aquabacterium	Gluconeogenesis	4	4	1	Conserved present	0
+Species	066-CH-22.bin.1.222	g__Aquabacterium	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	066-CH-22.bin.1.244	g__M3007	Glyoxylate_cycle	10	10	1	Conserved present	0
+Species	066-CH-22.bin.1.244	g__M3007	TCA_cycle	10	10	1	Conserved present	0
+Species	066-CH-22.bin.1.32	g__WHSN01	Assimilatory_sulfate_reduction	8	8	1	Conserved present	0
+Species	066-CH-22.bin.1.32	g__WHSN01	Gluconeogenesis	8	4	0.5	Mixed	1
+Species	066-CH-22.bin.1.32	g__WHSN01	Glycolysis	8	4	0.5	Mixed	1
+Species	066-CH-22.bin.1.372	g__Mycobacterium	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	066-CH-22.bin.1.372	g__Mycobacterium	Oxidative_phosphorylation	3	0	0	Conserved absent	0
+Species	066-CH-22.bin.1.387	g__Nitrospira_A	Glycogen_biosynthesis	5	2	0.4	Mixed	0.9709505944546686
+Species	066-CH-22.bin.1.432	g__OLB9	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	066-CH-22.bin.1.432	g__OLB9	TCA_cycle	4	1	0.25	Mixed	0.8112781244591328
+Species	066-CH-22.bin.1.436	g__JADKHE01	Calvin_cycle	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	066-CH-22.bin.1.436	g__JADKHE01	Oxidative dsr	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	066-CH-22.bin.1.436	g__JADKHE01	Pentose_phosphate_pathway	9	0	0	Conserved absent	0
+Species	066-CH-22.bin.1.436	g__JADKHE01	Pyruvate_oxidation	9	5	0.5555555555555556	Mixed	0.9910760598382222
+Species	066-CH-22.bin.1.436	g__JADKHE01	SOX	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	066-CH-22.bin.1.456	g__Vitreimonas	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	066-CH-22.bin.1.456	g__Vitreimonas	Pentose_phosphate_pathway	4	2	0.5	Mixed	1
+Species	066-CH-22.bin.1.540	g__JBAOHV01	Glycogen_biosynthesis	10	9	0.9	Conserved present	0.4689955935892811
+Species	066-CH-22.bin.1.540	g__JBAOHV01	Pentose_phosphate_pathway	10	8	0.8	Conserved present	0.7219280948873623
+Species	066-CH-22.bin.1.540	g__JBAOHV01	TCA_cycle	10	7	0.7	Mixed	0.8812908992306927
+Species	066-CH-22.bin.1.545	g__CADEFD01	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	066-CH-22.bin.1.545	g__CADEFD01	Glycolysis	4	2	0.5	Mixed	1
+Species	066-CH-22.bin.1.545	g__CADEFD01	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	066-CH-22.bin.1.56	g__UBA964	Calvin_cycle	7	7	1	Conserved present	0
+Species	066-CH-22.bin.1.56	g__UBA964	PHA_degradation	7	7	1	Conserved present	0
+Species	066-CH-22.bin.1.657	g__SCUS01	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	066-CH-22.bin.1.657	g__SCUS01	DNRA	3	0	0	Conserved absent	0
+Species	066-CH-22.bin.1.657	g__SCUS01	Denitrification	3	0	0	Conserved absent	0
+Species	066-CH-22.bin.1.657	g__SCUS01	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	066-CH-22.bin.1.92	g__CAIKXD01	PHA_accumulation	4	4	1	Conserved present	0
+Species	066-CH-22.bin.1.92	g__CAIKXD01	TCA_cycle	4	4	1	Conserved present	0
+Species	066-CH-22.bin.2.245	g__67-14	Assimilatory_sulfate_reduction	10	7	0.7	Mixed	0.8812908992306927
+Species	066-CH-22.bin.2.245	g__67-14	Fatty_acid_beta-oxidation	10	8	0.8	Conserved present	0.7219280948873623
+Species	066-CH-22.bin.2.245	g__67-14	Pentose_phosphate_pathway	10	9	0.9	Conserved present	0.4689955935892811
+Species	066-CH-22.bin.c.1	g__M3007	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	066-CH-22.bin.c.1	g__M3007	TCA_cycle	3	3	1	Conserved present	0
+Species	067-CH-23.bin.1.124	g__JAEUIE01	DNRA	5	0	0	Conserved absent	0
+Species	067-CH-23.bin.1.124	g__JAEUIE01	Fatty_acid_beta-oxidation	5	0	0	Conserved absent	0
+Species	067-CH-23.bin.1.124	g__JAEUIE01	TCA_cycle	5	5	1	Conserved present	0
+Species	067-CH-23.bin.1.168	g__Casimicrobium	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	067-CH-23.bin.1.168	g__Casimicrobium	TCA_cycle	4	0	0	Conserved absent	0
+Species	067-CH-23.bin.1.176	g__Tabrizicola	Pentose_phosphate_pathway	6	6	1	Conserved present	0
+Species	067-CH-23.bin.1.385	g__Aquabacterium_A	Calvin_cycle	3	3	1	Conserved present	0
+Species	067-CH-23.bin.1.385	g__Aquabacterium_A	Oxidative dsr	3	0	0	Conserved absent	0
+Species	067-CH-23.bin.1.385	g__Aquabacterium_A	SOX	3	3	1	Conserved present	0
+Species	067-CH-23.bin.2.218	g__Sphaerotilus	Calvin_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	067-CH-23.bin.2.218	g__Sphaerotilus	Denitrification	3	0	0	Conserved absent	0
+Species	067-CH-23.bin.2.218	g__Sphaerotilus	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	067-CH-23.bin.2.218	g__Sphaerotilus	Oxidative dsr	3	0	0	Conserved absent	0
+Species	067-CH-23.bin.2.218	g__Sphaerotilus	Oxidative_phosphorylation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	067-CH-23.bin.2.60	g__Nannocystis	Gluconeogenesis	3	3	1	Conserved present	0
+Species	067-CH-23.bin.2.60	g__Nannocystis	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	067-CH-23.bin.2.60	g__Nannocystis	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	067-CH-23.bin.2.60	g__Nannocystis	PHA_degradation	3	3	1	Conserved present	0
+Species	071-HK-01.bin.1.137	g__Streptococcus	Glycogen_degradation	4	2	0.5	Mixed	1
+Species	071-HK-01.bin.1.137	g__Streptococcus	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	071-HK-01.bin.1.137	g__Streptococcus	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	071-HK-01.bin.1.182	g__TMP-24	Pentose_phosphate_pathway	11	11	1	Conserved present	0
+Species	071-HK-01.bin.1.24	g__Piscinibacter	Denitrification	3	0	0	Conserved absent	0
+Species	071-HK-01.bin.1.24	g__Piscinibacter	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	071-HK-01.bin.1.24	g__Piscinibacter	Oxidative dsr	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	071-HK-01.bin.1.24	g__Piscinibacter	Oxidative_phosphorylation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	071-HK-01.bin.1.379	g__Quisquiliibacterium	Glycogen_degradation	19	0	0	Conserved absent	0
+Species	071-HK-01.bin.1.379	g__Quisquiliibacterium	Glycolysis	19	16	0.8421052631578947	Conserved present	0.6292492238560345
+Species	071-HK-01.bin.1.379	g__Quisquiliibacterium	SOX	19	0	0	Conserved absent	0
+Species	071-HK-01.bin.1.387	g__Methyloversatilis	Calvin_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	071-HK-01.bin.1.387	g__Methyloversatilis	SOX	5	0	0	Conserved absent	0
+Species	071-HK-01.bin.1.449	g__Novosphingobium	Glycogen_biosynthesis	5	5	1	Conserved present	0
+Species	071-HK-01.bin.1.449	g__Novosphingobium	Glycolysis	5	5	1	Conserved present	0
+Species	071-HK-01.bin.1.465	g__CADEFD01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	071-HK-01.bin.1.465	g__CADEFD01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	071-HK-01.bin.1.465	g__CADEFD01	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	071-HK-01.bin.1.58	g__UBA964	Calvin_cycle	17	15	0.8823529411764706	Conserved present	0.5225593745369408
+Species	071-HK-01.bin.1.58	g__UBA964	PHA_degradation	17	0	0	Conserved absent	0
+Species	071-HK-01.bin.1.59	g__JADKHK01	Glycolysis	3	3	1	Conserved present	0
+Species	071-HK-01.bin.1.59	g__JADKHK01	SOX	3	0	0	Conserved absent	0
+Species	072-HK-05.bin.1.145	g__Prosthecobacter	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	072-HK-05.bin.1.145	g__Prosthecobacter	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	072-HK-05.bin.1.145	g__Prosthecobacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	072-HK-05.bin.1.212	g__JADKHE01	Calvin_cycle	13	10	0.7692307692307693	Mixed	0.779349837292085
+Species	072-HK-05.bin.1.212	g__JADKHE01	Oxidative dsr	13	10	0.7692307692307693	Mixed	0.779349837292085
+Species	072-HK-05.bin.1.212	g__JADKHE01	Pentose_phosphate_pathway	13	12	0.9230769230769231	Conserved present	0.3912435636292555
+Species	072-HK-05.bin.1.212	g__JADKHE01	Pyruvate_oxidation	13	11	0.8461538461538461	Conserved present	0.6193821946787638
+Species	072-HK-05.bin.1.212	g__JADKHE01	SOX	13	10	0.7692307692307693	Mixed	0.779349837292085
+Species	072-HK-05.bin.1.228	g__JAEUKA01	Glycolysis	4	0	0	Conserved absent	0
+Species	072-HK-05.bin.1.228	g__JAEUKA01	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	072-HK-05.bin.1.25	g__JABDGM01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	072-HK-05.bin.1.25	g__JABDGM01	Glycogen_degradation	3	3	1	Conserved present	0
+Species	072-HK-05.bin.1.25	g__JABDGM01	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	072-HK-05.bin.1.343	g__Fen-999	Denitrification	4	4	1	Conserved present	0
+Species	072-HK-05.bin.1.343	g__Fen-999	Gluconeogenesis	4	1	0.25	Mixed	0.8112781244591328
+Species	072-HK-05.bin.1.343	g__Fen-999	Glycolysis	4	1	0.25	Mixed	0.8112781244591328
+Species	072-HK-05.bin.1.41	g__CADEFD01	Gluconeogenesis	3	3	1	Conserved present	0
+Species	072-HK-05.bin.1.41	g__CADEFD01	Glycolysis	3	3	1	Conserved present	0
+Species	072-HK-05.bin.1.41	g__CADEFD01	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	072-HK-05.bin.1.457	g__Gordonia	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	072-HK-05.bin.1.457	g__Gordonia	Oxidative_phosphorylation	3	0	0	Conserved absent	0
+Species	072-HK-05.bin.1.626	g__Nitrospira_A	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	072-HK-05.bin.1.84	g__Sphaerotilus	Calvin_cycle	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	072-HK-05.bin.1.84	g__Sphaerotilus	Denitrification	9	8	0.8888888888888888	Conserved present	0.5032583347756459
+Species	072-HK-05.bin.1.84	g__Sphaerotilus	Glycogen_degradation	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	072-HK-05.bin.1.84	g__Sphaerotilus	Oxidative dsr	9	9	1	Conserved present	0
+Species	072-HK-05.bin.1.84	g__Sphaerotilus	Oxidative_phosphorylation	9	7	0.7777777777777778	Mixed	0.7642045065086203
+Species	073-IL-01.bin.1.133	g__JAEUMD01	Denitrification	13	2	0.15384615384615385	Conserved absent	0.6193821946787638
+Species	073-IL-01.bin.1.133	g__JAEUMD01	Glycogen_biosynthesis	13	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.133	g__JAEUMD01	Glycolysis	13	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.175	g__RPQJ01	Calvin_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	073-IL-01.bin.1.175	g__RPQJ01	Glycogen_degradation	4	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.175	g__RPQJ01	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.199	g__Daejeonella	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	073-IL-01.bin.1.199	g__Daejeonella	Gluconeogenesis	4	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.199	g__Daejeonella	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	073-IL-01.bin.1.20	g__JAWKJK01	Assimilatory_sulfate_reduction	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	073-IL-01.bin.1.20	g__JAWKJK01	Oxidative_phosphorylation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	073-IL-01.bin.1.228	g__OLB11	Gluconeogenesis	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	073-IL-01.bin.1.228	g__OLB11	Glycolysis	6	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.240	g__UBA2376	Assimilatory_sulfate_reduction	6	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.240	g__UBA2376	DNRA	6	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.240	g__UBA2376	Denitrification	6	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.41	g__Aquabacterium	Denitrification	4	3	0.75	Mixed	0.8112781244591328
+Species	073-IL-01.bin.1.41	g__Aquabacterium	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	073-IL-01.bin.1.41	g__Aquabacterium	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	073-IL-01.bin.1.447	g__OLB9	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	073-IL-01.bin.1.447	g__OLB9	TCA_cycle	3	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.458	g__JBAOHV01	Glycogen_biosynthesis	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	073-IL-01.bin.1.458	g__JBAOHV01	Pentose_phosphate_pathway	7	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.458	g__JBAOHV01	TCA_cycle	7	7	1	Conserved present	0
+Species	073-IL-01.bin.1.545	g__PFJX01	Denitrification	3	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.545	g__PFJX01	Oxidative_phosphorylation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	073-IL-01.bin.1.746	g__Ferruginibacter	Glycogen_degradation	4	4	1	Conserved present	0
+Species	073-IL-01.bin.1.746	g__Ferruginibacter	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.767	g__Tabrizicola	Pentose_phosphate_pathway	8	7	0.875	Conserved present	0.5435644431995964
+Species	073-IL-01.bin.1.789	g__JADZAI01	Glycolysis	3	3	1	Conserved present	0
+Species	073-IL-01.bin.1.789	g__JADZAI01	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	073-IL-01.bin.1.789	g__JADZAI01	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	073-IL-01.bin.1.81	g__Paracoccus	Glycogen_biosynthesis	8	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.81	g__Paracoccus	Pentose_phosphate_pathway	8	0	0	Conserved absent	0
+Species	073-IL-01.bin.1.849	g__JAGQSZ01	Assimilatory_sulfate_reduction	13	10	0.7692307692307693	Mixed	0.779349837292085
+Species	073-IL-01.bin.1.852	g__Thermomonas	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	073-IL-01.bin.1.852	g__Thermomonas	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	073-IL-01.bin.1.863	g__Baekduia	Assimilatory_sulfate_reduction	11	1	0.09090909090909091	Conserved absent	0.4394969869215134
+Species	073-IL-01.bin.1.863	g__Baekduia	Glycogen_biosynthesis	11	1	0.09090909090909091	Conserved absent	0.4394969869215134
+Species	073-IL-01.bin.1.863	g__Baekduia	TCA_cycle	11	2	0.18181818181818182	Conserved absent	0.6840384356390418
+Species	073-IL-01.bin.2.126	g__Obscuribacter	Glycolysis	7	2	0.2857142857142857	Mixed	0.863120568566631
+Species	073-IL-01.bin.2.130	g__Acidovorax	Denitrification	4	4	1	Conserved present	0
+Species	073-IL-01.bin.2.130	g__Acidovorax	Gluconeogenesis	4	4	1	Conserved present	0
+Species	073-IL-01.bin.2.130	g__Acidovorax	Glycolysis	4	4	1	Conserved present	0
+Species	073-IL-01.bin.2.130	g__Acidovorax	TCA_cycle	4	4	1	Conserved present	0
+Species	073-IL-01.bin.3.383	g__V1-33	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	073-IL-01.bin.3.383	g__V1-33	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	076-IN-18.bin.1.12	g__CADEFD01	Gluconeogenesis	5	5	1	Conserved present	0
+Species	076-IN-18.bin.1.12	g__CADEFD01	Glycolysis	5	4	0.8	Conserved present	0.7219280948873623
+Species	076-IN-18.bin.1.12	g__CADEFD01	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.181	g__67-14	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.181	g__67-14	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.181	g__67-14	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	076-IN-18.bin.1.305	g__Nitrosomonas	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.305	g__Nitrosomonas	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	076-IN-18.bin.1.424	g__Piscinibacter	Denitrification	3	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.424	g__Piscinibacter	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.424	g__Piscinibacter	Oxidative dsr	3	3	1	Conserved present	0
+Species	076-IN-18.bin.1.424	g__Piscinibacter	Oxidative_phosphorylation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	076-IN-18.bin.1.435	g__JADJSS01	Assimilatory_sulfate_reduction	15	11	0.7333333333333333	Mixed	0.8366407419411672
+Species	076-IN-18.bin.1.535	g__UBA10649	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	076-IN-18.bin.1.535	g__UBA10649	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	076-IN-18.bin.1.535	g__UBA10649	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	076-IN-18.bin.1.537	g__JAWKJK01	Assimilatory_sulfate_reduction	8	2	0.25	Mixed	0.8112781244591328
+Species	076-IN-18.bin.1.537	g__JAWKJK01	Oxidative_phosphorylation	8	7	0.875	Conserved present	0.5435644431995964
+Species	076-IN-18.bin.1.539	g__Novosphingobium	Glycogen_biosynthesis	4	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.539	g__Novosphingobium	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	076-IN-18.bin.1.645	g__RPQJ01	Calvin_cycle	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	076-IN-18.bin.1.645	g__RPQJ01	Glycogen_degradation	7	7	1	Conserved present	0
+Species	076-IN-18.bin.1.645	g__RPQJ01	Pentose_phosphate_pathway	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	076-IN-18.bin.1.728	g__Thiothrix	Assimilatory_sulfate_reduction	4	1	0.25	Mixed	0.8112781244591328
+Species	076-IN-18.bin.1.728	g__Thiothrix	Fatty_acid_beta-oxidation	4	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.728	g__Thiothrix	Gluconeogenesis	4	4	1	Conserved present	0
+Species	076-IN-18.bin.1.728	g__Thiothrix	Oxidative_phosphorylation	4	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.728	g__Thiothrix	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	076-IN-18.bin.1.827	g__Flavobacterium	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	076-IN-18.bin.1.827	g__Flavobacterium	Pyruvate_oxidation	3	3	1	Conserved present	0
+Species	076-IN-18.bin.1.827	g__Flavobacterium	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	077-MX-09.bin.1.140	g__QY30	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	077-MX-09.bin.1.140	g__QY30	Denitrification	3	3	1	Conserved present	0
+Species	077-MX-09.bin.1.140	g__QY30	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	077-MX-09.bin.2.376	g__SXXK01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	077-MX-09.bin.2.376	g__SXXK01	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	077-MX-09.bin.2.376	g__SXXK01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	077-MX-09.bin.2.376	g__SXXK01	Glycolysis	3	3	1	Conserved present	0
+Species	077-MX-09.bin.2.376	g__SXXK01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	078-MX-10.bin.1.111	g__Nocardioides	Assimilatory_sulfate_reduction	8	8	1	Conserved present	0
+Species	078-MX-10.bin.1.111	g__Nocardioides	Calvin_cycle	8	0	0	Conserved absent	0
+Species	078-MX-10.bin.1.111	g__Nocardioides	Gluconeogenesis	8	8	1	Conserved present	0
+Species	078-MX-10.bin.1.111	g__Nocardioides	Glycolysis	8	0	0	Conserved absent	0
+Species	078-MX-10.bin.1.612	g__JADKAV01	Pentose_phosphate_pathway	12	11	0.9166666666666666	Conserved present	0.41381685030363385
+Species	082-NL-09.bin.c.30	g__FEB-7	Calvin_cycle	3	0	0	Conserved absent	0
+Species	082-NL-09.bin.c.30	g__FEB-7	Glycogen_biosynthesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	083-NL-13.bin.1.315	g__Phosphoribacter	Glycolysis	3	0	0	Conserved absent	0
+Species	083-NL-13.bin.c.21	g__Hyphomicrobium_B	Denitrification	3	3	1	Conserved present	0
+Species	083-NL-13.bin.c.21	g__Hyphomicrobium_B	Gluconeogenesis	3	3	1	Conserved present	0
+Species	087-SA-04.bin.1.117	g__Ferruginibacter	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.117	g__Ferruginibacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.213	g__Villigracilis	Gluconeogenesis	5	3	0.6	Mixed	0.9709505944546686
+Species	087-SA-04.bin.1.213	g__Villigracilis	Glycolysis	5	3	0.6	Mixed	0.9709505944546686
+Species	087-SA-04.bin.1.213	g__Villigracilis	Glyoxylate_cycle	5	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.31	g__UBA5518	Assimilatory_sulfate_reduction	7	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.353	g__Promineifilum	Gluconeogenesis	11	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.353	g__Promineifilum	Glycolysis	11	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.353	g__Promineifilum	Pentose_phosphate_pathway	11	1	0.09090909090909091	Conserved absent	0.4394969869215134
+Species	087-SA-04.bin.1.451	g__VBCG01	Gluconeogenesis	5	5	1	Conserved present	0
+Species	087-SA-04.bin.1.451	g__VBCG01	Glycogen_biosynthesis	5	3	0.6	Mixed	0.9709505944546686
+Species	087-SA-04.bin.1.451	g__VBCG01	Glycolysis	5	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.451	g__VBCG01	Oxidative dsr	5	5	1	Conserved present	0
+Species	087-SA-04.bin.1.451	g__VBCG01	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.451	g__VBCG01	SOX	5	5	1	Conserved present	0
+Species	087-SA-04.bin.1.691	g__Aquisediminimonas	Fatty_acid_beta-oxidation	8	4	0.5	Mixed	1
+Species	087-SA-04.bin.1.691	g__Aquisediminimonas	Glycolysis	8	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.738	g__Defluviicoccus	Assimilatory_sulfate_reduction	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	087-SA-04.bin.1.738	g__Defluviicoccus	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.738	g__Defluviicoccus	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	087-SA-04.bin.1.754	g__CADEFD01	Gluconeogenesis	5	4	0.8	Conserved present	0.7219280948873623
+Species	087-SA-04.bin.1.754	g__CADEFD01	Glycolysis	5	4	0.8	Conserved present	0.7219280948873623
+Species	087-SA-04.bin.1.754	g__CADEFD01	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	088-SA-05.bin.1.106	g__Azonexus	Calvin_cycle	3	3	1	Conserved present	0
+Species	088-SA-05.bin.1.106	g__Azonexus	Denitrification	3	3	1	Conserved present	0
+Species	088-SA-05.bin.1.106	g__Azonexus	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	088-SA-05.bin.1.106	g__Azonexus	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	088-SA-05.bin.1.106	g__Azonexus	Glycolysis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	088-SA-05.bin.1.106	g__Azonexus	SOX	3	3	1	Conserved present	0
+Species	089-SG-01.bin.1.137	g__Novosphingobium	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	089-SG-01.bin.1.137	g__Novosphingobium	Glycolysis	3	3	1	Conserved present	0
+Species	089-SG-01.bin.1.210	g__Baekduia	Assimilatory_sulfate_reduction	9	8	0.8888888888888888	Conserved present	0.5032583347756459
+Species	089-SG-01.bin.1.210	g__Baekduia	Glycogen_biosynthesis	9	0	0	Conserved absent	0
+Species	089-SG-01.bin.1.210	g__Baekduia	TCA_cycle	9	2	0.2222222222222222	Mixed	0.7642045065086203
+Species	089-SG-01.bin.1.327	g__JAKOUY01	Assimilatory_sulfate_reduction	22	9	0.4090909090909091	Mixed	0.9760206482366149
+Species	089-SG-01.bin.1.327	g__JAKOUY01	Glycolysis	22	7	0.3181818181818182	Mixed	0.9023932827949788
+Species	089-SG-01.bin.1.347	g__Ga0077550	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	089-SG-01.bin.1.430	g__Piscinibacter	Denitrification	11	11	1	Conserved present	0
+Species	089-SG-01.bin.1.430	g__Piscinibacter	Glycogen_degradation	11	0	0	Conserved absent	0
+Species	089-SG-01.bin.1.430	g__Piscinibacter	Oxidative dsr	11	10	0.9090909090909091	Conserved present	0.4394969869215134
+Species	089-SG-01.bin.1.430	g__Piscinibacter	Oxidative_phosphorylation	11	7	0.6363636363636364	Mixed	0.9456603046006401
+Species	089-SG-01.bin.1.582	g__UBA964	Calvin_cycle	11	11	1	Conserved present	0
+Species	089-SG-01.bin.1.582	g__UBA964	PHA_degradation	11	10	0.9090909090909091	Conserved present	0.4394969869215134
+Species	089-SG-01.bin.1.615	g__Rubrivivax	Calvin_cycle	3	3	1	Conserved present	0
+Species	089-SG-01.bin.1.615	g__Rubrivivax	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	089-SG-01.bin.1.615	g__Rubrivivax	Oxidative dsr	3	3	1	Conserved present	0
+Species	089-SG-01.bin.1.615	g__Rubrivivax	Pentose_phosphate_pathway	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	089-SG-01.bin.1.675	g__Sulfuritalea	Oxidative_phosphorylation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	089-SG-01.bin.1.675	g__Sulfuritalea	TCA_cycle	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	089-SG-01.bin.1.843	g__JADJSS01	Assimilatory_sulfate_reduction	4	1	0.25	Mixed	0.8112781244591328
+Species	089-SG-01.bin.1.87	g__Arenimonas	Oxidative_phosphorylation	5	2	0.4	Mixed	0.9709505944546686
+Species	089-SG-01.bin.1.87	g__Arenimonas	TCA_cycle	5	2	0.4	Mixed	0.9709505944546686
+Species	089-SG-01.bin.1.871	g__JAEUQQ01	DNRA	5	1	0.2	Mixed	0.7219280948873623
+Species	089-SG-01.bin.1.871	g__JAEUQQ01	Glyoxylate_cycle	5	5	1	Conserved present	0
+Species	089-SG-01.bin.1.98	g__SCN-70-22	Calvin_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	089-SG-01.bin.1.98	g__SCN-70-22	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	089-SG-01.bin.1.98	g__SCN-70-22	Glycogen_degradation	4	4	1	Conserved present	0
+Species	089-SG-01.bin.1.98	g__SCN-70-22	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	090-US1-124.bin.1.118	g__Proximibacter	Denitrification	4	4	1	Conserved present	0
+Species	090-US1-124.bin.1.138	g__Rubrivivax	Calvin_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	090-US1-124.bin.1.138	g__Rubrivivax	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.138	g__Rubrivivax	Oxidative dsr	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.138	g__Rubrivivax	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.15	g__Villigracilis	Gluconeogenesis	3	3	1	Conserved present	0
+Species	090-US1-124.bin.1.15	g__Villigracilis	Glycolysis	3	3	1	Conserved present	0
+Species	090-US1-124.bin.1.15	g__Villigracilis	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.154	g__Rubrivivax	Calvin_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	090-US1-124.bin.1.154	g__Rubrivivax	Glycogen_degradation	5	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.154	g__Rubrivivax	Oxidative dsr	5	5	1	Conserved present	0
+Species	090-US1-124.bin.1.154	g__Rubrivivax	Pentose_phosphate_pathway	5	1	0.2	Mixed	0.7219280948873623
+Species	090-US1-124.bin.1.206	g__JADJSS01	Assimilatory_sulfate_reduction	6	2	0.3333333333333333	Mixed	0.9182958340544896
+Species	090-US1-124.bin.1.255	g__Novosphingobium	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	090-US1-124.bin.1.255	g__Novosphingobium	Glycolysis	4	4	1	Conserved present	0
+Species	090-US1-124.bin.1.282	g__JABFXX01	Fatty_acid_beta-oxidation	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.282	g__JABFXX01	PHA_degradation	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.282	g__JABFXX01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.295	g__JABFRJ01	Gluconeogenesis	5	3	0.6	Mixed	0.9709505944546686
+Species	090-US1-124.bin.1.30	g__SZUA-430	Oxidative_phosphorylation	5	3	0.6	Mixed	0.9709505944546686
+Species	090-US1-124.bin.1.329	g__Ferruginibacter	Glycogen_degradation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	090-US1-124.bin.1.329	g__Ferruginibacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.337	g__Casimicrobium	Oxidative_phosphorylation	11	9	0.8181818181818182	Conserved present	0.6840384356390417
+Species	090-US1-124.bin.1.337	g__Casimicrobium	TCA_cycle	11	10	0.9090909090909091	Conserved present	0.4394969869215134
+Species	090-US1-124.bin.1.361	g__Tabrizicola	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.397	g__Tabrizicola	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.404	g__Devosia_A	Assimilatory_sulfate_reduction	6	6	1	Conserved present	0
+Species	090-US1-124.bin.1.404	g__Devosia_A	Calvin_cycle	6	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.404	g__Devosia_A	Glycolysis	6	6	1	Conserved present	0
+Species	090-US1-124.bin.1.404	g__Devosia_A	Glyoxylate_cycle	6	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.494	g__Reyranella	Assimilatory_sulfate_reduction	6	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.494	g__Reyranella	Glycolysis	6	5	0.8333333333333334	Conserved present	0.6500224216483541
+Species	090-US1-124.bin.1.571	g__TMP-24	Pentose_phosphate_pathway	17	16	0.9411764705882353	Conserved present	0.3227569588973983
+Species	090-US1-124.bin.1.640	g__Mycobacterium	Glyoxylate_cycle	3	3	1	Conserved present	0
+Species	090-US1-124.bin.1.640	g__Mycobacterium	Oxidative_phosphorylation	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.692	g__Piscinibacter	Denitrification	15	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.692	g__Piscinibacter	Glycogen_degradation	15	11	0.7333333333333333	Mixed	0.8366407419411672
+Species	090-US1-124.bin.1.692	g__Piscinibacter	Oxidative dsr	15	12	0.8	Conserved present	0.7219280948873623
+Species	090-US1-124.bin.1.692	g__Piscinibacter	Oxidative_phosphorylation	15	11	0.7333333333333333	Mixed	0.8366407419411672
+Species	090-US1-124.bin.1.717	g__Flavobacterium	Glycogen_biosynthesis	10	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.717	g__Flavobacterium	Pyruvate_oxidation	10	8	0.8	Conserved present	0.7219280948873623
+Species	090-US1-124.bin.1.717	g__Flavobacterium	TCA_cycle	10	10	1	Conserved present	0
+Species	090-US1-124.bin.1.761	g__67-14	Assimilatory_sulfate_reduction	5	5	1	Conserved present	0
+Species	090-US1-124.bin.1.761	g__67-14	Fatty_acid_beta-oxidation	5	5	1	Conserved present	0
+Species	090-US1-124.bin.1.761	g__67-14	Pentose_phosphate_pathway	5	5	1	Conserved present	0
+Species	090-US1-124.bin.1.794	g__Rubrivivax	Calvin_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	090-US1-124.bin.1.794	g__Rubrivivax	Glycogen_degradation	4	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.794	g__Rubrivivax	Oxidative dsr	4	4	1	Conserved present	0
+Species	090-US1-124.bin.1.794	g__Rubrivivax	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.844	g__CADEFD01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.844	g__CADEFD01	Glycolysis	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.844	g__CADEFD01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.1.92	g__OLB11	Gluconeogenesis	9	8	0.8888888888888888	Conserved present	0.5032583347756459
+Species	090-US1-124.bin.1.92	g__OLB11	Glycolysis	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	090-US1-124.bin.1.93	g__V1-33	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	090-US1-124.bin.1.93	g__V1-33	TCA_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	090-US1-124.bin.2.45	g__JAGPDF01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	090-US1-124.bin.2.45	g__JAGPDF01	Glycolysis	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	090-US1-124.bin.2.45	g__JAGPDF01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	090-US1-124.bin.2.91	g__Paracoccus	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	090-US1-124.bin.2.91	g__Paracoccus	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	090-US1-124.bin.c.34	g__Hyphomicrobium_B	Denitrification	4	4	1	Conserved present	0
+Species	090-US1-124.bin.c.34	g__Hyphomicrobium_B	Gluconeogenesis	4	4	1	Conserved present	0
+Species	091-US1-126.bin.1.142	g__JADJGJ01	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	091-US1-126.bin.1.304	g__Phosphoribacter	Glycolysis	4	0	0	Conserved absent	0
+Species	091-US1-126.bin.1.353	g__Ancrocorticia	TCA_cycle	11	7	0.6363636363636364	Mixed	0.9456603046006401
+Species	091-US1-126.bin.1.365	g__Nocardioides	Assimilatory_sulfate_reduction	8	7	0.875	Conserved present	0.5435644431995964
+Species	091-US1-126.bin.1.365	g__Nocardioides	Calvin_cycle	8	5	0.625	Mixed	0.954434002924965
+Species	091-US1-126.bin.1.365	g__Nocardioides	Gluconeogenesis	8	7	0.875	Conserved present	0.5435644431995964
+Species	091-US1-126.bin.1.365	g__Nocardioides	Glycolysis	8	7	0.875	Conserved present	0.5435644431995964
+Species	091-US1-126.bin.1.371	g__Azonexus	Calvin_cycle	5	0	0	Conserved absent	0
+Species	091-US1-126.bin.1.371	g__Azonexus	Denitrification	5	5	1	Conserved present	0
+Species	091-US1-126.bin.1.371	g__Azonexus	Gluconeogenesis	5	3	0.6	Mixed	0.9709505944546686
+Species	091-US1-126.bin.1.371	g__Azonexus	Glycogen_biosynthesis	5	5	1	Conserved present	0
+Species	091-US1-126.bin.1.371	g__Azonexus	Glycolysis	5	3	0.6	Mixed	0.9709505944546686
+Species	091-US1-126.bin.1.371	g__Azonexus	SOX	5	5	1	Conserved present	0
+Species	091-US1-126.bin.1.500	g__Phosphoribacter	Glycolysis	5	0	0	Conserved absent	0
+Species	091-US1-126.bin.1.535	g__Azonexus	Calvin_cycle	6	6	1	Conserved present	0
+Species	091-US1-126.bin.1.535	g__Azonexus	Denitrification	6	6	1	Conserved present	0
+Species	091-US1-126.bin.1.535	g__Azonexus	Gluconeogenesis	6	6	1	Conserved present	0
+Species	091-US1-126.bin.1.535	g__Azonexus	Glycogen_biosynthesis	6	0	0	Conserved absent	0
+Species	091-US1-126.bin.1.535	g__Azonexus	Glycolysis	6	0	0	Conserved absent	0
+Species	091-US1-126.bin.1.535	g__Azonexus	SOX	6	6	1	Conserved present	0
+Species	091-US1-126.bin.1.76	g__Rhodoferax_C	Calvin_cycle	3	3	1	Conserved present	0
+Species	091-US1-126.bin.1.76	g__Rhodoferax_C	Denitrification	3	3	1	Conserved present	0
+Species	091-US1-126.bin.1.76	g__Rhodoferax_C	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	091-US1-126.bin.1.76	g__Rhodoferax_C	Oxidative dsr	3	0	0	Conserved absent	0
+Species	091-US1-126.bin.1.76	g__Rhodoferax_C	SOX	3	0	0	Conserved absent	0
+Species	091-US1-126.bin.1.76	g__Rhodoferax_C	TCA_cycle	3	3	1	Conserved present	0
+Species	091-US1-126.bin.1.789	g__Albidovulum	Assimilatory_sulfate_reduction	4	2	0.5	Mixed	1
+Species	091-US1-126.bin.1.789	g__Albidovulum	Denitrification	4	4	1	Conserved present	0
+Species	091-US1-126.bin.1.789	g__Albidovulum	TCA_cycle	4	2	0.5	Mixed	1
+Species	091-US1-126.bin.1.832	g__JAJXWB01	Glycogen_degradation	3	3	1	Conserved present	0
+Species	091-US1-126.bin.1.832	g__JAJXWB01	Oxidative dsr	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	091-US1-126.bin.1.832	g__JAJXWB01	Oxidative_phosphorylation	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	091-US1-126.bin.1.832	g__JAJXWB01	SOX	3	3	1	Conserved present	0
+Species	091-US1-126.bin.1.840	g__JAGQSI01	Pentose_phosphate_pathway	5	5	1	Conserved present	0
+Species	091-US1-126.bin.c.23	g__UBA2329	PHA_accumulation	20	17	0.85	Conserved present	0.6098403047164005
+Species	091-US1-126.bin.c.7	g__JAEUMD01	Denitrification	3	0	0	Conserved absent	0
+Species	091-US1-126.bin.c.7	g__JAEUMD01	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	091-US1-126.bin.c.7	g__JAEUMD01	Glycolysis	3	3	1	Conserved present	0
+Species	092-US1-44.bin.1.1	g__UBA10649	Assimilatory_sulfate_reduction	5	5	1	Conserved present	0
+Species	092-US1-44.bin.1.1	g__UBA10649	Glycogen_biosynthesis	5	0	0	Conserved absent	0
+Species	092-US1-44.bin.1.1	g__UBA10649	Pentose_phosphate_pathway	5	5	1	Conserved present	0
+Species	092-US1-44.bin.1.192	g__SXXK01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	092-US1-44.bin.1.192	g__SXXK01	Fatty_acid_beta-oxidation	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	092-US1-44.bin.1.192	g__SXXK01	Gluconeogenesis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	092-US1-44.bin.1.192	g__SXXK01	Glycolysis	3	3	1	Conserved present	0
+Species	092-US1-44.bin.1.192	g__SXXK01	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	092-US1-44.bin.1.21	g__OLB10	TCA_cycle	5	5	1	Conserved present	0
+Species	092-US1-44.bin.1.376	g__Arenimonas	Oxidative_phosphorylation	5	3	0.6	Mixed	0.9709505944546686
+Species	092-US1-44.bin.1.376	g__Arenimonas	TCA_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	092-US1-44.bin.1.38	g__Thermomonas	Assimilatory_sulfate_reduction	7	7	1	Conserved present	0
+Species	092-US1-44.bin.1.38	g__Thermomonas	Oxidative_phosphorylation	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	092-US1-44.bin.1.443	g__Tabrizicola	Pentose_phosphate_pathway	9	9	1	Conserved present	0
+Species	092-US1-44.bin.1.541	g__JJ008	Glycogen_degradation	12	11	0.9166666666666666	Conserved present	0.41381685030363385
+Species	092-US1-44.bin.1.541	g__JJ008	Pentose_phosphate_pathway	12	0	0	Conserved absent	0
+Species	092-US1-44.bin.1.64	g__Nitrosomonas	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	092-US1-44.bin.1.64	g__Nitrosomonas	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	092-US1-44.bin.1.78	g__Gordonia	Glyoxylate_cycle	4	4	1	Conserved present	0
+Species	092-US1-44.bin.1.78	g__Gordonia	Oxidative_phosphorylation	4	0	0	Conserved absent	0
+Species	092-US1-44.bin.1.81	g__JJ008	Glycogen_degradation	3	3	1	Conserved present	0
+Species	092-US1-44.bin.1.81	g__JJ008	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	093-US1-47.bin.1.164	g__JAEUKQ01	Oxidative_phosphorylation	8	5	0.625	Mixed	0.954434002924965
+Species	093-US1-47.bin.1.183	g__Casimicrobium	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	093-US1-47.bin.1.183	g__Casimicrobium	TCA_cycle	4	0	0	Conserved absent	0
+Species	093-US1-47.bin.1.206	g__OLB11	Gluconeogenesis	4	4	1	Conserved present	0
+Species	093-US1-47.bin.1.206	g__OLB11	Glycolysis	4	0	0	Conserved absent	0
+Species	093-US1-47.bin.1.268	g__JJ008	Glycogen_degradation	3	3	1	Conserved present	0
+Species	093-US1-47.bin.1.268	g__JJ008	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	093-US1-47.bin.1.286	g__Sulfuritalea	Oxidative_phosphorylation	3	3	1	Conserved present	0
+Species	093-US1-47.bin.1.286	g__Sulfuritalea	TCA_cycle	3	3	1	Conserved present	0
+Species	093-US1-47.bin.1.305	g__JAEUKA01	Glycolysis	4	4	1	Conserved present	0
+Species	093-US1-47.bin.1.305	g__JAEUKA01	Pentose_phosphate_pathway	4	4	1	Conserved present	0
+Species	093-US1-47.bin.1.528	g__JAAKGP01	Calvin_cycle	7	0	0	Conserved absent	0
+Species	093-US1-47.bin.1.555	g__Fen-999	Denitrification	12	0	0	Conserved absent	0
+Species	093-US1-47.bin.1.555	g__Fen-999	Gluconeogenesis	12	11	0.9166666666666666	Conserved present	0.41381685030363385
+Species	093-US1-47.bin.1.555	g__Fen-999	Glycolysis	12	11	0.9166666666666666	Conserved present	0.41381685030363385
+Species	093-US1-47.bin.1.615	g__Rubrivivax	Calvin_cycle	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	093-US1-47.bin.1.615	g__Rubrivivax	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	093-US1-47.bin.1.615	g__Rubrivivax	Oxidative dsr	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	093-US1-47.bin.1.615	g__Rubrivivax	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	093-US1-47.bin.2.346	g__Streptococcus	Glycogen_degradation	4	4	1	Conserved present	0
+Species	093-US1-47.bin.2.346	g__Streptococcus	Glycolysis	4	2	0.5	Mixed	1
+Species	093-US1-47.bin.2.346	g__Streptococcus	Pentose_phosphate_pathway	4	3	0.75	Mixed	0.8112781244591328
+Species	093-US1-47.bin.c.12	g__JADKBO01	Assimilatory_sulfate_reduction	6	0	0	Conserved absent	0
+Species	093-US1-47.bin.c.12	g__JADKBO01	Gluconeogenesis	6	6	1	Conserved present	0
+Species	093-US1-47.bin.c.12	g__JADKBO01	Glycolysis	6	0	0	Conserved absent	0
+Species	093-US1-47.bin.c.12	g__JADKBO01	TCA_cycle	6	0	0	Conserved absent	0
+Species	094-US2-01.bin.1.115	g__CAIKXD01	PHA_accumulation	3	3	1	Conserved present	0
+Species	094-US2-01.bin.1.115	g__CAIKXD01	TCA_cycle	3	3	1	Conserved present	0
+Species	094-US2-01.bin.1.160	g__Ga0077550	Pentose_phosphate_pathway	9	6	0.6666666666666666	Mixed	0.9182958340544896
+Species	094-US2-01.bin.1.228	g__JAGQHB01	Assimilatory_sulfate_reduction	3	3	1	Conserved present	0
+Species	094-US2-01.bin.1.228	g__JAGQHB01	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	094-US2-01.bin.1.228	g__JAGQHB01	Glycolysis	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	094-US2-01.bin.1.236	g__Parvibacillus	TCA_cycle	13	10	0.7692307692307693	Mixed	0.779349837292085
+Species	094-US2-01.bin.1.256	g__Aquabacterium_A	Calvin_cycle	3	0	0	Conserved absent	0
+Species	094-US2-01.bin.1.256	g__Aquabacterium_A	Oxidative dsr	3	0	0	Conserved absent	0
+Species	094-US2-01.bin.1.256	g__Aquabacterium_A	SOX	3	0	0	Conserved absent	0
+Species	094-US2-01.bin.1.358	g__Labilithrix	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	094-US2-01.bin.1.358	g__Labilithrix	Fatty_acid_beta-oxidation	4	3	0.75	Mixed	0.8112781244591328
+Species	094-US2-01.bin.1.358	g__Labilithrix	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	094-US2-01.bin.1.358	g__Labilithrix	PHA_degradation	4	3	0.75	Mixed	0.8112781244591328
+Species	094-US2-01.bin.1.466	g__OLB11	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	094-US2-01.bin.1.466	g__OLB11	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	094-US2-01.bin.1.53	g__JAWKJK01	Assimilatory_sulfate_reduction	4	0	0	Conserved absent	0
+Species	094-US2-01.bin.1.53	g__JAWKJK01	Oxidative_phosphorylation	4	3	0.75	Mixed	0.8112781244591328
+Species	094-US2-01.bin.1.598	g__JADKAV01	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	094-US2-01.bin.1.614	g__JADKIY01	Pentose_phosphate_pathway	5	3	0.6	Mixed	0.9709505944546686
+Species	094-US2-01.bin.1.682	g__Nocardioides	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	094-US2-01.bin.1.682	g__Nocardioides	Calvin_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	094-US2-01.bin.1.682	g__Nocardioides	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	094-US2-01.bin.1.682	g__Nocardioides	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	094-US2-01.bin.1.747	g__Rubrivivax	Calvin_cycle	3	3	1	Conserved present	0
+Species	094-US2-01.bin.1.747	g__Rubrivivax	Glycogen_degradation	3	3	1	Conserved present	0
+Species	094-US2-01.bin.1.747	g__Rubrivivax	Oxidative dsr	3	3	1	Conserved present	0
+Species	094-US2-01.bin.1.747	g__Rubrivivax	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	094-US2-01.bin.1.755	g__Nostocoides_A	Fatty_acid_beta-oxidation	3	3	1	Conserved present	0
+Species	094-US2-01.bin.1.769	g__JAIXLE01	DNRA	3	3	1	Conserved present	0
+Species	095-US2-13.bin.1.114	g__JAEUKA01	Glycolysis	5	0	0	Conserved absent	0
+Species	095-US2-13.bin.1.114	g__JAEUKA01	Pentose_phosphate_pathway	5	5	1	Conserved present	0
+Species	095-US2-13.bin.1.181	g__Opimibacter	Gluconeogenesis	5	3	0.6	Mixed	0.9709505944546686
+Species	095-US2-13.bin.1.181	g__Opimibacter	TCA_cycle	5	4	0.8	Conserved present	0.7219280948873623
+Species	095-US2-13.bin.1.280	g__JADLHS01	Assimilatory_sulfate_reduction	3	2	0.6666666666666666	Mixed	0.9182958340544896
+Species	095-US2-13.bin.1.280	g__JADLHS01	DNRA	3	0	0	Conserved absent	0
+Species	095-US2-13.bin.1.280	g__JADLHS01	Glycolysis	3	3	1	Conserved present	0
+Species	095-US2-13.bin.1.280	g__JADLHS01	Pentose_phosphate_pathway	3	1	0.3333333333333333	Mixed	0.9182958340544896
+Species	095-US2-13.bin.1.294	g__CAITIQ01	TCA_cycle	3	0	0	Conserved absent	0
+Species	095-US2-13.bin.1.466	g__Nitrosomonas	Assimilatory_sulfate_reduction	5	0	0	Conserved absent	0
+Species	095-US2-13.bin.1.466	g__Nitrosomonas	Pentose_phosphate_pathway	5	0	0	Conserved absent	0
+Species	095-US2-13.bin.1.487	g__Ga0074137	Glyoxylate_cycle	4	0	0	Conserved absent	0
+Species	095-US2-13.bin.c.21	g__Ga0074137	Glyoxylate_cycle	4	0	0	Conserved absent	0
+Species	095-US2-13.bin.c.23	g__Ferruginibacter	Glycogen_degradation	3	3	1	Conserved present	0
+Species	095-US2-13.bin.c.23	g__Ferruginibacter	Pentose_phosphate_pathway	3	0	0	Conserved absent	0
+Species	096-US2-26.bin.1.386	g__Villigracilis	Gluconeogenesis	3	3	1	Conserved present	0
+Species	096-US2-26.bin.1.386	g__Villigracilis	Glycolysis	3	3	1	Conserved present	0
+Species	096-US2-26.bin.1.386	g__Villigracilis	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	096-US2-26.bin.1.608	g__Mycobacterium	Glyoxylate_cycle	5	3	0.6	Mixed	0.9709505944546686
+Species	096-US2-26.bin.1.608	g__Mycobacterium	Oxidative_phosphorylation	5	4	0.8	Conserved present	0.7219280948873623
+Species	096-US2-26.bin.c.34	g__JAEUMD01	Denitrification	4	4	1	Conserved present	0
+Species	096-US2-26.bin.c.34	g__JAEUMD01	Glycogen_biosynthesis	4	0	0	Conserved absent	0
+Species	096-US2-26.bin.c.34	g__JAEUMD01	Glycolysis	4	0	0	Conserved absent	0
+Species	097-US2-29.bin.1.121	g__JJ008	Glycogen_degradation	6	6	1	Conserved present	0
+Species	097-US2-29.bin.1.121	g__JJ008	Pentose_phosphate_pathway	6	0	0	Conserved absent	0
+Species	097-US2-29.bin.1.565	g__Nitrospira_A	Glycogen_biosynthesis	8	8	1	Conserved present	0
+Species	098-UY-13.bin.1.121	g__SXSK01	Assimilatory_sulfate_reduction	3	0	0	Conserved absent	0
+Species	098-UY-13.bin.1.159	g__Propioniciclava	DNRA	3	0	0	Conserved absent	0
+Species	098-UY-13.bin.1.159	g__Propioniciclava	Gluconeogenesis	3	0	0	Conserved absent	0
+Species	098-UY-13.bin.1.159	g__Propioniciclava	Glycogen_biosynthesis	3	0	0	Conserved absent	0
+Species	098-UY-13.bin.1.159	g__Propioniciclava	Glyoxylate_cycle	3	0	0	Conserved absent	0
+Species	098-UY-13.bin.1.159	g__Propioniciclava	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	098-UY-13.bin.1.164	g__Nostocoides_A	Fatty_acid_beta-oxidation	8	1	0.125	Conserved absent	0.5435644431995964
+Species	098-UY-13.bin.1.166	g__Zoogloea	Gluconeogenesis	14	12	0.8571428571428571	Conserved present	0.5916727785823275
+Species	098-UY-13.bin.1.166	g__Zoogloea	Glycogen_biosynthesis	14	13	0.9285714285714286	Conserved present	0.3712323266408755
+Species	098-UY-13.bin.1.166	g__Zoogloea	Glycolysis	14	11	0.7857142857142857	Mixed	0.74959525725948
+Species	098-UY-13.bin.1.166	g__Zoogloea	Oxidative_phosphorylation	14	11	0.7857142857142857	Mixed	0.74959525725948
+Species	098-UY-13.bin.1.166	g__Zoogloea	PHA_degradation	14	13	0.9285714285714286	Conserved present	0.3712323266408755
+Species	098-UY-13.bin.1.166	g__Zoogloea	SOX	14	14	1	Conserved present	0
+Species	098-UY-13.bin.1.175	g__JAEUKQ01	Oxidative_phosphorylation	4	4	1	Conserved present	0
+Species	098-UY-13.bin.1.255	g__JAGQSI01	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	098-UY-13.bin.1.263	g__Phosphoribacter	Glycolysis	10	10	1	Conserved present	0
+Species	098-UY-13.bin.1.328	g__Rhodoferax_C	Calvin_cycle	4	4	1	Conserved present	0
+Species	098-UY-13.bin.1.328	g__Rhodoferax_C	Denitrification	4	0	0	Conserved absent	0
+Species	098-UY-13.bin.1.328	g__Rhodoferax_C	Glycogen_biosynthesis	4	4	1	Conserved present	0
+Species	098-UY-13.bin.1.328	g__Rhodoferax_C	Oxidative dsr	4	4	1	Conserved present	0
+Species	098-UY-13.bin.1.328	g__Rhodoferax_C	SOX	4	4	1	Conserved present	0
+Species	098-UY-13.bin.1.328	g__Rhodoferax_C	TCA_cycle	4	4	1	Conserved present	0
+Species	098-UY-13.bin.1.362	g__JBAOHV01	Glycogen_biosynthesis	5	1	0.2	Mixed	0.7219280948873623
+Species	098-UY-13.bin.1.362	g__JBAOHV01	Pentose_phosphate_pathway	5	4	0.8	Conserved present	0.7219280948873623
+Species	098-UY-13.bin.1.362	g__JBAOHV01	TCA_cycle	5	2	0.4	Mixed	0.9709505944546686
+Species	098-UY-13.bin.1.379	g__JJ008	Glycogen_degradation	3	0	0	Conserved absent	0
+Species	098-UY-13.bin.1.379	g__JJ008	Pentose_phosphate_pathway	3	3	1	Conserved present	0
+Species	098-UY-13.bin.1.516	g__Trichococcus	Glycolysis	23	16	0.6956521739130435	Mixed	0.8865408928220899
+Species	098-UY-13.bin.1.730	g__Nocardioides	Assimilatory_sulfate_reduction	4	4	1	Conserved present	0
+Species	098-UY-13.bin.1.730	g__Nocardioides	Calvin_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	098-UY-13.bin.1.730	g__Nocardioides	Gluconeogenesis	4	4	1	Conserved present	0
+Species	098-UY-13.bin.1.730	g__Nocardioides	Glycolysis	4	4	1	Conserved present	0
+Species	098-UY-13.bin.1.96	g__Nitrotoga	Glycolysis	5	3	0.6	Mixed	0.9709505944546686
+Species	098-UY-13.bin.1.96	g__Nitrotoga	TCA_cycle	5	3	0.6	Mixed	0.9709505944546686
+Species	098-UY-13.bin.2.69	g__Flavobacterium	Glycogen_biosynthesis	3	3	1	Conserved present	0
+Species	098-UY-13.bin.2.69	g__Flavobacterium	Pyruvate_oxidation	3	3	1	Conserved present	0
+Species	098-UY-13.bin.2.69	g__Flavobacterium	TCA_cycle	3	3	1	Conserved present	0
+Species	099-UY-16.bin.1.237	g__Propioniciclava	DNRA	7	5	0.7142857142857143	Mixed	0.863120568566631
+Species	099-UY-16.bin.1.237	g__Propioniciclava	Gluconeogenesis	7	0	0	Conserved absent	0
+Species	099-UY-16.bin.1.237	g__Propioniciclava	Glycogen_biosynthesis	7	0	0	Conserved absent	0
+Species	099-UY-16.bin.1.237	g__Propioniciclava	Glyoxylate_cycle	7	1	0.14285714285714285	Conserved absent	0.5916727785823273
+Species	099-UY-16.bin.1.237	g__Propioniciclava	Pentose_phosphate_pathway	7	6	0.8571428571428571	Conserved present	0.5916727785823275
+Species	099-UY-16.bin.1.247	g__UBA4417	Gluconeogenesis	4	3	0.75	Mixed	0.8112781244591328
+Species	099-UY-16.bin.1.247	g__UBA4417	Glycolysis	4	3	0.75	Mixed	0.8112781244591328
+Species	099-UY-16.bin.1.247	g__UBA4417	TCA_cycle	4	3	0.75	Mixed	0.8112781244591328
+Species	099-UY-16.bin.1.290	g__Pseudomonas_E	Denitrification	4	0	0	Conserved absent	0
+Species	099-UY-16.bin.1.290	g__Pseudomonas_E	Glycolysis	4	0	0	Conserved absent	0
+Species	099-UY-16.bin.1.290	g__Pseudomonas_E	Oxidative_phosphorylation	4	4	1	Conserved present	0
+Species	099-UY-16.bin.1.290	g__Pseudomonas_E	PHA_degradation	4	2	0.5	Mixed	1
+Species	099-UY-16.bin.1.290	g__Pseudomonas_E	Pentose_phosphate_pathway	4	0	0	Conserved absent	0
+Species	099-UY-16.bin.1.78	g__Aquisediminimonas	Fatty_acid_beta-oxidation	5	0	0	Conserved absent	0
+Species	099-UY-16.bin.1.78	g__Aquisediminimonas	Glycolysis	5	5	1	Conserved present	0
