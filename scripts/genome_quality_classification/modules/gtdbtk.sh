@@ -24,7 +24,7 @@ if [[ -n "$GTDBTK_SCRATCH_DIR" ]]; then
     extra+=(--scratch_dir "$GTDBTK_SCRATCH_DIR")
 fi
 if [[ -n "$GTDBTK_EXTRA_ARGS" ]]; then
-    # Intended for simple whitespace-separated flags/options configured by the user.
+    # Intended for simple whitespace-separated flags/options.
     read -r -a user_extra <<< "$GTDBTK_EXTRA_ARGS"
     extra+=("${user_extra[@]}")
 fi
