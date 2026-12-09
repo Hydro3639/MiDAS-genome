@@ -42,7 +42,7 @@ The four input files are:
 | `work/genomes.tsv` | `genome, path` |
 | `work/gtdb_domain.tsv` | `genome, domain` |
 | `results/rna/rna_summary.tsv` | `genome, gtdb_domain, rrna_hit_count` |
-| `results/rna/rrna_hits.tsv` | `genome, predictor, rrna_type, contig, start, end, strand, length_bp, contig_length_bp, truncated, partial (The Bakta/Barrnap coordinates and flags written by the QC workflow)` |
+| `results/rna/rrna_hits.tsv` | `genome, predictor, rrna_type, contig, start, end, strand, length_bp, contig_length_bp, truncated, partial` (Bakta/Barrnap coordinates and flags written by the QC workflow) |
 
 Individual paths can be supplied through `GENOME_MANIFEST`, `DOMAIN_MAP`,
 `RNA_SUMMARY` and `RRNA_HITS` in the configuration. `QC_DIR` is then needed
