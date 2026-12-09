@@ -63,6 +63,16 @@ for variable in QC_DIR OUTDIR GENOME_MANIFEST DOMAIN_MAP RNA_SUMMARY RRNA_HITS; 
     fi
 done
 
+# QC_DIR supplies every input path that is not set individually.
+if [[ -z "$QC_DIR" ]]; then
+    for variable in GENOME_MANIFEST DOMAIN_MAP RNA_SUMMARY RRNA_HITS; do
+        if [[ -z "${!variable:-}" ]]; then
+            printf 'Set QC_DIR in %s or pass --qc-dir\n' "$CONFIG" >&2
+            exit 2
+        fi
+    done
+fi
+
 GENOME_MANIFEST="${GENOME_MANIFEST:-$QC_DIR/work/genomes.tsv}"
 DOMAIN_MAP="${DOMAIN_MAP:-$QC_DIR/work/gtdb_domain.tsv}"
 RNA_SUMMARY="${RNA_SUMMARY:-$QC_DIR/results/rna/rna_summary.tsv}"
