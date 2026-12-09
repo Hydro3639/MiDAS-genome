@@ -26,7 +26,7 @@ bash /path/to/rrna_gene_extraction/extract_rrna.sh \
   --output /path/to/rrna_extracted
 ```
 
-Run `bash extract_rrna.sh --help` for all options. Without `--output`, results
+Run `bash extract_rrna.sh --help` for all options. Without `--output` (by default), results
 are written to `rrna_extracted/` beside the configuration file.
 
 Command-line paths use the launch directory. Configuration paths use the
