@@ -1,3 +1,4 @@
+# Genome quality classification workflow
 This modular genome quality classification workflow starts from genome FASTAs and combines CheckM2 quality estimates with RNA annotations. GTDB-Tk domain assignment determines the Barrnap and tRNAscan-SE models throughout the workflow. The Bash main script provides the stage overview and argument handling. Bash modules run the individual tools, and Python helpers merge reports, parse GTDB domains, summarize RNA calls and assign quality classes.
 
 The main files are `genome_qc_pipeline.sh`, `config.sh`, `lib/common.sh`, the stage scripts in `modules/`, and four helpers in `scripts/`.
@@ -98,7 +99,7 @@ The main results are written below `OUTDIR`.
 | `work/gtdb_domain.tsv` | Domain map used for RNA model selection |
 | `results/checkm2/checkm2_summary.tsv` | CheckM2 completeness and contamination |
 | `results/rna/rna_summary.tsv` | Per-genome RNA measurements |
-| `results/rna/rrna_hits.tsv` | Raw RNA coordinates and diagnostics |
+| `results/rna/rrna_hits.tsv` | Raw rRNA coordinates and diagnostics |
 | `results/final/all_genomes_quality.tsv` | GTDB domain, selected RNA models, measurements and one `bin_status` per genome |
 | `results/final/status_counts.tsv` | One row per status with `bin_status` and `n_genomes` |
 
@@ -121,7 +122,7 @@ The RNA summary and final table use the same tRNA field names and one classifica
 
 Bakta gene/product labels and tRNAscan-SE isotypes are normalized to the same 20-amino-acid set. Initiator methionine is counted as methionine, and Ile2 as isoleucine. Unknown, suppressor and nonstandard amino-acid types do not increase this count. Raw tRNA totals and label counts remain available as diagnostics. Bakta label handling follows its [tRNA annotation implementation](https://github.com/oschwengers/bakta/blob/main/bakta/features/t_rna.py).
 
-RNA hit diagnostics include partial/truncated predictions and contig-edge information. rRNA presence includes reported partial predictions, so `rrna_complete` records detection of all three types rather than proving full-length genes or an intact operon.
+RNA hit diagnostics include partial/truncated predictions and contig-edge information. rRNA presence includes reported partial predictions, so `rrna_complete` records detection of all three types rather than proving full-length genes or an intact operon. To extract length-qualified rRNA genes and identify putatively intact 16S–23S–5S operons from these outputs, use the [rrna_gene_extraction](../rrna_gene_extraction/) workflow.
 
 Successful steps are reused when the same configured analysis is repeated. Plain input records compare genome file paths, sizes, modification times and annotation settings. Sequence checksums are not generated. Failed RNA tasks are recorded in `work/*_failed.txt` and can be retried through their stage command. Use the same configuration file and arguments for a resumed run. Assign a separate `OUTDIR` when changing genome inputs, database paths or annotation settings, and rerun `prepare` before continuing a changed analysis. Final threshold changes can be applied by rerunning `summarize` and `aggregate`.
 
