@@ -153,7 +153,7 @@ python3 rank_species_within_genus.py \
     (default: `0`, i.e. any non-zero abundance).
 
 **Output**  
-A tab-separated table with one row per species, sorted by highest abundance. `seqcode_candidates` is `Y` when the GTDB species name is empty or a placeholder such as `Accumulibacter sp017302455`.
+A tab-separated table with one row per species, sorted by highest abundance.
 
 ----------
 
