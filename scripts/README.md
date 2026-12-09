@@ -18,7 +18,7 @@ Each workflow folder has its own README describing requirements, configuration a
 This section provides brief usage examples for the standalone Python scripts in this directory.  
 They summarize the species abundance profile in [`data/`](../data/) and print their results to standard output. All four need Python 3, and `genus_report.py` and `id_set_report.py` also need NumPy. For full command-line options, run each script with the `-h` flag.
 
-By default, the scripts read `data/midas.hq.spRep.abun.profile.tsv` and, where needed, `data/wwtp_sample_sim.metadata.tsv` from this repository. Use `-f` and `-m` to supply other files. The examples below are run from this `scripts/` directory.
+The examples below are run from this `scripts/` directory and pass this repository's tables with `-f` and, for the ranking scripts, `-m`. Without these options, the scripts look for `hq.spRep-abundance-in.midas_dk.datasets-gtdb.taxa.tsv` (and `wwtp.metadata.tsv` for the ranking scripts) in the current folder.
 
 ----------
 
