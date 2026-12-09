@@ -17,6 +17,7 @@ Abundance profiles of MiDAS high-quality (HQ) species representatives across act
   - 83 globally collected WWTP samples (one sample per WWTP)  
   - [69 Denmark-collected samples](https://www.nature.com/articles/s41467-021-22203-2) (three samples per WWTP)
 - **Value definition**: relative abundance per sample (%)
+- **Column layout**: `Species` (column 1), global samples (columns 2–84), Danish samples (columns 85–153) and GTDB r226 taxonomy (`gtdb.r226`, column 154). The `--global-end 84` option of the scripts in [`scripts/`](../scripts/) follows this layout.
 
 ### `wwtp_sample_sim.metadata.tsv`
 
