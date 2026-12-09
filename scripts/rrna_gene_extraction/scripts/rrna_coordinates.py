@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Coordinate rules used for the MiDAS Fig. 1d rRNA comparison.
+"""Shared coordinate rules for rRNA call deduplication and operon detection.
 
-These functions are developed for the rRNA comparison of MiDAS and GWASMC catalogs.
-Genes use 1-based inclusive coordinates.
+Used by extract_rrna.py. The same rules were developed for the rRNA comparison
+of the MiDAS and GWASMC catalogs (Fig. 1d). Genes use 1-based inclusive
+coordinates.
 """
 import collections
 import csv
