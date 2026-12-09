@@ -1,7 +1,7 @@
 # Extract rRNA genes and operons
 
 This workflow uses the outputs of
-[genome_quality_classification](https://github.com/Hydro3639/MiDAS-genome/tree/main/scripts/genome_quality_classification).
+[genome_quality_classification](../genome_quality_classification/).
 It extracts length-qualified 5S, 16S and 23S rRNA sequences, identifies linked
 16S-23S-5S operons and writes one summary row for every input genome.
 
@@ -10,20 +10,24 @@ Requirements are Bash and Python 3.7 or later with its standard library, on Linu
 ## Run
 
 Set `QC_DIR` in `config.sh` to the `OUTDIR` used for
-`genome_qc_pipeline.sh`, then run:
+`genome_qc_pipeline.sh`, then run from this directory:
 
 ```bash
-bash extract_rrna.sh --config config.sh
+bash extract_rrna.sh
 ```
 
-Paths can also be supplied on the command line:
+The script reads the `config.sh` beside it unless `--config` names another
+file. Paths can also be supplied on the command line, which works from any
+directory:
 
 ```bash
-bash extract_rrna.sh \
-  --config config.sh \
+bash /path/to/rrna_gene_extraction/extract_rrna.sh \
   --qc-dir /path/to/genome_qc_output \
   --output /path/to/rrna_extracted
 ```
+
+Run `bash extract_rrna.sh --help` for all options. Without `--output`, results
+are written to `rrna_extracted/` beside the configuration file.
 
 Command-line paths use the launch directory. Configuration paths use the
 directory containing that configuration file. Relative FASTA paths inside
@@ -38,14 +42,25 @@ The four input files are:
 | `work/genomes.tsv` | `genome, path` |
 | `work/gtdb_domain.tsv` | `genome, domain` |
 | `results/rna/rna_summary.tsv` | `genome, gtdb_domain, rrna_hit_count` |
-| `results/rna/rrna_hits.tsv` | The Bakta/Barrnap coordinates and flags written by the QC workflow |
+| `results/rna/rrna_hits.tsv` | `genome, predictor, rrna_type, contig, start, end, strand, length_bp, contig_length_bp, truncated, partial (The Bakta/Barrnap coordinates and flags written by the QC workflow)` |
 
 Individual paths can be supplied through `GENOME_MANIFEST`, `DOMAIN_MAP`,
-`RNA_SUMMARY` and `RRNA_HITS` in the configuration.
+`RNA_SUMMARY` and `RRNA_HITS` in the configuration. `QC_DIR` is then needed
+only for the files that are not set individually.
+
+Inputs prepared outside the QC workflow must also meet these conditions:
+
+- Domains are `Bacteria`, `Archaea` or `Unknown`.
+- In `rrna_hits.tsv`, `predictor` is `Bakta` or `Barrnap`, `rrna_type` is
+  `5S`, `16S` or `23S`, `strand` is `+` or `-`, and `truncated` and `partial`
+  are `0` or `1`.
+- The manifest, domain map and RNA summary list the same genome IDs, and each
+  genome has exactly `rrna_hit_count` rows in the hit table.
 
 ## Configure lengths and gaps
 
-All length and gap boundaries are inclusive.
+All length and gap boundaries are inclusive. The defaults are the rRNA length
+rule used for Fig. 1d and Fig. S3 of the manuscript.
 
 ```bash
 RRNA_5S_MIN_BP=80
@@ -60,16 +75,23 @@ Unknown-domain 16S calls use `RRNA_16S_MIN_BP_UNKNOWN`. Its default follows the
 bacterial cutoff. Set this variable explicitly to use a different cutoff.
 A gene-length cutoff of zero accepts every positive-length annotated call.
 
-Two genes separated by exactly 5,000 bp pass the default gap rule. A gap of
-5,001 bp fails. The minimum applies to both adjacent gaps, as does the maximum.
+A gap is the number of bases between two adjacent genes. Two genes separated by
+exactly 5,000 bp pass the default gap rule. A gap of 5,001 bp fails. The
+minimum applies to both adjacent gaps, as does the maximum. Gaps cannot be
+negative, so overlapping genes never form an operon.
+
+With the supplied `config.sh`, each setting can also be given as an environment
+variable, for example `OPERON_MAX_GAP_BP=3000 bash extract_rrna.sh`.
+`PYTHON_BIN` selects the Python executable.
 
 ## Sequence and operon selection
 
-Calls from [Bakta](https://github.com/oschwengers/bakta) and [Barrnap](https://github.com/tseemann/barrnap) 
-are grouped by genome, contig, strand and rRNA type. Overlapping calls are 
-deduplicated at ≥80% overlap of the shorter prediction using the existing 
-complete-link rule. An unflagged prediction is preferred, followed by a 
-longer prediction.
+Calls from [Bakta](https://github.com/oschwengers/bakta) and [Barrnap](https://github.com/tseemann/barrnap)
+are grouped by genome, contig, strand and rRNA type. Overlapping calls are then
+merged by complete linkage: a call joins a group only if it overlaps every call
+already in the group by at least 80% of the shorter call. This threshold is
+fixed. Each group is represented by its longest unflagged call, or by its
+longest call when all calls are flagged.
 
 Individual-gene extraction considers all predictions meeting the relevant
 length cutoff, including flagged predictions. The `unflagged` column records
@@ -84,8 +106,9 @@ removing a short rRNA call cannot create a new operon.
 
 Coordinates are 1-based inclusive. Minus-strand sequences are reverse-
 complemented. Operon FASTAs contain the contiguous genomic span, including
-the two intergenic regions. The coordinate rules use linear contigs, with
-operons spanning a circular origin outside the search.
+the two intergenic regions. Contigs are treated as linear: operons that span
+the origin of a circular contig are not detected, and an rRNA call whose start
+is greater than its end stops the run with an error.
 
 ## Outputs
 
@@ -98,12 +121,19 @@ operons spanning a circular origin outside the search.
 | `rRNA_operons.fna` | Extracted operon spans |
 | `run_summary.json` | Applied parameters, inputs and aggregate counts |
 
+Gene counts and presence flags in `rrna_summary.tsv` include flagged (partial
+or truncated) predictions that meet the length cutoff. To count only copies
+supported by an unflagged prediction, filter `rrna_genes.tsv` on `unflagged`
+equal to 1.
+
 FASTA identifiers encode the genome, feature type, contig, coordinates and
-strand. They match `locus_id` or `operon_id` in the corresponding table.
+strand, for example `>MAG01|16S|contig_12|1001-2500|+ length_bp=1500`. They
+match `locus_id` or `operon_id` in the corresponding table. Characters such as
+`:` or `|` in genome or contig IDs are percent-encoded (`%3A`, `%7C`).
 An input genome without qualifying genes still receives a zero-count summary
 row.
 
-Set `WRITE_FASTA=0` in the `config.sh file` to produce the tables without opening genome FASTAs.
+Set `WRITE_FASTA=0` in `config.sh` to produce the tables without opening genome FASTAs.
 This also permits coordinate-based analyses when the original genome paths
 are unavailable.
 
